@@ -1,0 +1,4 @@
+[   0.01s] [START] arm model 'alufit': P1=5.4147 P2=1.7917 J2/J1=0.4007 H=0.3581 B1=0.0162 B2=0.0123
+[   0.01s] [PLAN] arm model P1=5.4147 P2=1.7917 J2/J1=0.4007 H=0.3581 B1=0.0162 B2=0.0123; limits +/-0.3 m, 0.8 m/s, 8.0 m/s^2
+[  67.67s] [PLAN] stored plan -> 100% of the way to these arms (B1 0.016, B2 0.012): ok (effort 16.9, 68 s so far)
+[  67.68s] [PLAN] saved double_swingup_ALUFIT_same_4.0s.json: 4.00 s, cart within +/-0.300 m, up to 0.76 m/s and 5.0 m/s^2

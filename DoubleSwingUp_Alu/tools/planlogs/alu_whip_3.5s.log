@@ -1,0 +1,4 @@
+[   0.00s] [START] arm model 'alu': P1=5.4009 P2=2.6906 J2/J1=0.6131 H=0.5381 B1=0.0120 B2=0.0091
+[   0.00s] [PLAN] arm model P1=5.4009 P2=2.6906 J2/J1=0.6131 H=0.5381 B1=0.0120 B2=0.0091; limits +/-0.3 m, 0.8 m/s, 8.0 m/s^2
+[  53.52s] [PLAN] stored plan -> 100% of the way to these arms (B1 0.012, B2 0.009): ok (effort 20.3, 54 s so far)
+[  53.53s] [PLAN] saved double_swingup_ALU_whip_3.5s.json: 3.50 s, cart within +/-0.300 m, up to 0.80 m/s and 7.3 m/s^2

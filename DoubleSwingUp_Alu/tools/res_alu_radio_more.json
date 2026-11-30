@@ -1,0 +1,638 @@
+{
+ "summary": {
+  "B script alu, ALU plan | truth alu | rig radio": [
+   39,
+   12,
+   8,
+   3,
+   0,
+   16
+  ],
+  "C baseline: script new | truth new | rig radio": [
+   34,
+   6,
+   6,
+   0,
+   0,
+   16
+  ]
+ },
+ "runs": [
+  {
+   "case": "B script alu, ALU plan | truth alu | rig radio",
+   "plan": "same_3.5s",
+   "seed": 106,
+   "attempts": 1,
+   "catches": 1,
+   "lost": 0,
+   "first_try": true,
+   "aborts": [],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "B script alu, ALU plan | truth alu | rig radio",
+   "plan": "same_3.5s",
+   "seed": 107,
+   "attempts": 1,
+   "catches": 1,
+   "lost": 0,
+   "first_try": true,
+   "aborts": [],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "B script alu, ALU plan | truth alu | rig radio",
+   "plan": "same_3.5s",
+   "seed": 108,
+   "attempts": 3,
+   "catches": 0,
+   "lost": 0,
+   "first_try": false,
+   "aborts": [
+    [
+     "36 deg off the plan",
+     "2.91"
+    ],
+    [
+     "37 deg off the plan",
+     "3.12"
+    ],
+    [
+     "37 deg off the plan",
+     "3.01"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "B script alu, ALU plan | truth alu | rig radio",
+   "plan": "same_3.5s",
+   "seed": 109,
+   "attempts": 4,
+   "catches": 1,
+   "lost": 1,
+   "first_try": true,
+   "aborts": [
+    [
+     "38 deg off the plan",
+     "3.24"
+    ],
+    [
+     "35 deg off the plan",
+     "3.35"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "B script alu, ALU plan | truth alu | rig radio",
+   "plan": "same_3.5s",
+   "seed": 110,
+   "attempts": 4,
+   "catches": 0,
+   "lost": 0,
+   "first_try": false,
+   "aborts": [
+    [
+     "37 deg off the plan",
+     "3.05"
+    ],
+    [
+     "36 deg off the plan",
+     "3.39"
+    ],
+    [
+     "37 deg off the plan",
+     "3.30"
+    ],
+    [
+     "37 deg off the plan",
+     "2.91"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "B script alu, ALU plan | truth alu | rig radio",
+   "plan": "same_3.5s",
+   "seed": 111,
+   "attempts": 3,
+   "catches": 1,
+   "lost": 1,
+   "first_try": true,
+   "aborts": [
+    [
+     "38 deg off the plan",
+     "3.02"
+    ],
+    [
+     "36 deg off the plan",
+     "3.31"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "B script alu, ALU plan | truth alu | rig radio",
+   "plan": "same_3.5s",
+   "seed": 112,
+   "attempts": 3,
+   "catches": 1,
+   "lost": 0,
+   "first_try": false,
+   "aborts": [
+    [
+     "36 deg off the plan",
+     "3.22"
+    ],
+    [
+     "37 deg off the plan",
+     "2.79"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "B script alu, ALU plan | truth alu | rig radio",
+   "plan": "same_3.5s",
+   "seed": 113,
+   "attempts": 3,
+   "catches": 0,
+   "lost": 0,
+   "first_try": false,
+   "aborts": [
+    [
+     "37 deg off the plan",
+     "3.38"
+    ],
+    [
+     "35 deg off the plan",
+     "2.64"
+    ],
+    [
+     "36 deg off the plan",
+     "3.16"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "B script alu, ALU plan | truth alu | rig radio",
+   "plan": "same_3.5s",
+   "seed": 116,
+   "attempts": 1,
+   "catches": 1,
+   "lost": 0,
+   "first_try": true,
+   "aborts": [],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "B script alu, ALU plan | truth alu | rig radio",
+   "plan": "same_3.5s",
+   "seed": 114,
+   "attempts": 3,
+   "catches": 1,
+   "lost": 0,
+   "first_try": false,
+   "aborts": [
+    [
+     "38 deg off the plan",
+     "3.09"
+    ],
+    [
+     "36 deg off the plan",
+     "3.13"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "B script alu, ALU plan | truth alu | rig radio",
+   "plan": "same_3.5s",
+   "seed": 115,
+   "attempts": 1,
+   "catches": 1,
+   "lost": 0,
+   "first_try": true,
+   "aborts": [],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "B script alu, ALU plan | truth alu | rig radio",
+   "plan": "same_3.5s",
+   "seed": 117,
+   "attempts": 1,
+   "catches": 1,
+   "lost": 0,
+   "first_try": true,
+   "aborts": [],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "B script alu, ALU plan | truth alu | rig radio",
+   "plan": "same_3.5s",
+   "seed": 119,
+   "attempts": 1,
+   "catches": 1,
+   "lost": 0,
+   "first_try": true,
+   "aborts": [],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "B script alu, ALU plan | truth alu | rig radio",
+   "plan": "same_3.5s",
+   "seed": 118,
+   "attempts": 3,
+   "catches": 1,
+   "lost": 0,
+   "first_try": false,
+   "aborts": [
+    [
+     "37 deg off the plan",
+     "3.00"
+    ],
+    [
+     "38 deg off the plan",
+     "3.14"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "B script alu, ALU plan | truth alu | rig radio",
+   "plan": "same_3.5s",
+   "seed": 121,
+   "attempts": 3,
+   "catches": 0,
+   "lost": 0,
+   "first_try": false,
+   "aborts": [
+    [
+     "37 deg off the plan",
+     "3.27"
+    ],
+    [
+     "38 deg off the plan",
+     "3.42"
+    ],
+    [
+     "36 deg off the plan",
+     "3.05"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "B script alu, ALU plan | truth alu | rig radio",
+   "plan": "same_3.5s",
+   "seed": 120,
+   "attempts": 4,
+   "catches": 1,
+   "lost": 1,
+   "first_try": false,
+   "aborts": [
+    [
+     "36 deg off the plan",
+     "3.05"
+    ],
+    [
+     "36 deg off the plan",
+     "2.98"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "C baseline: script new | truth new | rig radio",
+   "plan": "same_3.5s",
+   "seed": 106,
+   "attempts": 1,
+   "catches": 1,
+   "lost": 0,
+   "first_try": true,
+   "aborts": [],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "C baseline: script new | truth new | rig radio",
+   "plan": "same_3.5s",
+   "seed": 107,
+   "attempts": 1,
+   "catches": 1,
+   "lost": 0,
+   "first_try": true,
+   "aborts": [],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "C baseline: script new | truth new | rig radio",
+   "plan": "same_3.5s",
+   "seed": 109,
+   "attempts": 1,
+   "catches": 1,
+   "lost": 0,
+   "first_try": true,
+   "aborts": [],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "C baseline: script new | truth new | rig radio",
+   "plan": "same_3.5s",
+   "seed": 108,
+   "attempts": 3,
+   "catches": 0,
+   "lost": 0,
+   "first_try": false,
+   "aborts": [
+    [
+     "35 deg off the plan",
+     "3.00"
+    ],
+    [
+     "36 deg off the plan",
+     "3.44"
+    ],
+    [
+     "37 deg off the plan",
+     "3.28"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "C baseline: script new | truth new | rig radio",
+   "plan": "same_3.5s",
+   "seed": 110,
+   "attempts": 3,
+   "catches": 0,
+   "lost": 0,
+   "first_try": false,
+   "aborts": [
+    [
+     "36 deg off the plan",
+     "3.04"
+    ],
+    [
+     "35 deg off the plan",
+     "3.15"
+    ],
+    [
+     "37 deg off the plan",
+     "2.83"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "C baseline: script new | truth new | rig radio",
+   "plan": "same_3.5s",
+   "seed": 111,
+   "attempts": 3,
+   "catches": 0,
+   "lost": 0,
+   "first_try": false,
+   "aborts": [
+    [
+     "35 deg off the plan",
+     "3.07"
+    ],
+    [
+     "38 deg off the plan",
+     "3.12"
+    ],
+    [
+     "35 deg off the plan",
+     "3.16"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "C baseline: script new | truth new | rig radio",
+   "plan": "same_3.5s",
+   "seed": 112,
+   "attempts": 3,
+   "catches": 0,
+   "lost": 0,
+   "first_try": false,
+   "aborts": [
+    [
+     "37 deg off the plan",
+     "3.23"
+    ],
+    [
+     "35 deg off the plan",
+     "2.97"
+    ],
+    [
+     "37 deg off the plan",
+     "3.31"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "C baseline: script new | truth new | rig radio",
+   "plan": "same_3.5s",
+   "seed": 113,
+   "attempts": 3,
+   "catches": 0,
+   "lost": 0,
+   "first_try": false,
+   "aborts": [
+    [
+     "36 deg off the plan",
+     "3.01"
+    ],
+    [
+     "37 deg off the plan",
+     "3.15"
+    ],
+    [
+     "37 deg off the plan",
+     "3.11"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "C baseline: script new | truth new | rig radio",
+   "plan": "same_3.5s",
+   "seed": 114,
+   "attempts": 3,
+   "catches": 0,
+   "lost": 0,
+   "first_try": false,
+   "aborts": [
+    [
+     "35 deg off the plan",
+     "2.94"
+    ],
+    [
+     "35 deg off the plan",
+     "3.26"
+    ],
+    [
+     "38 deg off the plan",
+     "3.20"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "C baseline: script new | truth new | rig radio",
+   "plan": "same_3.5s",
+   "seed": 115,
+   "attempts": 1,
+   "catches": 1,
+   "lost": 0,
+   "first_try": true,
+   "aborts": [],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "C baseline: script new | truth new | rig radio",
+   "plan": "same_3.5s",
+   "seed": 116,
+   "attempts": 1,
+   "catches": 1,
+   "lost": 0,
+   "first_try": true,
+   "aborts": [],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "C baseline: script new | truth new | rig radio",
+   "plan": "same_3.5s",
+   "seed": 117,
+   "attempts": 2,
+   "catches": 0,
+   "lost": 0,
+   "first_try": false,
+   "aborts": [
+    [
+     "37 deg off the plan",
+     "3.38"
+    ],
+    [
+     "35 deg off the plan",
+     "2.93"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "C baseline: script new | truth new | rig radio",
+   "plan": "same_3.5s",
+   "seed": 118,
+   "attempts": 2,
+   "catches": 0,
+   "lost": 0,
+   "first_try": false,
+   "aborts": [
+    [
+     "37 deg off the plan",
+     "3.01"
+    ],
+    [
+     "35 deg off the plan",
+     "2.87"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "C baseline: script new | truth new | rig radio",
+   "plan": "same_3.5s",
+   "seed": 119,
+   "attempts": 1,
+   "catches": 1,
+   "lost": 0,
+   "first_try": true,
+   "aborts": [],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "C baseline: script new | truth new | rig radio",
+   "plan": "same_3.5s",
+   "seed": 121,
+   "attempts": 3,
+   "catches": 0,
+   "lost": 0,
+   "first_try": false,
+   "aborts": [
+    [
+     "36 deg off the plan",
+     "3.07"
+    ],
+    [
+     "35 deg off the plan",
+     "3.39"
+    ],
+    [
+     "38 deg off the plan",
+     "3.25"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "C baseline: script new | truth new | rig radio",
+   "plan": "same_3.5s",
+   "seed": 120,
+   "attempts": 3,
+   "catches": 0,
+   "lost": 0,
+   "first_try": false,
+   "aborts": [
+    [
+     "36 deg off the plan",
+     "3.11"
+    ],
+    [
+     "36 deg off the plan",
+     "2.99"
+    ],
+    [
+     "36 deg off the plan",
+     "3.02"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  }
+ ]
+}
