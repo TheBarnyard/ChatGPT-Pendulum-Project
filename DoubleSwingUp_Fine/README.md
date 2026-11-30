@@ -46,7 +46,7 @@ New sketch with the flag off gave exactly the same runs as the old sketch (same 
 See the thread reply / PUC session; short version:
 ```
 mkdir -p ~/Desktop/DoubleSwingUpFine && cd ~/Desktop/DoubleSwingUpFine
-B=https://raw.githubusercontent.com/TheBarnyard/ChatGPT-Pendulum-Project/COMMIT/DoubleSwingUp_Fine
+B=https://raw.githubusercontent.com/TheBarnyard/ChatGPT-Pendulum-Project/8e1a054d662a50258ad287894b3c67f6cead44a3/DoubleSwingUp_Fine
 for f in $(curl -fsSL $B/FILES); do curl -fsSL --create-dirs -o $f $B/$f; done
 sha256sum -c SHA256SUMS
 $HOME/bin/arduino-cli core install arduino:avr
