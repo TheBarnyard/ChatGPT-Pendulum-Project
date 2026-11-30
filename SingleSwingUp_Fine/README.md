@@ -49,7 +49,7 @@
 ```
 bash
 mkdir -p ~/Desktop/SingleSwingUpFine && cd ~/Desktop/SingleSwingUpFine
-B=https://raw.githubusercontent.com/TheBarnyard/ChatGPT-Pendulum-Project/<commit>/SingleSwingUp_Fine
+B=https://raw.githubusercontent.com/TheBarnyard/ChatGPT-Pendulum-Project/aa06a6fe7b684c5f53404722bca5fb3ce6e4d3db/SingleSwingUp_Fine
 for f in $(curl -fsSL $B/FILES); do curl -fsSL --create-dirs -o $f $B/$f; done
 sha256sum -c SHA256SUMS
 $HOME/PythonLibraries/bin/python PythonMasterUpExpClaudeImproved_Fine.py
