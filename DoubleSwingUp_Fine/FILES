@@ -1,3 +1,4 @@
+AngleSensorDiagnostic.py
 ArduinoSlave_Fine/ArduinoSlave_Fine.ino
 PythonMaster2_swingup_V2b_D_NewArms_Fine.py
 angle_packet_fallback.py

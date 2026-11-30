@@ -22,6 +22,13 @@ Arduino:
 
 Note: if `--fine-timing` is used with the OLD sketch, the old sketch takes the probe as a very slow step command (~2 steps/s) until the script sends `-1` a moment later. Motor power is off at that point, so nothing moves.
 
+## Angle diagnostic
+
+`AngleSensorDiagnostic.py` is an unchanged copy of the one in `DoubleSwingUp_V2/` (the Pi's `SinglePendulum/AngleSensorDiagnostic.py`, ba019f9). Motor power OFF; it reads only the receiver and prints all 3 slots five times a second. Ctrl+C stops it.
+```
+$HOME/PythonLibraries/bin/python AngleSensorDiagnostic.py
+```
+
 ## Tests [SIM]
 
 - Compiles for ATmega2560 (avr-gcc 7.3 + ArduinoCore-avr, same core as `arduino:avr:mega`): 3838 B flash, 207 B RAM. arduino-cli's own compile was not possible here (download site blocked); it runs on the Pi in the steps below.
