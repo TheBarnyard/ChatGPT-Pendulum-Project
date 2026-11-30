@@ -1,0 +1,938 @@
+{
+ "summary": {
+  "old sketch, flag off | clean": [
+   4,
+   4,
+   4,
+   0,
+   0,
+   4
+  ],
+  "old sketch, flag off | rig radio": [
+   28,
+   5,
+   3,
+   2,
+   0,
+   12
+  ],
+  "fine sketch, flag off | clean": [
+   4,
+   4,
+   4,
+   0,
+   0,
+   4
+  ],
+  "fine sketch, flag off | rig radio": [
+   28,
+   5,
+   3,
+   2,
+   0,
+   12
+  ],
+  "fine sketch, --fine-timing | clean": [
+   4,
+   4,
+   4,
+   0,
+   0,
+   4
+  ],
+  "fine sketch, --fine-timing | rig radio": [
+   32,
+   3,
+   2,
+   1,
+   0,
+   12
+  ]
+ },
+ "runs": [
+  {
+   "case": "old sketch, flag off | clean",
+   "plan": "same_3.5s",
+   "seed": 61,
+   "attempts": 1,
+   "catches": 1,
+   "lost": 0,
+   "first_try": true,
+   "aborts": [],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "old sketch, flag off | clean",
+   "plan": "same_3.5s",
+   "seed": 62,
+   "attempts": 1,
+   "catches": 1,
+   "lost": 0,
+   "first_try": true,
+   "aborts": [],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "old sketch, flag off | clean",
+   "plan": "same_3.5s",
+   "seed": 64,
+   "attempts": 1,
+   "catches": 1,
+   "lost": 0,
+   "first_try": true,
+   "aborts": [],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "old sketch, flag off | clean",
+   "plan": "same_3.5s",
+   "seed": 63,
+   "attempts": 1,
+   "catches": 1,
+   "lost": 0,
+   "first_try": true,
+   "aborts": [],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "old sketch, flag off | rig radio",
+   "plan": "same_3.5s",
+   "seed": 100,
+   "attempts": 3,
+   "catches": 0,
+   "lost": 0,
+   "first_try": false,
+   "aborts": [
+    [
+     "37 deg off the plan",
+     "3.25"
+    ],
+    [
+     "36 deg off the plan",
+     "3.48"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "old sketch, flag off | rig radio",
+   "plan": "same_3.5s",
+   "seed": 102,
+   "attempts": 3,
+   "catches": 1,
+   "lost": 1,
+   "first_try": false,
+   "aborts": [
+    [
+     "35 deg off the plan",
+     "3.06"
+    ],
+    [
+     "35 deg off the plan",
+     "3.43"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "old sketch, flag off | rig radio",
+   "plan": "same_3.5s",
+   "seed": 103,
+   "attempts": 3,
+   "catches": 0,
+   "lost": 0,
+   "first_try": false,
+   "aborts": [
+    [
+     "35 deg off the plan",
+     "2.92"
+    ],
+    [
+     "36 deg off the plan",
+     "3.10"
+    ],
+    [
+     "37 deg off the plan",
+     "2.96"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "old sketch, flag off | rig radio",
+   "plan": "same_3.5s",
+   "seed": 101,
+   "attempts": 3,
+   "catches": 0,
+   "lost": 0,
+   "first_try": false,
+   "aborts": [
+    [
+     "37 deg off the plan",
+     "3.02"
+    ],
+    [
+     "37 deg off the plan",
+     "3.22"
+    ],
+    [
+     "cart at -368 mm",
+     "2.64"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "old sketch, flag off | rig radio",
+   "plan": "same_3.5s",
+   "seed": 104,
+   "attempts": 2,
+   "catches": 0,
+   "lost": 0,
+   "first_try": false,
+   "aborts": [
+    [
+     "36 deg off the plan",
+     "2.81"
+    ],
+    [
+     "36 deg off the plan",
+     "3.00"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "old sketch, flag off | rig radio",
+   "plan": "same_3.5s",
+   "seed": 107,
+   "attempts": 1,
+   "catches": 1,
+   "lost": 0,
+   "first_try": true,
+   "aborts": [],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "old sketch, flag off | rig radio",
+   "plan": "same_3.5s",
+   "seed": 106,
+   "attempts": 1,
+   "catches": 1,
+   "lost": 0,
+   "first_try": true,
+   "aborts": [],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "old sketch, flag off | rig radio",
+   "plan": "same_3.5s",
+   "seed": 105,
+   "attempts": 2,
+   "catches": 1,
+   "lost": 1,
+   "first_try": false,
+   "aborts": [
+    [
+     "37 deg off the plan",
+     "3.24"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "old sketch, flag off | rig radio",
+   "plan": "same_3.5s",
+   "seed": 108,
+   "attempts": 3,
+   "catches": 0,
+   "lost": 0,
+   "first_try": false,
+   "aborts": [
+    [
+     "35 deg off the plan",
+     "3.00"
+    ],
+    [
+     "36 deg off the plan",
+     "3.44"
+    ],
+    [
+     "37 deg off the plan",
+     "3.28"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "old sketch, flag off | rig radio",
+   "plan": "same_3.5s",
+   "seed": 109,
+   "attempts": 1,
+   "catches": 1,
+   "lost": 0,
+   "first_try": true,
+   "aborts": [],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "old sketch, flag off | rig radio",
+   "plan": "same_3.5s",
+   "seed": 111,
+   "attempts": 3,
+   "catches": 0,
+   "lost": 0,
+   "first_try": false,
+   "aborts": [
+    [
+     "35 deg off the plan",
+     "3.07"
+    ],
+    [
+     "38 deg off the plan",
+     "3.12"
+    ],
+    [
+     "35 deg off the plan",
+     "3.16"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "old sketch, flag off | rig radio",
+   "plan": "same_3.5s",
+   "seed": 110,
+   "attempts": 3,
+   "catches": 0,
+   "lost": 0,
+   "first_try": false,
+   "aborts": [
+    [
+     "36 deg off the plan",
+     "3.04"
+    ],
+    [
+     "35 deg off the plan",
+     "3.15"
+    ],
+    [
+     "37 deg off the plan",
+     "2.83"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "fine sketch, flag off | clean",
+   "plan": "same_3.5s",
+   "seed": 62,
+   "attempts": 1,
+   "catches": 1,
+   "lost": 0,
+   "first_try": true,
+   "aborts": [],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "fine sketch, flag off | clean",
+   "plan": "same_3.5s",
+   "seed": 61,
+   "attempts": 1,
+   "catches": 1,
+   "lost": 0,
+   "first_try": true,
+   "aborts": [],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "fine sketch, flag off | clean",
+   "plan": "same_3.5s",
+   "seed": 64,
+   "attempts": 1,
+   "catches": 1,
+   "lost": 0,
+   "first_try": true,
+   "aborts": [],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "fine sketch, flag off | clean",
+   "plan": "same_3.5s",
+   "seed": 63,
+   "attempts": 1,
+   "catches": 1,
+   "lost": 0,
+   "first_try": true,
+   "aborts": [],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "fine sketch, flag off | rig radio",
+   "plan": "same_3.5s",
+   "seed": 100,
+   "attempts": 3,
+   "catches": 0,
+   "lost": 0,
+   "first_try": false,
+   "aborts": [
+    [
+     "37 deg off the plan",
+     "3.25"
+    ],
+    [
+     "36 deg off the plan",
+     "3.48"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "fine sketch, flag off | rig radio",
+   "plan": "same_3.5s",
+   "seed": 101,
+   "attempts": 3,
+   "catches": 0,
+   "lost": 0,
+   "first_try": false,
+   "aborts": [
+    [
+     "37 deg off the plan",
+     "3.02"
+    ],
+    [
+     "37 deg off the plan",
+     "3.22"
+    ],
+    [
+     "cart at -368 mm",
+     "2.64"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "fine sketch, flag off | rig radio",
+   "plan": "same_3.5s",
+   "seed": 102,
+   "attempts": 3,
+   "catches": 1,
+   "lost": 1,
+   "first_try": false,
+   "aborts": [
+    [
+     "35 deg off the plan",
+     "3.06"
+    ],
+    [
+     "35 deg off the plan",
+     "3.43"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "fine sketch, flag off | rig radio",
+   "plan": "same_3.5s",
+   "seed": 103,
+   "attempts": 3,
+   "catches": 0,
+   "lost": 0,
+   "first_try": false,
+   "aborts": [
+    [
+     "35 deg off the plan",
+     "2.92"
+    ],
+    [
+     "36 deg off the plan",
+     "3.10"
+    ],
+    [
+     "37 deg off the plan",
+     "2.96"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "fine sketch, flag off | rig radio",
+   "plan": "same_3.5s",
+   "seed": 105,
+   "attempts": 2,
+   "catches": 1,
+   "lost": 1,
+   "first_try": false,
+   "aborts": [
+    [
+     "37 deg off the plan",
+     "3.24"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "fine sketch, flag off | rig radio",
+   "plan": "same_3.5s",
+   "seed": 104,
+   "attempts": 2,
+   "catches": 0,
+   "lost": 0,
+   "first_try": false,
+   "aborts": [
+    [
+     "36 deg off the plan",
+     "2.81"
+    ],
+    [
+     "36 deg off the plan",
+     "3.00"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "fine sketch, flag off | rig radio",
+   "plan": "same_3.5s",
+   "seed": 107,
+   "attempts": 1,
+   "catches": 1,
+   "lost": 0,
+   "first_try": true,
+   "aborts": [],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "fine sketch, flag off | rig radio",
+   "plan": "same_3.5s",
+   "seed": 106,
+   "attempts": 1,
+   "catches": 1,
+   "lost": 0,
+   "first_try": true,
+   "aborts": [],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "fine sketch, flag off | rig radio",
+   "plan": "same_3.5s",
+   "seed": 108,
+   "attempts": 3,
+   "catches": 0,
+   "lost": 0,
+   "first_try": false,
+   "aborts": [
+    [
+     "35 deg off the plan",
+     "3.00"
+    ],
+    [
+     "36 deg off the plan",
+     "3.44"
+    ],
+    [
+     "37 deg off the plan",
+     "3.28"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "fine sketch, flag off | rig radio",
+   "plan": "same_3.5s",
+   "seed": 109,
+   "attempts": 1,
+   "catches": 1,
+   "lost": 0,
+   "first_try": true,
+   "aborts": [],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "fine sketch, flag off | rig radio",
+   "plan": "same_3.5s",
+   "seed": 110,
+   "attempts": 3,
+   "catches": 0,
+   "lost": 0,
+   "first_try": false,
+   "aborts": [
+    [
+     "36 deg off the plan",
+     "3.04"
+    ],
+    [
+     "35 deg off the plan",
+     "3.15"
+    ],
+    [
+     "37 deg off the plan",
+     "2.83"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "fine sketch, flag off | rig radio",
+   "plan": "same_3.5s",
+   "seed": 111,
+   "attempts": 3,
+   "catches": 0,
+   "lost": 0,
+   "first_try": false,
+   "aborts": [
+    [
+     "35 deg off the plan",
+     "3.07"
+    ],
+    [
+     "38 deg off the plan",
+     "3.12"
+    ],
+    [
+     "35 deg off the plan",
+     "3.16"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "fine sketch, --fine-timing | clean",
+   "plan": "same_3.5s",
+   "seed": 61,
+   "attempts": 1,
+   "catches": 1,
+   "lost": 0,
+   "first_try": true,
+   "aborts": [],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "fine sketch, --fine-timing | clean",
+   "plan": "same_3.5s",
+   "seed": 62,
+   "attempts": 1,
+   "catches": 1,
+   "lost": 0,
+   "first_try": true,
+   "aborts": [],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "fine sketch, --fine-timing | clean",
+   "plan": "same_3.5s",
+   "seed": 63,
+   "attempts": 1,
+   "catches": 1,
+   "lost": 0,
+   "first_try": true,
+   "aborts": [],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "fine sketch, --fine-timing | clean",
+   "plan": "same_3.5s",
+   "seed": 64,
+   "attempts": 1,
+   "catches": 1,
+   "lost": 0,
+   "first_try": true,
+   "aborts": [],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "fine sketch, --fine-timing | rig radio",
+   "plan": "same_3.5s",
+   "seed": 100,
+   "attempts": 3,
+   "catches": 0,
+   "lost": 0,
+   "first_try": false,
+   "aborts": [
+    [
+     "38 deg off the plan",
+     "3.28"
+    ],
+    [
+     "36 deg off the plan",
+     "3.18"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "fine sketch, --fine-timing | rig radio",
+   "plan": "same_3.5s",
+   "seed": 101,
+   "attempts": 3,
+   "catches": 0,
+   "lost": 0,
+   "first_try": false,
+   "aborts": [
+    [
+     "38 deg off the plan",
+     "3.07"
+    ],
+    [
+     "35 deg off the plan",
+     "3.16"
+    ],
+    [
+     "37 deg off the plan",
+     "3.16"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "fine sketch, --fine-timing | rig radio",
+   "plan": "same_3.5s",
+   "seed": 102,
+   "attempts": 3,
+   "catches": 0,
+   "lost": 0,
+   "first_try": false,
+   "aborts": [
+    [
+     "35 deg off the plan",
+     "3.06"
+    ],
+    [
+     "36 deg off the plan",
+     "2.93"
+    ],
+    [
+     "36 deg off the plan",
+     "3.23"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "fine sketch, --fine-timing | rig radio",
+   "plan": "same_3.5s",
+   "seed": 104,
+   "attempts": 3,
+   "catches": 0,
+   "lost": 0,
+   "first_try": false,
+   "aborts": [
+    [
+     "37 deg off the plan",
+     "2.81"
+    ],
+    [
+     "37 deg off the plan",
+     "3.07"
+    ],
+    [
+     "36 deg off the plan",
+     "2.83"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "fine sketch, --fine-timing | rig radio",
+   "plan": "same_3.5s",
+   "seed": 103,
+   "attempts": 3,
+   "catches": 1,
+   "lost": 1,
+   "first_try": false,
+   "aborts": [
+    [
+     "36 deg off the plan",
+     "2.92"
+    ],
+    [
+     "36 deg off the plan",
+     "3.08"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "fine sketch, --fine-timing | rig radio",
+   "plan": "same_3.5s",
+   "seed": 105,
+   "attempts": 3,
+   "catches": 0,
+   "lost": 0,
+   "first_try": false,
+   "aborts": [
+    [
+     "36 deg off the plan",
+     "3.25"
+    ],
+    [
+     "cart at -367 mm",
+     "2.92"
+    ],
+    [
+     "36 deg off the plan",
+     "3.05"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "fine sketch, --fine-timing | rig radio",
+   "plan": "same_3.5s",
+   "seed": 106,
+   "attempts": 1,
+   "catches": 1,
+   "lost": 0,
+   "first_try": true,
+   "aborts": [],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "fine sketch, --fine-timing | rig radio",
+   "plan": "same_3.5s",
+   "seed": 108,
+   "attempts": 3,
+   "catches": 0,
+   "lost": 0,
+   "first_try": false,
+   "aborts": [
+    [
+     "35 deg off the plan",
+     "3.00"
+    ],
+    [
+     "36 deg off the plan",
+     "3.05"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "fine sketch, --fine-timing | rig radio",
+   "plan": "same_3.5s",
+   "seed": 107,
+   "attempts": 1,
+   "catches": 1,
+   "lost": 0,
+   "first_try": true,
+   "aborts": [],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "fine sketch, --fine-timing | rig radio",
+   "plan": "same_3.5s",
+   "seed": 109,
+   "attempts": 3,
+   "catches": 0,
+   "lost": 0,
+   "first_try": false,
+   "aborts": [
+    [
+     "37 deg off the plan",
+     "3.42"
+    ],
+    [
+     "35 deg off the plan",
+     "3.13"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "fine sketch, --fine-timing | rig radio",
+   "plan": "same_3.5s",
+   "seed": 110,
+   "attempts": 3,
+   "catches": 0,
+   "lost": 0,
+   "first_try": false,
+   "aborts": [
+    [
+     "37 deg off the plan",
+     "3.05"
+    ],
+    [
+     "35 deg off the plan",
+     "1.98"
+    ],
+    [
+     "37 deg off the plan",
+     "3.02"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  },
+  {
+   "case": "fine sketch, --fine-timing | rig radio",
+   "plan": "same_3.5s",
+   "seed": 111,
+   "attempts": 3,
+   "catches": 0,
+   "lost": 0,
+   "first_try": false,
+   "aborts": [
+    [
+     "35 deg off the plan",
+     "3.06"
+    ],
+    [
+     "38 deg off the plan",
+     "3.31"
+    ],
+    [
+     "38 deg off the plan",
+     "2.80"
+    ]
+   ],
+   "faults": [],
+   "csv": null
+  }
+ ]
+}
