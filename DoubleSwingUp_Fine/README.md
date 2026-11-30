@@ -49,6 +49,12 @@ New sketch with the flag off gave exactly the same runs as the old sketch (same 
 - Whether finer speed steps make the swing smoother or quieter (the twin's motor model does not show resonance or stalls).
 - Which arm model to run is still open (PUC open question 25): default `--model new`, or `--model fit`.
 
+## Rig results 2026-11-30 [HW]
+
+- Mega step counts match the commanded speeds within 5 mm, with and without `--fine-timing`.
+- Runs 102541, 103523 (flag on) and 111126 (flag off) all fail the same way: both angles stay still for ~0.9 s after the swing starts while the Mega has driven the cart 0.3 m out and back. The arm motion then matches the cart motion shifted ~0.9-1.0 s later (`tools/delay_fit.py`: 111126 arm 2 rms 80 deg at 0 s, 12 deg at 0.96 s; 103523 16 deg at 0.84 s). Cause open: cart lags its pulses, or angle data is late.
+- Arm 1 (slot 1) reading also sticks: within 0.2 deg for 4 s while arm 2 swings +/-90 deg, then moves in jumps. Not caused by this script.
+
 ## Pi commands
 See the thread reply / PUC session; short version:
 ```
