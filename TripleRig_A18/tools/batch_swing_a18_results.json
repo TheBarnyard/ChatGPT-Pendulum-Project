@@ -1,0 +1,262 @@
+{
+ "rig radio s1": {
+  "held": false,
+  "caught": false,
+  "stop": [
+   "[   8.03s] [STOP] SWING swing loop, cycle=373: swing aborted: 35 deg off the plan at 3.72 s"
+  ],
+  "max_cmd_acc": 17.49383223684211,
+  "max_x_mm": 243.0378686128221,
+  "max_v": 0.8309570312500001
+ },
+ "rig radio s0": {
+  "held": false,
+  "caught": false,
+  "stop": [
+   "[   8.06s] [STOP] SWING swing loop, cycle=378: swing aborted: 36 deg off the plan at 3.77 s"
+  ],
+  "max_cmd_acc": 16.157497829861118,
+  "max_x_mm": 256.99301781729724,
+  "max_v": 0.8309570312500001
+ },
+ "rig radio s2": {
+  "held": false,
+  "caught": false,
+  "stop": [
+   "[   7.86s] [STOP] SWING swing loop, cycle=358: swing aborted: 36 deg off the plan at 3.57 s"
+  ],
+  "max_cmd_acc": 16.157497829861118,
+  "max_x_mm": 273.3439716018612,
+  "max_v": 0.8309570312500001
+ },
+ "rig radio s3": {
+  "held": false,
+  "caught": false,
+  "stop": [
+   "[   7.98s] [STOP] SWING swing loop, cycle=370: swing aborted: 35 deg off the plan at 3.69 s"
+  ],
+  "max_cmd_acc": 17.49383223684211,
+  "max_x_mm": 257.5439582794151,
+  "max_v": 0.8309570312500001
+ },
+ "rig radio s5": {
+  "held": false,
+  "caught": false,
+  "stop": [
+   "[   8.07s] [STOP] SWING swing loop, cycle=379: swing aborted: 37 deg off the plan at 3.78 s"
+  ],
+  "max_cmd_acc": 17.49383223684211,
+  "max_x_mm": 250.4734822598448,
+  "max_v": 0.8309570312500001
+ },
+ "rig radio s4": {
+  "held": false,
+  "caught": false,
+  "stop": [
+   "[   8.84s] [STOP] SWING swing loop, cycle=366: swing aborted: 37 deg off the plan at 3.65 s"
+  ],
+  "max_cmd_acc": 16.663576829879677,
+  "max_x_mm": 251.44098243982643,
+  "max_v": 0.8309570312500001
+ },
+ "rig radio, fine timing s0": {
+  "held": false,
+  "caught": false,
+  "stop": [
+   "[   8.08s] [STOP] SWING swing loop, cycle=380: swing aborted: 35 deg off the plan at 3.79 s"
+  ],
+  "max_cmd_acc": 16.1155303030303,
+  "max_x_mm": 324.84844162873884,
+  "max_v": 0.9971484375
+ },
+ "clean s0": {
+  "held": true,
+  "caught": true,
+  "stop": [
+   "[  20.00s] [STOP] Ctrl+C in balance loop after 1572 cycles"
+  ],
+  "max_cmd_acc": 10.453170977580859,
+  "max_x_mm": 261.7963344962267,
+  "max_v": 0.779022216796875
+ },
+ "rig radio, fine timing s1": {
+  "held": false,
+  "caught": false,
+  "stop": [
+   "[   7.97s] [STOP] SWING swing loop, cycle=367: swing aborted: 35 deg off the plan at 3.66 s"
+  ],
+  "max_cmd_acc": 16.10778245192308,
+  "max_x_mm": 244.05890162510022,
+  "max_v": 0.9681052791262136
+ },
+ "rig radio, mass +5% s0": {
+  "held": false,
+  "caught": false,
+  "stop": [
+   "[   8.00s] [STOP] SWING swing loop, cycle=372: swing aborted: 38 deg off the plan at 3.71 s"
+  ],
+  "max_cmd_acc": 17.49383223684211,
+  "max_x_mm": 241.28618718658407,
+  "max_v": 0.8309570312500001
+ },
+ "rig radio, mass +5% s1": {
+  "held": false,
+  "caught": false,
+  "stop": [
+   "[   8.11s] [STOP] SWING swing loop, cycle=381: swing aborted: 37 deg off the plan at 3.80 s"
+  ],
+  "max_cmd_acc": 16.448562935300593,
+  "max_x_mm": 243.15179406893023,
+  "max_v": 0.8309570312500001
+ },
+ "rig radio, mass -5% s0": {
+  "held": false,
+  "caught": false,
+  "stop": [
+   "[   8.03s] [STOP] SWING swing loop, cycle=375: swing aborted: 36 deg off the plan at 3.74 s"
+  ],
+  "max_cmd_acc": 16.157497829861118,
+  "max_x_mm": 270.81993494929344,
+  "max_v": 0.8309570312500001
+ },
+ "rig radio, mass -5% s1": {
+  "held": false,
+  "caught": false,
+  "stop": [
+   "[   7.98s] [STOP] SWING swing loop, cycle=368: swing aborted: 36 deg off the plan at 3.67 s"
+  ],
+  "max_cmd_acc": 17.49383223684211,
+  "max_x_mm": 243.3897535989723,
+  "max_v": 0.8309570312500001
+ },
+ "rig radio, inertia +10% s0": {
+  "held": false,
+  "caught": false,
+  "stop": [
+   "[   8.03s] [STOP] SWING swing loop, cycle=375: swing aborted: 37 deg off the plan at 3.74 s"
+  ],
+  "max_cmd_acc": 16.422075716403157,
+  "max_x_mm": 241.45198720524294,
+  "max_v": 0.8309570312500001
+ },
+ "rig radio, inertia +10% s1": {
+  "held": false,
+  "caught": false,
+  "stop": [
+   "[   7.97s] [STOP] SWING swing loop, cycle=367: swing aborted: 38 deg off the plan at 3.66 s"
+  ],
+  "max_cmd_acc": 17.49383223684211,
+  "max_x_mm": 267.450806505487,
+  "max_v": 0.8309570312500001
+ },
+ "rig radio, arm 3 CoM +5 mm s0": {
+  "held": false,
+  "caught": false,
+  "stop": [
+   "[   8.00s] [STOP] SWING swing loop, cycle=372: swing aborted: 35 deg off the plan at 3.71 s"
+  ],
+  "max_cmd_acc": 16.663576829879677,
+  "max_x_mm": 242.43492841329217,
+  "max_v": 0.8309570312500001
+ },
+ "rig radio, inertia -10% s0": {
+  "held": false,
+  "caught": false,
+  "stop": [
+   "[   8.00s] [STOP] SWING swing loop, cycle=372: swing aborted: 36 deg off the plan at 3.71 s"
+  ],
+  "max_cmd_acc": 17.49383223684211,
+  "max_x_mm": 241.2209158775214,
+  "max_v": 0.8309570312500001
+ },
+ "rig radio, inertia -10% s1": {
+  "held": false,
+  "caught": false,
+  "stop": [
+   "[   7.91s] [STOP] SWING swing loop, cycle=361: swing aborted: 36 deg off the plan at 3.60 s"
+  ],
+  "max_cmd_acc": 16.157497829861118,
+  "max_x_mm": 243.20832214206604,
+  "max_v": 0.8309570312500001
+ },
+ "rig radio, arm 3 CoM +5 mm s1": {
+  "held": false,
+  "caught": false,
+  "stop": [
+   "[   8.01s] [STOP] SWING swing loop, cycle=371: swing aborted: 37 deg off the plan at 3.70 s"
+  ],
+  "max_cmd_acc": 16.663576829879677,
+  "max_x_mm": 243.69619395061088,
+  "max_v": 0.8309570312500001
+ },
+ "rig radio, arm 2 CoM -5 mm s0": {
+  "held": false,
+  "caught": false,
+  "stop": [
+   "[   7.99s] [STOP] SWING swing loop, cycle=371: swing aborted: 37 deg off the plan at 3.70 s"
+  ],
+  "max_cmd_acc": 16.663576829879677,
+  "max_x_mm": 241.32068296279311,
+  "max_v": 0.8309570312500001
+ },
+ "rig radio, arm 2 CoM -5 mm s1": {
+  "held": false,
+  "caught": false,
+  "stop": [
+   "[   7.97s] [STOP] SWING swing loop, cycle=367: swing aborted: 36 deg off the plan at 3.66 s"
+  ],
+  "max_cmd_acc": 16.663576829879677,
+  "max_x_mm": 244.0513246822088,
+  "max_v": 0.8309570312500001
+ },
+ "rig radio, +3 ms delay s0": {
+  "held": false,
+  "caught": false,
+  "stop": [
+   "[   8.08s] [STOP] SWING swing loop, cycle=380: swing aborted: 36 deg off the plan at 3.79 s"
+  ],
+  "max_cmd_acc": 16.157497829861118,
+  "max_x_mm": 296.70429163660117,
+  "max_v": 0.8309570312500001
+ },
+ "rig radio, +3 ms delay s1": {
+  "held": false,
+  "caught": false,
+  "stop": [
+   "[   8.11s] [STOP] SWING swing loop, cycle=381: swing aborted: 37 deg off the plan at 3.80 s"
+  ],
+  "max_cmd_acc": 17.49383223684211,
+  "max_x_mm": 243.55291624529406,
+  "max_v": 0.8309570312500001
+ },
+ "rig radio, encoder zero err 0.5/0.3/-0.3 deg s0": {
+  "held": false,
+  "caught": false,
+  "stop": [
+   "[   8.06s] [STOP] SWING swing loop, cycle=378: swing aborted: 35 deg off the plan at 3.77 s"
+  ],
+  "max_cmd_acc": 17.49383223684211,
+  "max_x_mm": 258.44742428274077,
+  "max_v": 0.8309570312500001
+ },
+ "rig radio, encoder zero err 0.5/0.3/-0.3 deg s1": {
+  "held": false,
+  "caught": false,
+  "stop": [
+   "[   8.29s] [STOP] SWING swing loop, cycle=399: swing aborted: 38 deg off the plan at 3.98 s"
+  ],
+  "max_cmd_acc": 16.373537561576363,
+  "max_x_mm": 231.34351433859084,
+  "max_v": 0.8309570312500001
+ },
+ "rig radio, arms 1 deg off hanging s0": {
+  "held": false,
+  "caught": false,
+  "stop": [
+   "[  20.00s] [STOP] Ctrl+C in holding the cart after 0 cycles"
+  ],
+  "max_cmd_acc": 0.0,
+  "max_x_mm": 0.0,
+  "max_v": 0.0
+ }
+}

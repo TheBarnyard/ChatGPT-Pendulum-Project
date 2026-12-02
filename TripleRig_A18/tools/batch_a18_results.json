@@ -1,0 +1,178 @@
+{
+ "a18 rig radio s0": {
+  "held": false,
+  "stop": [
+   "[   7.31s] [FAULT] stage=reading receiver angles, cycle=32: RuntimeError: Angle limit: arm1=-25.7deg arm2=+2.8deg arm3=+4.7deg"
+  ],
+  "max_x_mm": 111.69567996767633,
+  "max_v": 0.779022216796875,
+  "max_th_deg": 31.91195518241572,
+  "stalled": false,
+  "balanced": "[   7.35s] [STOP] balanced 0.3 s. Trims found (deg, arm1/joint2/joint3): 0.000,0.000,0.000. Next run can start there with: --offsets 0.000,0.000,0.000"
+ },
+ "a18 clean s0": {
+  "held": true,
+  "stop": [
+   "[  25.00s] [STOP] Ctrl+C at reading receiver angles after 1801 cycles"
+  ],
+  "max_x_mm": 167.61131169608217,
+  "max_v": 0.51934814453125,
+  "max_th_deg": 5.26066601294205,
+  "stalled": false,
+  "balanced": "[  25.00s] [STOP] balanced 18.0 s. Trims found (deg, arm1/joint2/joint3): 0.005,-0.002,-0.001. Next run can start there with: --offsets 0.005,-0.002,-0.001"
+ },
+ "a18 rig radio s1": {
+  "held": true,
+  "stop": [
+   "[  40.00s] [STOP] Ctrl+C at reading receiver angles after 3301 cycles"
+  ],
+  "max_x_mm": 168.71732396208256,
+  "max_v": 0.41547851562500004,
+  "max_th_deg": 5.2930716491544745,
+  "stalled": false,
+  "balanced": "[  40.02s] [STOP] balanced 33.0 s. Trims found (deg, arm1/joint2/joint3): -0.050,-0.005,0.005. Next run can start there with: --offsets -0.050,-0.005,0.005"
+ },
+ "a18 rig radio s3": {
+  "held": false,
+  "stop": [
+   "[   8.08s] [FAULT] stage=reading receiver angles, cycle=109: RuntimeError: Angle limit: arm1=+1.5deg arm2=+26.5deg arm3=-18.7deg"
+  ],
+  "max_x_mm": 226.39162061517948,
+  "max_v": 0.779022216796875,
+  "max_th_deg": 57.22712693088356,
+  "stalled": false,
+  "balanced": "[   8.17s] [STOP] balanced 1.1 s. Trims found (deg, arm1/joint2/joint3): 0.006,0.145,-0.257. Next run can start there with: --offsets 0.006,0.145,-0.257"
+ },
+ "a18 rig radio, truth mass/I +15% s0": {
+  "held": false,
+  "stop": [
+   "[   7.31s] [FAULT] stage=reading receiver angles, cycle=32: RuntimeError: Angle limit: arm1=-25.7deg arm2=+2.9deg arm3=+4.7deg"
+  ],
+  "max_x_mm": 111.70420551861264,
+  "max_v": 0.779022216796875,
+  "max_th_deg": 31.944378171257558,
+  "stalled": false,
+  "balanced": "[   7.35s] [STOP] balanced 0.3 s. Trims found (deg, arm1/joint2/joint3): 0.000,0.000,0.000. Next run can start there with: --offsets 0.000,0.000,0.000"
+ },
+ "a18 rig radio s2": {
+  "held": true,
+  "stop": [
+   "[  40.00s] [STOP] Ctrl+C at reading receiver angles after 3299 cycles"
+  ],
+  "max_x_mm": 218.76954568550184,
+  "max_v": 0.779022216796875,
+  "max_th_deg": 9.183013061760006,
+  "stalled": false,
+  "balanced": "[  40.01s] [STOP] balanced 33.0 s. Trims found (deg, arm1/joint2/joint3): 0.047,-0.012,-0.021. Next run can start there with: --offsets 0.047,-0.012,-0.021"
+ },
+ "a18 rig radio, truth mass/I -15% s0": {
+  "held": false,
+  "stop": [
+   "[   7.31s] [FAULT] stage=reading receiver angles, cycle=32: RuntimeError: Angle limit: arm1=-25.6deg arm2=+2.9deg arm3=+4.7deg"
+  ],
+  "max_x_mm": 111.49827951652887,
+  "max_v": 0.779022216796875,
+  "max_th_deg": 34.234244811630504,
+  "stalled": false,
+  "balanced": "[   7.36s] [STOP] balanced 0.3 s. Trims found (deg, arm1/joint2/joint3): 0.000,0.000,0.000. Next run can start there with: --offsets 0.000,0.000,0.000"
+ },
+ "a18 rig radio, truth mass/I +15% s1": {
+  "held": true,
+  "stop": [
+   "[  40.00s] [STOP] Ctrl+C at reading receiver angles after 3301 cycles"
+  ],
+  "max_x_mm": 168.1562037892032,
+  "max_v": 0.41547851562500004,
+  "max_th_deg": 5.29736972573312,
+  "stalled": false,
+  "balanced": "[  40.02s] [STOP] balanced 33.0 s. Trims found (deg, arm1/joint2/joint3): -0.041,-0.008,0.003. Next run can start there with: --offsets -0.041,-0.008,0.003"
+ },
+ "a18 rig radio, truth CoM +10mm (arms 2,3) s0": {
+  "held": false,
+  "stop": [
+   "[   7.31s] [FAULT] stage=reading receiver angles, cycle=32: RuntimeError: Angle limit: arm1=-26.5deg arm2=+2.5deg arm3=+4.7deg"
+  ],
+  "max_x_mm": 114.56221818417747,
+  "max_v": 0.779022216796875,
+  "max_th_deg": 33.35317397693405,
+  "stalled": false,
+  "balanced": "[   7.35s] [STOP] balanced 0.3 s. Trims found (deg, arm1/joint2/joint3): 0.000,0.000,0.000. Next run can start there with: --offsets 0.000,0.000,0.000"
+ },
+ "a18 rig radio, truth mass/I -15% s1": {
+  "held": true,
+  "stop": [
+   "[  40.00s] [STOP] Ctrl+C at reading receiver angles after 3301 cycles"
+  ],
+  "max_x_mm": 169.74354493393372,
+  "max_v": 0.4298053609913793,
+  "max_th_deg": 5.351040383929731,
+  "stalled": false,
+  "balanced": "[  40.02s] [STOP] balanced 33.0 s. Trims found (deg, arm1/joint2/joint3): -0.045,-0.005,0.005. Next run can start there with: --offsets -0.045,-0.005,0.005"
+ },
+ "a18 rig radio, enc err 1/0.5/0.5 deg s0": {
+  "held": false,
+  "stop": [
+   "[   7.40s] [FAULT] stage=reading receiver angles, cycle=41: RuntimeError: Angle limit: arm1=-27.4deg arm2=-25.1deg arm3=+15.7deg"
+  ],
+  "max_x_mm": 255.6147983397337,
+  "max_v": 0.779022216796875,
+  "max_th_deg": 44.10693312270497,
+  "stalled": false,
+  "balanced": "[   7.49s] [STOP] balanced 0.4 s. Trims found (deg, arm1/joint2/joint3): 0.000,0.000,0.000. Next run can start there with: --offsets 0.000,0.000,0.000"
+ },
+ "a18 rig radio, enc err 1/0.5/0.5 deg s1": {
+  "held": false,
+  "stop": [
+   "[   7.51s] [FAULT] stage=reading receiver angles, cycle=52: RuntimeError: Angle limit: arm1=+22.5deg arm2=-28.8deg arm3=-11.5deg"
+  ],
+  "max_x_mm": 210.1364425213374,
+  "max_v": 0.779022216796875,
+  "max_th_deg": 53.10235955315235,
+  "stalled": false,
+  "balanced": "[   7.60s] [STOP] balanced 0.5 s. Trims found (deg, arm1/joint2/joint3): 0.000,0.000,0.000. Next run can start there with: --offsets 0.000,0.000,0.000"
+ },
+ "a18 rig radio, release 0.10 s s0": {
+  "held": false,
+  "stop": [
+   "[   7.68s] [FAULT] stage=reading receiver angles, cycle=69: RuntimeError: Angle limit: arm1=-6.5deg arm2=-27.3deg arm3=+0.8deg"
+  ],
+  "max_x_mm": 217.58685937962028,
+  "max_v": 0.779022216796875,
+  "max_th_deg": 56.10337107403292,
+  "stalled": false,
+  "balanced": "[   7.77s] [STOP] balanced 0.7 s. Trims found (deg, arm1/joint2/joint3): 0.000,0.000,0.000. Next run can start there with: --offsets 0.000,0.000,0.000"
+ },
+ "a18 rig radio, truth CoM +10mm (arms 2,3) s1": {
+  "held": true,
+  "stop": [
+   "[  40.00s] [STOP] Ctrl+C at reading receiver angles after 3301 cycles"
+  ],
+  "max_x_mm": 174.16992042347619,
+  "max_v": 0.4793982872596154,
+  "max_th_deg": 5.631233065212995,
+  "stalled": false,
+  "balanced": "[  40.02s] [STOP] balanced 33.0 s. Trims found (deg, arm1/joint2/joint3): -0.046,-0.006,0.004. Next run can start there with: --offsets -0.046,-0.006,0.004"
+ },
+ "a18 rig radio, stall 18 s0": {
+  "held": false,
+  "stop": [
+   "[   7.31s] [FAULT] stage=reading receiver angles, cycle=32: RuntimeError: Angle limit: arm1=-25.7deg arm2=+2.8deg arm3=+4.7deg"
+  ],
+  "max_x_mm": 111.69567996767633,
+  "max_v": 0.779022216796875,
+  "max_th_deg": 31.91195518241572,
+  "stalled": true,
+  "balanced": "[   7.35s] [STOP] balanced 0.3 s. Trims found (deg, arm1/joint2/joint3): 0.000,0.000,0.000. Next run can start there with: --offsets 0.000,0.000,0.000"
+ },
+ "a18 rig radio, release 0.10 s s1": {
+  "held": true,
+  "stop": [
+   "[  40.00s] [STOP] Ctrl+C at reading receiver angles after 3301 cycles"
+  ],
+  "max_x_mm": 258.4099467080569,
+  "max_v": 0.5665616122159092,
+  "max_th_deg": 6.394081333475702,
+  "stalled": false,
+  "balanced": "[  40.02s] [STOP] balanced 33.0 s. Trims found (deg, arm1/joint2/joint3): -0.040,-0.006,0.004. Next run can start there with: --offsets -0.040,-0.006,0.004"
+ }
+}
