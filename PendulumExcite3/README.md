@@ -63,3 +63,14 @@ and the run goes up next time.
   second `--push-pending` doing nothing.
 - The read calls also worked against the real GitHub API. Write calls could not be tested against real GitHub from
   the cloud (the proxy blocks API writes), so the first real write is your `--push-test`.
+
+# PendulumExcite3_hot.py: high-energy version (2026-12-02)
+
+It is a copy of PendulumExcite3.py (unchanged), for big motions, chaos and rattle. It runs in the same folder, with the same token and the same push.
+- Cart limits: 1.0 m/s and 12 m/s^2. Every sent speed changes by at most 15 m/s^2 per 10 ms, after timer rounding. Plan +/-0.25 m, soft brake 0.30 m, abort 0.36 m.
+  **Centre the cart before starting.** The limit switches and the stop button freeze the Arduino as before.
+- Energy level: 0.35 at the start, rising to 1.0 over 10 min. It scales every motion's speed and accel. Flags: `--start-level`, `--ramp-s`, `--accel`, `--speed` (these can only lower the caps).
+- New motions: pump (closed-loop swing pumping that takes the arms over the top), shake (2.5-8 Hz square shaking at full accel), bang (random full-range moves with reversals at speed).
+- Energy hold instead of the 90 deg hold: the arms' energy is capped at 1.4 x level x E_UP (all arms upright = 3.26 J). Above the cap the cart brakes at 4 m/s^2 and holds until the energy is under 80 % of the cap and the arms are under 1500 deg/s for 1 s. Any arm over 3000 deg/s also triggers a hold.
+- Logs: `run_logs/hot_<stamp>/`, pushed to rig-logs `excite_triple_hot/`.
+- [SIM] Two 12-minute runs with rig radio: clean, sent accel <= 13.9 m/s^2, travel <= 0.26 m. Holds took 39-47 % of the time (the arms keep their energy a long time at the fitted damping). Pump takes the arms over the top in 1-3 s at full level. Not run on the rig yet.

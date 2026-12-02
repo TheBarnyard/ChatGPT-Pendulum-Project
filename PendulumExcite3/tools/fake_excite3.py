@@ -25,7 +25,7 @@ class ExciteSim(fr.Sim):
         return ''
 
 
-def run(T_end=60.0, radio=None, seed=0, args=(), logdir=None):
+def run(T_end=60.0, radio=None, seed=0, args=(), logdir=None, script=None):
     rig = fr.true_rig('a18')
     sim = ExciteSim(rig, seed=seed, noise_counts=1.0, radio=radio, T_end=T_end)
     fake_time = types.SimpleNamespace(monotonic=sim.monotonic, sleep=sim.sleep, time=lambda: 1.7e9 + sim.monotonic(),
@@ -61,7 +61,7 @@ def run(T_end=60.0, radio=None, seed=0, args=(), logdir=None):
         def close(self):
             self.is_open = False
 
-    spec = importlib.util.spec_from_file_location('pe3', SCRIPT)
+    spec = importlib.util.spec_from_file_location('pe3', script or SCRIPT)
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
     mod.time = fake_time
@@ -96,7 +96,9 @@ def run(T_end=60.0, radio=None, seed=0, args=(), logdir=None):
 
 if __name__ == '__main__':
     T = float(sys.argv[1]) if len(sys.argv) > 1 else 60.0
-    r = run(T, radio=fr.RIG_RADIO if 'radio' in sys.argv else None)
+    hot = 'hot' in sys.argv
+    r = run(T, radio=fr.RIG_RADIO if 'radio' in sys.argv else None,
+            script=SCRIPT.with_name('PendulumExcite3_hot.py') if hot else None)
     lines = r['log'].splitlines()
     print('\n'.join(lines[:30])); print('...'); print('\n'.join(lines[-15:]))
     print({k: v for k, v in r.items() if k != 'log'})
