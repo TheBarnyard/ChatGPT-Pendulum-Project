@@ -50,6 +50,7 @@ Swing-up (`tools/fake_rig_swing.py`, `tools/batch_swing_a18.py`; also the team c
   a loss-free link (about 2 ms delay) catches. Cause: readings that wait in the transmitter's retry queue arrive several
   ms older than the receiver's age says, which costs 5-8 deg of estimate error at the fast moments; the triple plan has no
   margin left to recover that late in the swing.
+- A slower 5.0 s plan (`tools/plan_5.0.json`, peak 6.4 m/s^2) was no better: clean radio catches, rig radio 0/6 (aborts at 3.1-3.3 s).
 - So on the rig expect an abort near the end unless the radio link is much cleaner than the 2026-11-04 fit. It is safe
   to try: aborts brake at 8 m/s^2 and every command is <= 17.5 m/s^2.
 
