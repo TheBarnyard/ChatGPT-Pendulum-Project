@@ -85,7 +85,9 @@ GATE = False                      # swing (off: did not help in sim): a reading 
 GATE_MIN_DEG = 1.5                #   ... if it is off by more than this
 GATE_MS = 6.0                     #   ... plus the joint speed times this
 GATE_MAX_RUN = 3                  #   ... but never more than this many frames in a row
-MAX_CONSECUTIVE_UNUSABLE = 8      # per angle, frames in a row without a fresh reading -> brake, end the run
+MAX_CONSECUTIVE_UNUSABLE = 30     # SWING: per angle, frames in a row without a fresh reading -> brake, end the run
+#                                   (was 8; 30 asked by Barney 2026-12-02 after rig run 171127 stopped on angle 3; --max-gap)
+MAX_CONSECUTIVE_UNUSABLE_BALANCE = 8   # BALANCE: a triple falls in well under 0.3 s, so a long gap still stops it
 HANG_STILL_DEG = 1.5              # before the swing: every arm within this of hanging ...
 HANG_STILL_SPREAD_COUNTS = 25     # ... and this still over HANG_CHECK_FRAMES frames
 HANG_CHECK_FRAMES = 30
@@ -271,6 +273,16 @@ def read_angles(esp32, refs, x_pred, extra_ms=0.0, gate=False):
     return th, fresh, raw, ages, pwrel
 
 
+def gap_reason(i):
+    """Receiver status and age of angle i (0..2) in the newest frame, for the stop message."""
+    pkt = pm3.latest_angle_packet
+    if pkt is None:
+        return "no receiver frame"
+    sl = pm3.RECEIVER_SLOTS[i] - 1
+    from angle_protocol import STATUS_NAMES
+    return f"slot {sl + 1} status {STATUS_NAMES[pkt.statuses[sl]]}, age {pkt.ages_ms[sl]} ms"
+
+
 def wait_hanging_still(esp32, arduino, refs, steps_zero):
     """Cart held; wait until all three arms hang still. Returns the step count."""
     t_end = time.monotonic() + HANG_WAIT_S
@@ -313,7 +325,8 @@ def run_swingup(dry=False):
     log("START", f"plan {PLAN_FILE.name}: {Nk * T:.2f} s, cart within +/-{pk['x'] * 1000:.0f} mm, up to {pk['v']:.2f} m/s "
                  f"and {pk['a']:.1f} m/s^2; {Nk} tracking gains; balance K = {np.round(bal_K, 2).tolist()}")
     log("START", f"limits: accel {CART_ACCEL_MAX_M_S2} (hard {CART_ACCEL_HARD_M_S2} after rounding) m/s^2, speed "
-                 f"{CART_SPEED_MAX_M_S} m/s, abort {ABORT_PLAN_DEG} deg / {ABORT_CART_M} m, lost {LOST_DEG} deg; "
+                 f"{CART_SPEED_MAX_M_S} m/s, abort {ABORT_PLAN_DEG} deg / {ABORT_CART_M} m, lost {LOST_DEG} deg, "
+                 f"radio gap {MAX_CONSECUTIVE_UNUSABLE} frames (balance {MAX_CONSECUTIVE_UNUSABLE_BALANCE}); "
                  f"slots {pm3.RECEIVER_SLOTS} signs {pm3.ENCODER_SIGNS}; fine timing {'ON' if FINE_TIMING else 'OFF'}")
     if dry:
         return
@@ -445,7 +458,7 @@ def run_swingup(dry=False):
                     raise RuntimeError(f"swing aborted: {why}")
                 if max(miss_run) > MAX_CONSECUTIVE_UNUSABLE:
                     raise RuntimeError(f"swing aborted: angle {miss_run.index(max(miss_run)) + 1} without a fresh reading "
-                                       f"for {max(miss_run)} frames (radio gap)")
+                                       f"for {max(miss_run)} frames (radio gap; {gap_reason(miss_run.index(max(miss_run)))})")
                 k += 1
                 if k >= Nk:
                     for i in range(N):
@@ -463,9 +476,9 @@ def run_swingup(dry=False):
                 if worst > math.radians(LOST_DEG):
                     raise RuntimeError(f"balance lost after {time.monotonic() - t_caught:.1f} s "
                                        f"({math.degrees(worst):.0f} deg)")
-                if max(miss_run) > MAX_CONSECUTIVE_UNUSABLE:
+                if max(miss_run) > MAX_CONSECUTIVE_UNUSABLE_BALANCE:
                     raise RuntimeError(f"angle {miss_run.index(max(miss_run)) + 1} without a fresh reading for "
-                                       f"{max(miss_run)} frames while balancing")
+                                       f"{max(miss_run)} frames while balancing ({gap_reason(miss_run.index(max(miss_run)))})")
                 a = -float(bal_K @ np.concatenate([x_hat, [a_prev]]))
             if abs(cart_now) > TRACK_SOFT_LIMIT_M:
                 raise RuntimeError(f"cart at {cart_now:+.3f} m passed TRACK_SOFT_LIMIT_M={TRACK_SOFT_LIMIT_M}")
@@ -560,7 +573,7 @@ def run_swingup(dry=False):
 
 
 def main():
-    global FINE_TIMING, PLAN_FILE
+    global FINE_TIMING, PLAN_FILE, MAX_CONSECUTIVE_UNUSABLE
     ap = argparse.ArgumentParser(description="Triple pendulum swing-up and balance (2026-12-02 three-arm model).")
     ap.add_argument("--fine-timing", action="store_true", help="Arduino /8 timer (8x finer speeds); needs ArduinoSlave_Fine.ino")
     ap.add_argument("--plan", help=f"plan + gains file (default {PLAN_FILE.name})")
@@ -568,8 +581,11 @@ def main():
     ap.add_argument("--joint2-sign", type=int, choices=(1, -1))
     ap.add_argument("--joint3-sign", type=int, choices=(1, -1))
     ap.add_argument("--dry", action="store_true", help="load and print the plan and gains, open no ports")
+    ap.add_argument("--max-gap", type=int, help=f"swing: frames in a row without a fresh angle before it stops (default {MAX_CONSECUTIVE_UNUSABLE})")
     args = ap.parse_args()
     FINE_TIMING = args.fine_timing
+    if args.max_gap is not None:
+        MAX_CONSECUTIVE_UNUSABLE = args.max_gap
     if args.plan:
         PLAN_FILE = (HERE / args.plan) if not Path(args.plan).is_absolute() else Path(args.plan)
     if args.slots:

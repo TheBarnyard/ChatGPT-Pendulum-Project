@@ -16,8 +16,9 @@ Each joint's shaft assembly is counted in the arm above it. Printed bodies were 
 | File | What |
 |---|---|
 | `PythonMaster3_triple_A18.py` | Triple BALANCE. Copy of `TripleBalance_Alu/PythonMaster3_triple_Alu.py` with `--arms a18` (default) and a countdown-start fix (see below). Same `--check`, `--log`, `--countdown`, `--slots`, sign flags. Cart accel cap 15 m/s^2. |
-| `PythonMaster3_swingup_A18.py` | Triple SWING-UP + catch + balance (new). Team method of `PythonMaster2_swingup.py`/V2b for 3 arms: stored plan, time-varying LQR, nonlinear observer (radio-aware), balance LQR after the plan. Uses the balance script's receiver/Arduino helpers. Every command is checked after timer rounding: speed change <= 17.5 m/s^2 per 10 ms (rig limit 18). One attempt per run. |
+| `PythonMaster3_swingup_A18.py` | Triple SWING-UP + catch + balance (new). Team method of `PythonMaster2_swingup.py`/V2b for 3 arms: stored plan, time-varying LQR, nonlinear observer (radio-aware), balance LQR after the plan. Uses the balance script's receiver/Arduino helpers. Every command is checked after timer rounding: speed change <= 17.5 m/s^2 per 10 ms (rig limit 18). One attempt per run. Swing stops after 30 frames in a row without a fresh angle (`--max-gap`, was 8; balance phase 8). |
 | `triple_swingup_A18_4.5s.json` | Plan + gains: 4.5 s, cart within +/-0.25 m, 0.75 m/s, peak 6.1 m/s^2 (rig limits of the double plans). |
+| `gap_report.py` | Summary of a run CSV: per angle receiver status counts, radio ages, longest unusable run, last 25 cycles. `python3 gap_report.py` (newest swing-up CSV). |
 | `nlink_cart.py` | Nonlinear n-arm model (PUC `Math/shared/nlink_cart.py`, identical). |
 | `angle_protocol.py`, `angle_packet_fallback.py`, `run_csv_logger.py` | Team helpers (unchanged copies). |
 | `AngleSensorDiagnostic.py` | Receiver diagnostic (unchanged copy from DoubleSwingUp_Alu). |
