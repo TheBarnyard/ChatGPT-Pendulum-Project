@@ -1,0 +1,597 @@
+[    3.02s] [LOG] saving to /home/engt481/Desktop/PendulumExcite3/run_logs/hot_20261202_181835
+[    3.02s] [READY] Motor power OFF. Centre the cart. Let the arm(s) hang completely still.
+[    5.00s] [CAL] channel 1: hanging=12025.0 counts, noise std=0.00, max dev=0, valid 100%  <- arm
+[    5.00s] [CAL] channel 2: hanging=3747.0 counts, noise std=0.00, max dev=0, valid 100%  <- arm
+[    5.00s] [CAL] channel 3: hanging=466.0 counts, noise std=0.00, max dev=0, valid 100%  <- arm
+[    5.00s] [CAL] arm channels [1, 3, 2] (3 arms)
+[    5.01s] [READY] Turn motor power ON. Keep the arm(s) hanging. Keep hands clear of the track.
+[    7.33s] [RUN] Arduino replied (step count -12 = cart zero). Running until Ctrl+C.
+[    7.34s] [SEG] #1 baseline 5.0s peak |x|=0mm |v|=0.00m/s |a|=0.0m/s2
+[    7.34s] [RUN] t=    0.0s #1 baseline        0.0s cart=  +0.0mm v=    +0mm/s arm1=  +0.0 arm2=  +0.0 arm3=  +0.0 deg swing=  0.0 f0=0.680Hz  125Hz loop<= 2.4ms miss=0 glitch=0
+[    8.35s] [RUN] t=    1.0s #1 baseline        1.0s cart=  +0.0mm v=    +0mm/s arm1=  +0.0 arm2=  +0.0 arm3=  +0.0 deg swing=  0.0 f0=0.680Hz  100Hz loop<= 5.7ms miss=0 glitch=0
+[    9.36s] [RUN] t=    2.0s #1 baseline        2.0s cart=  +0.1mm v=    -0mm/s arm1=  +0.0 arm2=  +0.0 arm3=  +0.0 deg swing=  0.0 f0=0.680Hz  100Hz loop<= 4.9ms miss=0 glitch=0
+[   10.37s] [RUN] t=    3.0s #1 baseline        3.0s cart=  +0.0mm v=    +0mm/s arm1=  +0.0 arm2=  +0.0 arm3=  +0.0 deg swing=  0.0 f0=0.680Hz  100Hz loop<= 5.2ms miss=0 glitch=0
+[   11.38s] [RUN] t=    4.0s #1 baseline        4.0s cart=  +0.0mm v=    +0mm/s arm1=  +0.0 arm2=  +0.0 arm3=  +0.0 deg swing=  0.0 f0=0.680Hz  100Hz loop<= 5.1ms miss=0 glitch=0
+[   12.35s] [SEG] #2 step 10.5s peak |x|=172mm |v|=0.06m/s |a|=2.5m/s2
+[   12.39s] [RUN] t=    5.1s #2 step            0.0s cart=  +2.1mm v=   +64mm/s arm1=  +0.5 arm2=  +0.5 arm3=  -0.1 deg swing=  0.5 f0=0.680Hz  100Hz loop<= 9.8ms miss=0 glitch=0
+[   13.40s] [RUN] t=    6.1s #2 step            1.0s cart= +65.7mm v=   +63mm/s arm1=  -0.6 arm2=  -1.3 arm3=  -2.2 deg swing=  3.8 f0=0.680Hz  100Hz loop<= 5.1ms miss=0 glitch=0
+[   14.41s] [RUN] t=    7.1s #2 step            2.1s cart=+129.1mm v=   +63mm/s arm1=  +0.2 arm2=  +1.0 arm3=  +1.3 deg swing=  2.8 f0=0.680Hz  100Hz loop<= 5.2ms miss=0 glitch=0
+[   15.42s] [RUN] t=    8.1s #2 step            3.1s cart=+172.1mm v=    -0mm/s arm1=  -0.3 arm2=  +0.1 arm3=  -0.8 deg swing=  2.2 f0=0.680Hz  100Hz loop<= 5.1ms miss=0 glitch=0
+[   16.43s] [RUN] t=    9.1s #2 step            4.1s cart=+172.1mm v=    -0mm/s arm1=  -0.1 arm2=  -0.1 arm3=  -0.3 deg swing=  2.2 f0=0.680Hz  100Hz loop<= 5.1ms miss=0 glitch=0
+[   17.44s] [RUN] t=   10.1s #2 step            5.1s cart=+172.0mm v=    +0mm/s arm1=  +0.1 arm2=  +0.3 arm3=  +0.8 deg swing=  1.5 f0=0.680Hz  100Hz loop<= 5.2ms miss=0 glitch=0
+[   18.45s] [RUN] t=   11.1s #2 step            6.1s cart=+172.0mm v=    +0mm/s arm1=  -0.2 arm2=  +0.2 arm3=  +0.3 deg swing=  1.3 f0=0.680Hz  100Hz loop<= 5.2ms miss=0 glitch=0
+[   19.46s] [RUN] t=   12.1s #2 step            7.1s cart=+172.1mm v=    -0mm/s arm1=  -0.2 arm2=  -0.7 arm3=  -1.0 deg swing=  1.0 f0=0.680Hz  100Hz loop<= 5.5ms miss=0 glitch=0
+[   20.47s] [RUN] t=   13.1s #2 step            8.1s cart=+172.1mm v=    -0mm/s arm1=  -0.0 arm2=  +0.0 arm3=  +0.0 deg swing=  1.0 f0=0.680Hz  100Hz loop<= 5.3ms miss=0 glitch=0
+[   21.48s] [RUN] t=   14.1s #2 step            9.1s cart=+172.1mm v=    -0mm/s arm1=  +0.0 arm2=  +0.2 arm3=  +0.6 deg swing=  0.8 f0=0.680Hz  100Hz loop<= 4.9ms miss=0 glitch=0
+[   22.48s] [RUN] t=   15.1s #2 step           10.1s cart=+172.0mm v=    +0mm/s arm1=  -0.1 arm2=  -0.0 arm3=  +0.0 deg swing=  0.6 f0=0.680Hz  100Hz loop<= 4.9ms miss=0 glitch=0
+[   22.86s] [SEG] #3 recenter 2.4s peak |x|=172mm |v|=0.14m/s |a|=1.3m/s2
+[   23.49s] [RUN] t=   16.2s #3 recenter        0.6s cart= +91.2mm v=  -139mm/s arm1=  -0.9 arm2=  -6.5 arm3=  -7.0 deg swing=  8.7 f0=0.680Hz  100Hz loop<= 5.9ms miss=0 glitch=0
+[   24.50s] [RUN] t=   17.2s #3 recenter        1.6s cart=  +0.1mm v=    -0mm/s arm1=  -0.1 arm2=  +2.5 arm3=  +4.7 deg swing=  6.6 f0=0.680Hz  100Hz loop<= 4.9ms miss=0 glitch=0
+[   25.23s] [SEG] #4 prbs 28.7s peak |x|=77mm |v|=0.23m/s |a|=3.8m/s2
+[   25.51s] [RUN] t=   18.2s #4 prbs            0.3s cart= +63.2mm v=  +233mm/s arm1=  +5.0 arm2=  -0.7 arm3=  +4.9 deg swing=  8.9 f0=0.680Hz   99Hz loop<=23.1ms miss=0 glitch=0
+[   26.51s] [RUN] t=   19.2s #4 prbs            1.3s cart= +76.5mm v=    +0mm/s arm1=  -6.4 arm2=  +2.7 arm3=  +4.6 deg swing= 22.1 f0=0.680Hz  100Hz loop<= 5.2ms miss=0 glitch=0
+[   27.52s] [RUN] t=   20.2s #4 prbs            2.3s cart= -12.5mm v=  -232mm/s arm1=  -4.6 arm2= -18.0 arm3= -25.6 deg swing= 25.6 f0=0.680Hz  100Hz loop<= 5.2ms miss=0 glitch=0
+[   28.53s] [RUN] t=   21.2s #4 prbs            3.3s cart= -76.5mm v=    +0mm/s arm1=  +5.0 arm2=  +0.3 arm3=  +9.4 deg swing= 35.2 f0=0.680Hz  100Hz loop<= 5.9ms miss=0 glitch=0
+[   29.54s] [RUN] t=   22.2s #4 prbs            4.3s cart= +40.0mm v=  +232mm/s arm1=  +9.5 arm2= +39.0 arm3= +35.8 deg swing= 39.0 f0=0.680Hz  100Hz loop<= 5.1ms miss=0 glitch=0
+[   30.55s] [RUN] t=   23.2s #4 prbs            5.3s cart= +20.0mm v=  -232mm/s arm1= -15.9 arm2= -26.5 arm3= -26.1 deg swing= 39.1 f0=0.680Hz  100Hz loop<= 5.2ms miss=0 glitch=0
+[   31.56s] [RUN] t=   24.2s #4 prbs            6.3s cart= -76.4mm v=    -0mm/s arm1=  +3.3 arm2=  +8.7 arm3=  +2.0 deg swing= 38.3 f0=0.680Hz  100Hz loop<= 5.1ms miss=0 glitch=0
+[   32.56s] [RUN] t=   25.2s #4 prbs            7.3s cart= -76.4mm v=    -0mm/s arm1= +11.7 arm2= +18.0 arm3= +31.3 deg swing= 34.8 f0=0.680Hz  100Hz loop<= 5.1ms miss=0 glitch=0
+[   33.57s] [RUN] t=   26.2s #4 prbs            8.4s cart= -76.4mm v=    -0mm/s arm1= -10.5 arm2= -17.6 arm3= -27.8 deg swing= 36.3 f0=0.680Hz  100Hz loop<= 4.9ms miss=0 glitch=0
+[   34.58s] [RUN] t=   27.2s #4 prbs            9.4s cart= -76.3mm v=    -1mm/s arm1=  -6.1 arm2= -11.4 arm3=  -9.7 deg swing= 34.3 f0=0.680Hz  100Hz loop<= 5.0ms miss=0 glitch=0
+[   35.59s] [RUN] t=   28.3s #4 prbs           10.4s cart= -76.4mm v=    -0mm/s arm1= +16.3 arm2= +26.8 arm3= +32.1 deg swing= 33.9 f0=0.680Hz  100Hz loop<= 4.9ms miss=0 glitch=0
+[   36.60s] [RUN] t=   29.3s #4 prbs           11.4s cart= -76.3mm v=    -1mm/s arm1=  -9.1 arm2= -16.5 arm3= -17.5 deg swing= 32.6 f0=0.680Hz  100Hz loop<= 4.9ms miss=0 glitch=0
+[   37.61s] [RUN] t=   30.3s #4 prbs           12.4s cart= -76.4mm v=    -0mm/s arm1=  -7.8 arm2= -13.6 arm3= -19.2 deg swing= 30.4 f0=0.680Hz  100Hz loop<= 5.0ms miss=0 glitch=0
+[   38.62s] [RUN] t=   31.3s #4 prbs           13.4s cart= -76.3mm v=    -1mm/s arm1= +13.5 arm2= +20.5 arm3= +28.6 deg swing= 32.2 f0=0.680Hz  100Hz loop<= 5.2ms miss=0 glitch=0
+[   39.63s] [RUN] t=   32.3s #4 prbs           14.4s cart= -76.4mm v=    -0mm/s arm1=  -2.5 arm2=  -2.5 arm3=  -3.6 deg swing= 30.5 f0=0.680Hz  100Hz loop<= 5.1ms miss=0 glitch=0
+[   40.64s] [RUN] t=   33.3s #4 prbs           15.4s cart= -76.3mm v=    -1mm/s arm1= -10.9 arm2= -20.3 arm3= -25.9 deg swing= 28.4 f0=0.680Hz  100Hz loop<= 5.1ms miss=0 glitch=0
+[   41.65s] [RUN] t=   34.3s #4 prbs           16.4s cart= -76.4mm v=    -0mm/s arm1= +10.7 arm2= +19.9 arm3= +24.4 deg swing= 28.9 f0=0.682Hz  100Hz loop<= 5.4ms miss=0 glitch=0
+[   42.66s] [RUN] t=   35.3s #4 prbs           17.4s cart= +76.5mm v=    +0mm/s arm1=  +0.1 arm2=  +0.5 arm3=  -7.3 deg swing= 23.4 f0=0.682Hz  100Hz loop<= 5.1ms miss=0 glitch=0
+[   43.67s] [RUN] t=   36.3s #4 prbs           18.5s cart= +76.5mm v=    +0mm/s arm1=  -7.2 arm2= -15.3 arm3= -14.6 deg swing= 24.1 f0=0.682Hz  100Hz loop<= 7.3ms miss=0 glitch=0
+[   44.68s] [RUN] t=   37.3s #4 prbs           19.5s cart= +76.6mm v=    -0mm/s arm1=  +7.7 arm2= +18.8 arm3= +19.6 deg swing= 21.0 f0=0.682Hz  100Hz loop<= 5.2ms miss=0 glitch=0
+[   45.69s] [RUN] t=   38.4s #4 prbs           20.5s cart= +76.6mm v=    -0mm/s arm1=  +0.3 arm2=  -4.3 arm3=  -2.4 deg swing= 19.2 f0=0.682Hz  100Hz loop<= 5.1ms miss=0 glitch=0
+[   46.70s] [RUN] t=   39.4s #4 prbs           21.5s cart= +76.6mm v=    -0mm/s arm1=  -7.4 arm2=  -8.9 arm3= -13.4 deg swing= 19.5 f0=0.682Hz  100Hz loop<= 5.1ms miss=0 glitch=0
+[   47.71s] [RUN] t=   40.4s #4 prbs           22.5s cart= +76.5mm v=    +0mm/s arm1=  +4.7 arm2=  +7.4 arm3= +10.1 deg swing= 18.7 f0=0.682Hz  100Hz loop<= 5.2ms miss=0 glitch=0
+[   48.71s] [RUN] t=   41.4s #4 prbs           23.5s cart= +76.5mm v=    +0mm/s arm1=  +3.7 arm2=  +4.4 arm3=  +5.2 deg swing= 13.3 f0=0.682Hz  100Hz loop<= 5.1ms miss=0 glitch=0
+[   49.72s] [RUN] t=   42.4s #4 prbs           24.5s cart= +76.6mm v=    -0mm/s arm1=  -7.8 arm2= -10.1 arm3= -12.8 deg swing= 17.4 f0=0.682Hz  100Hz loop<= 5.1ms miss=0 glitch=0
+[   50.73s] [RUN] t=   43.4s #4 prbs           25.5s cart=  +0.1mm v=    -0mm/s arm1=  +6.7 arm2= +19.5 arm3= +18.6 deg swing= 19.5 f0=0.682Hz  100Hz loop<= 5.1ms miss=0 glitch=0
+[   51.74s] [RUN] t=   44.4s #4 prbs           26.5s cart=  +0.1mm v=    -0mm/s arm1=  -1.6 arm2=  +0.9 arm3=  +4.6 deg swing= 23.9 f0=0.682Hz  100Hz loop<= 5.2ms miss=0 glitch=0
+[   52.74s] [RUN] t=   45.4s #4 prbs           27.5s cart=  +0.1mm v=    -0mm/s arm1=  -2.5 arm2= -15.1 arm3= -21.3 deg swing= 21.6 f0=0.682Hz  100Hz loop<= 5.1ms miss=0 glitch=0
+[   53.75s] [RUN] t=   46.4s #4 prbs           28.5s cart=  +0.1mm v=    -0mm/s arm1=  +0.9 arm2= +13.3 arm3= +16.3 deg swing= 21.3 f0=0.682Hz  100Hz loop<= 5.3ms miss=0 glitch=0
+[   53.88s] [SEG] #5 resonance 28.7s peak |x|=47mm |v|=0.19m/s |a|=0.8m/s2
+[   54.76s] [RUN] t=   47.4s #5 resonance       0.9s cart=  -9.0mm v=  -120mm/s arm1=  +2.3 arm2=  +1.2 arm3=  +2.0 deg swing= 20.3 f0=0.682Hz  100Hz loop<= 7.9ms miss=0 glitch=0
+[   55.77s] [RUN] t=   48.4s #5 resonance       1.9s cart= +43.6mm v=   +69mm/s arm1=  -3.4 arm2=  -1.3 arm3=  -1.0 deg swing= 11.2 f0=0.682Hz  100Hz loop<= 5.0ms miss=0 glitch=0
+[   56.78s] [RUN] t=   49.4s #5 resonance       2.9s cart= -42.6mm v=   +82mm/s arm1= +10.0 arm2= +15.7 arm3= +19.1 deg swing= 19.5 f0=0.682Hz  100Hz loop<= 5.2ms miss=0 glitch=0
+[   57.79s] [RUN] t=   50.5s #5 resonance       3.9s cart= +13.6mm v=  -179mm/s arm1= -14.7 arm2= -27.6 arm3= -34.9 deg swing= 35.7 f0=0.682Hz  100Hz loop<= 5.1ms miss=0 glitch=0
+[   58.79s] [RUN] t=   51.5s #5 resonance       4.9s cart= +23.1mm v=  +161mm/s arm1=  +5.0 arm2= +16.7 arm3= +20.6 deg swing= 37.0 f0=0.682Hz  100Hz loop<= 5.1ms miss=0 glitch=0
+[   59.80s] [RUN] t=   52.5s #5 resonance       5.9s cart= -46.1mm v=   -37mm/s arm1= +15.4 arm2= +21.6 arm3= +26.2 deg swing= 46.9 f0=0.682Hz  100Hz loop<= 5.1ms miss=0 glitch=0
+[   60.81s] [RUN] t=   53.5s #5 resonance       6.9s cart= +38.5mm v=  -111mm/s arm1= -30.7 arm2= -41.9 arm3= -53.4 deg swing= 53.4 f0=0.682Hz  100Hz loop<= 5.1ms miss=0 glitch=0
+[   61.82s] [RUN] t=   54.5s #5 resonance       7.9s cart=  -5.1mm v=  +185mm/s arm1= +20.0 arm2= +39.4 arm3= +47.6 deg swing= 61.6 f0=0.682Hz  100Hz loop<= 5.2ms miss=0 glitch=0
+[   62.82s] [RUN] t=   55.5s #5 resonance       8.9s cart= -30.1mm v=  -141mm/s arm1=  +5.6 arm2= +10.6 arm3= +11.2 deg swing= 59.9 f0=0.682Hz  100Hz loop<= 5.1ms miss=0 glitch=0
+[   63.83s] [RUN] t=   56.5s #5 resonance       9.9s cart= +47.3mm v=    +3mm/s arm1= -32.4 arm2= -46.5 arm3= -59.5 deg swing= 65.5 f0=0.682Hz  100Hz loop<= 5.1ms miss=0 glitch=0
+[   64.84s] [RUN] t=   57.5s #5 resonance      11.0s cart= -32.7mm v=  +136mm/s arm1= +37.2 arm2= +49.0 arm3= +64.7 deg swing= 67.1 f0=0.682Hz  100Hz loop<= 5.2ms miss=0 glitch=0
+[   65.85s] [RUN] t=   58.5s #5 resonance      12.0s cart=  -3.4mm v=  -185mm/s arm1= -11.8 arm2= -28.3 arm3= -31.9 deg swing= 71.7 f0=0.682Hz  100Hz loop<= 5.1ms miss=0 glitch=0
+[   66.75s] [SAFE] arm energy 2.37 J > cap 1.89 J: holding the cart
+[   66.75s] [SEG] #6 governor_hold peak |x|=26mm |v|=0.16m/s |a|=4.0m/s2
+[   66.86s] [RUN] t=   59.5s #6 governor_hold   0.1s cart= +25.3mm v=    -0mm/s arm1= -21.5 arm2= -43.0 arm3= -48.3 deg swing= 68.2 f0=0.682Hz  100Hz loop<= 7.1ms miss=0 glitch=0
+[   67.87s] [RUN] t=   60.5s #6 governor_hold   1.1s cart= +25.3mm v=    -0mm/s arm1= +42.4 arm2= +59.4 arm3= +74.0 deg swing= 77.8 f0=0.682Hz  100Hz loop<= 5.1ms miss=0 glitch=0
+[   68.55s] [SAFE] resuming after 1.8 s (energy 0.55 J, spin 57 deg/s)
+[   68.56s] [SEG] #7 pump 20.3s peak |x|=25mm |v|=0.00m/s |a|=0.0m/s2
+[   68.87s] [RUN] t=   61.5s #7 pump            0.3s cart= -19.2mm v=   +95mm/s arm1= -22.3 arm2= -43.9 arm3= -59.3 deg swing= 74.0 f0=0.682Hz  100Hz loop<= 5.4ms miss=0 glitch=0
+[   69.74s] [SAFE] arm energy 2.03 J > cap 1.90 J: holding the cart
+[   69.75s] [SEG] #8 governor_hold peak |x|=35mm |v|=0.04m/s |a|=1.9m/s2
+[   69.88s] [RUN] t=   62.5s #8 governor_hold   0.1s cart= +34.7mm v=    +0mm/s arm1= -14.8 arm2=-108.8 arm3= -86.4 deg swing=110.3 f0=0.682Hz  100Hz loop<= 5.5ms miss=0 glitch=0
+[   70.89s] [RUN] t=   63.6s #8 governor_hold   1.1s cart= +34.7mm v=    +0mm/s arm1= +45.0 arm2= +70.0 arm3= +71.3 deg swing=161.2 f0=0.682Hz  100Hz loop<= 4.9ms miss=0 glitch=0
+[   71.90s] [RUN] t=   64.6s #8 governor_hold   2.1s cart= +34.7mm v=    +0mm/s arm1=  +6.7 arm2= -58.8 arm3=-103.8 deg swing=104.5 f0=0.682Hz  100Hz loop<= 4.8ms miss=0 glitch=0
+[   72.91s] [RUN] t=   65.6s #8 governor_hold   3.2s cart= +34.7mm v=    +0mm/s arm1=  +6.4 arm2= -45.3 arm3= -47.7 deg swing=128.7 f0=0.682Hz  100Hz loop<= 4.9ms miss=0 glitch=0
+[   73.92s] [RUN] t=   66.6s #8 governor_hold   4.2s cart= +34.7mm v=    +0mm/s arm1= +10.0 arm2= +48.3 arm3= +90.9 deg swing= 90.9 f0=0.682Hz  100Hz loop<= 5.1ms miss=0 glitch=0
+[   74.93s] [RUN] t=   67.6s #8 governor_hold   5.2s cart= +34.7mm v=    +0mm/s arm1= -45.6 arm2= -42.5 arm3= -26.8 deg swing=119.0 f0=0.682Hz  100Hz loop<= 5.1ms miss=0 glitch=0
+[   75.94s] [RUN] t=   68.6s #8 governor_hold   6.2s cart= +34.7mm v=    +0mm/s arm1=  -0.7 arm2= -13.5 arm3= -20.3 deg swing= 88.9 f0=0.682Hz  100Hz loop<= 5.2ms miss=0 glitch=0
+[   76.95s] [RUN] t=   69.6s #8 governor_hold   7.2s cart= +34.7mm v=    +0mm/s arm1= +41.7 arm2= +20.2 arm3= +24.4 deg swing=107.0 f0=0.682Hz  100Hz loop<= 5.2ms miss=0 glitch=0
+[   77.04s] [SAFE] resuming after 7.3 s (energy 0.23 J, spin 138 deg/s)
+[   77.05s] [SEG] #9 step 10.7s peak |x|=211mm |v|=0.36m/s |a|=2.0m/s2
+[   77.44s] [SAFE] arm energy 4.04 J > cap 1.94 J: holding the cart
+[   77.45s] [SEG] #10 governor_hold peak |x|=96mm |v|=0.35m/s |a|=4.0m/s2
+[   77.96s] [RUN] t=   70.6s #10 governor_hold   0.5s cart= -94.2mm v=    +0mm/s arm1= -16.7 arm2= -82.3 arm3= -63.5 deg swing=107.0 f0=0.682Hz  100Hz loop<= 8.3ms miss=0 glitch=0
+[   78.97s] [RUN] t=   71.6s #10 governor_hold   1.5s cart= -94.3mm v=    +0mm/s arm1= -17.7 arm2= +31.0 arm3= +10.9 deg swing= 78.6 f0=0.682Hz  100Hz loop<= 5.0ms miss=0 glitch=0
+[   79.98s] [RUN] t=   72.6s #10 governor_hold   2.5s cart= -94.2mm v=    +0mm/s arm1= +15.2 arm2= +86.4 arm3= +96.2 deg swing=101.5 f0=0.682Hz  100Hz loop<= 5.1ms miss=0 glitch=0
+[   80.99s] [RUN] t=   73.7s #10 governor_hold   3.5s cart= -94.2mm v=    +0mm/s arm1=  -8.7 arm2= -60.8 arm3= -50.3 deg swing= 95.0 f0=0.682Hz  100Hz loop<= 5.1ms miss=0 glitch=0
+[   82.00s] [RUN] t=   74.7s #10 governor_hold   4.5s cart= -94.3mm v=    +0mm/s arm1=  -5.7 arm2= -27.7 arm3= -43.7 deg swing= 76.4 f0=0.682Hz  100Hz loop<= 5.2ms miss=0 glitch=0
+[   83.01s] [RUN] t=   75.7s #10 governor_hold   5.6s cart= -94.2mm v=    +0mm/s arm1= +10.4 arm2= +60.6 arm3= +78.0 deg swing= 79.5 f0=0.682Hz  100Hz loop<= 5.1ms miss=0 glitch=0
+[   83.83s] [SAFE] resuming after 6.4 s (energy 0.11 J, spin 70 deg/s)
+[   83.84s] [SEG] #11 pulse 3.5s peak |x|=121mm |v|=0.19m/s |a|=3.2m/s2
+[   84.02s] [RUN] t=   76.7s #11 pulse           0.2s cart=-120.7mm v=   -32mm/s arm1=  -8.0 arm2= -26.5 arm3= -21.0 deg swing= 76.4 f0=0.682Hz  100Hz loop<= 9.2ms miss=0 glitch=0
+[   84.80s] [SAFE] arm energy 3.94 J > cap 1.98 J: holding the cart
+[   84.81s] [SEG] #12 governor_hold peak |x|=94mm |v|=0.00m/s |a|=0.0m/s2
+[   85.02s] [RUN] t=   77.7s #12 governor_hold   0.2s cart= -94.3mm v=    +0mm/s arm1=  +0.1 arm2= -44.8 arm3= -68.2 deg swing= 82.8 f0=0.682Hz  100Hz loop<= 5.9ms miss=0 glitch=0
+[   85.91s] [SAFE] resuming after 1.1 s (energy 0.30 J, spin 171 deg/s)
+[   85.92s] [SEG] #13 recenter 1.7s peak |x|=94mm |v|=0.17m/s |a|=1.5m/s2
+[   86.03s] [RUN] t=   78.7s #13 recenter        0.1s cart= -84.5mm v=  +165mm/s arm1= +13.8 arm2= +39.4 arm3= +59.0 deg swing= 72.6 f0=0.682Hz  100Hz loop<= 6.0ms miss=0 glitch=0
+[   87.04s] [RUN] t=   79.7s #13 recenter        1.1s cart=  +0.0mm v=    -0mm/s arm1=  -8.0 arm2=  -2.1 arm3=  -6.7 deg swing= 63.9 f0=0.682Hz  100Hz loop<= 4.9ms miss=0 glitch=0
+[   87.62s] [SEG] #14 chirp 34.7s peak |x|=56mm |v|=0.14m/s |a|=1.7m/s2
+[   88.05s] [RUN] t=   80.7s #14 chirp           0.4s cart=  +1.7mm v=   +11mm/s arm1=  -6.9 arm2= -46.1 arm3= -60.6 deg swing= 66.4 f0=0.682Hz  100Hz loop<= 9.9ms miss=0 glitch=0
+[   89.06s] [RUN] t=   81.7s #14 chirp           1.4s cart= +12.1mm v=   -25mm/s arm1= +12.9 arm2= +47.5 arm3= +61.9 deg swing= 62.1 f0=0.682Hz  100Hz loop<= 4.9ms miss=0 glitch=0
+[   90.07s] [RUN] t=   82.7s #14 chirp           2.5s cart= -47.1mm v=   -26mm/s arm1=  -1.3 arm2=  -0.2 arm3=  +1.8 deg swing= 63.3 f0=0.682Hz  100Hz loop<= 5.1ms miss=0 glitch=0
+[   91.08s] [RUN] t=   83.7s #14 chirp           3.5s cart= +33.4mm v=  +109mm/s arm1= -11.2 arm2= -40.5 arm3= -58.1 deg swing= 62.4 f0=0.682Hz  100Hz loop<= 5.2ms miss=0 glitch=0
+[   92.09s] [RUN] t=   84.8s #14 chirp           4.5s cart=  +0.2mm v=  -138mm/s arm1=  +8.1 arm2= +38.7 arm3= +53.4 deg swing= 58.1 f0=0.682Hz  100Hz loop<= 5.4ms miss=0 glitch=0
+[   93.10s] [RUN] t=   85.8s #14 chirp           5.5s cart= -16.8mm v=  +131mm/s arm1=  +8.5 arm2=  +4.4 arm3=  +4.9 deg swing= 52.3 f0=0.682Hz  100Hz loop<= 5.2ms miss=0 glitch=0
+[   94.11s] [RUN] t=   86.8s #14 chirp           6.5s cart= +17.5mm v=  -128mm/s arm1= -19.4 arm2= -44.7 arm3= -54.5 deg swing= 57.7 f0=0.682Hz  100Hz loop<= 5.2ms miss=0 glitch=0
+[   95.12s] [RUN] t=   87.8s #14 chirp           7.5s cart=  -5.6mm v=  +137mm/s arm1= +10.7 arm2= +44.5 arm3= +49.1 deg swing= 58.8 f0=0.682Hz  100Hz loop<= 5.2ms miss=0 glitch=0
+[   96.13s] [RUN] t=   88.8s #14 chirp           8.5s cart= -16.7mm v=  -118mm/s arm1= +10.9 arm2=  +0.2 arm3=  +4.4 deg swing= 52.9 f0=0.682Hz  100Hz loop<= 5.2ms miss=0 glitch=0
+[   97.14s] [RUN] t=   89.8s #14 chirp           9.5s cart= +31.5mm v=    -2mm/s arm1= -27.0 arm2= -29.1 arm3= -38.7 deg swing= 61.4 f0=0.682Hz  100Hz loop<= 5.1ms miss=0 glitch=0
+[   98.15s] [RUN] t=   90.8s #14 chirp          10.5s cart=  -2.9mm v=  +137mm/s arm1= +21.6 arm2= +41.8 arm3= +52.6 deg swing= 64.4 f0=0.682Hz  100Hz loop<= 5.2ms miss=0 glitch=0
+[   99.16s] [RUN] t=   91.8s #14 chirp          11.5s cart= -24.2mm v=   +49mm/s arm1=  +6.1 arm2=  -5.7 arm3=  -6.4 deg swing= 56.9 f0=0.682Hz  100Hz loop<= 5.1ms miss=0 glitch=0
+[   99.18s] [SAFE] arm energy 2.67 J > cap 2.05 J: holding the cart
+[   99.19s] [SEG] #15 governor_hold peak |x|=23mm |v|=0.05m/s |a|=2.2m/s2
+[  100.17s] [RUN] t=   92.8s #15 governor_hold   1.0s cart= -22.0mm v=    -0mm/s arm1= -32.4 arm2= -38.2 arm3= -44.0 deg swing= 80.0 f0=0.682Hz  100Hz loop<= 6.4ms miss=0 glitch=0
+[  100.23s] [SAFE] resuming after 1.0 s (energy 0.38 J, spin 75 deg/s)
+[  100.24s] [SEG] #16 shake 13.8s peak |x|=37mm |v|=0.37m/s |a|=5.1m/s2
+[  101.17s] [RUN] t=   93.8s #16 shake           0.9s cart=  -9.9mm v=  -192mm/s arm1= +25.6 arm2= +39.9 arm3= +55.5 deg swing= 78.1 f0=0.682Hz  100Hz loop<= 9.2ms miss=0 glitch=0
+[  101.50s] [SAFE] arm energy 2.78 J > cap 2.06 J: holding the cart
+[  101.50s] [SEG] #17 governor_hold peak |x|=33mm |v|=0.00m/s |a|=0.0m/s2
+[  102.18s] [RUN] t=   94.8s #17 governor_hold   0.7s cart= -32.5mm v=    -0mm/s arm1=  +5.9 arm2= +19.2 arm3=  +8.4 deg swing= 63.7 f0=0.682Hz  100Hz loop<= 4.8ms miss=0 glitch=0
+[  103.19s] [RUN] t=   95.9s #17 governor_hold   1.7s cart= -32.5mm v=    -0mm/s arm1= -30.7 arm2= -54.2 arm3= -56.0 deg swing= 59.1 f0=0.682Hz  100Hz loop<= 4.9ms miss=2 glitch=0
+[  103.76s] [SAFE] resuming after 2.3 s (energy 1.23 J, spin 349 deg/s)
+[  103.77s] [SEG] #18 pulse 6.4s peak |x|=33mm |v|=0.18m/s |a|=3.2m/s2
+[  104.20s] [RUN] t=   96.9s #18 pulse           0.4s cart= -32.6mm v=    +0mm/s arm1= +27.2 arm2= +39.0 arm3= +40.7 deg swing= 66.2 f0=0.682Hz  100Hz loop<= 5.8ms miss=2 glitch=0
+[  105.20s] [RUN] t=   97.9s #18 pulse           1.4s cart= -32.6mm v=    +0mm/s arm1=  -1.3 arm2=  +8.5 arm3= +15.4 deg swing= 66.3 f0=0.682Hz  100Hz loop<= 5.1ms miss=2 glitch=0
+[  106.21s] [RUN] t=   98.9s #18 pulse           2.4s cart= -32.5mm v=    -0mm/s arm1= -20.7 arm2= -33.0 arm3= -52.7 deg swing= 54.8 f0=0.682Hz  100Hz loop<= 5.1ms miss=2 glitch=0
+[  107.22s] [RUN] t=   99.9s #18 pulse           3.5s cart= -32.5mm v=    -0mm/s arm1= +17.4 arm2= +25.4 arm3= +35.5 deg swing= 58.2 f0=0.682Hz  100Hz loop<= 5.2ms miss=2 glitch=0
+[  108.23s] [RUN] t=  100.9s #18 pulse           4.5s cart= -32.5mm v=    -0mm/s arm1=  +6.2 arm2= +24.2 arm3= +24.7 deg swing= 60.0 f0=0.681Hz  100Hz loop<= 5.6ms miss=2 glitch=0
+[  109.24s] [RUN] t=  101.9s #18 pulse           5.5s cart= -32.6mm v=    +0mm/s arm1= -20.9 arm2= -44.4 arm3= -56.5 deg swing= 56.5 f0=0.681Hz  100Hz loop<= 5.2ms miss=2 glitch=0
+[  110.20s] [SEG] #19 sine 14.3s peak |x|=71mm |v|=0.26m/s |a|=1.9m/s2
+[  110.25s] [RUN] t=  102.9s #19 sine            0.1s cart= -32.4mm v=    +7mm/s arm1= +11.9 arm2= +27.4 arm3= +32.0 deg swing= 58.0 f0=0.677Hz  100Hz loop<= 6.2ms miss=2 glitch=0
+[  111.25s] [RUN] t=  103.9s #19 sine            1.0s cart=  -0.4mm v=  +136mm/s arm1= +14.1 arm2= +23.3 arm3= +31.7 deg swing= 49.4 f0=0.677Hz  100Hz loop<= 5.4ms miss=2 glitch=0
+[  112.26s] [RUN] t=  104.9s #19 sine            2.1s cart=  +5.3mm v=   -48mm/s arm1= -29.6 arm2= -10.5 arm3=  -9.4 deg swing= 73.9 f0=0.677Hz  100Hz loop<= 5.1ms miss=2 glitch=0
+[  113.27s] [RUN] t=  105.9s #19 sine            3.1s cart=  -7.8mm v=  -208mm/s arm1=  -7.9 arm2= +80.7 arm3= +82.6 deg swing= 94.9 f0=0.677Hz  100Hz loop<= 5.2ms miss=2 glitch=0
+[  113.37s] [SAFE] arm energy 2.37 J > cap 2.12 J: holding the cart
+[  113.38s] [SEG] #20 governor_hold peak |x|=45mm |v|=0.26m/s |a|=4.0m/s2
+[  114.28s] [RUN] t=  106.9s #20 governor_hold   0.9s cart= -43.5mm v=    +0mm/s arm1= -16.0 arm2= +67.3 arm3= +88.4 deg swing=131.1 f0=0.677Hz  100Hz loop<= 5.1ms miss=2 glitch=0
+[  115.28s] [RUN] t=  107.9s #20 governor_hold   1.9s cart= -43.5mm v=    +0mm/s arm1= -47.7 arm2=  -9.0 arm3=  +8.0 deg swing= 96.9 f0=0.677Hz  100Hz loop<= 5.1ms miss=2 glitch=0
+[  116.29s] [RUN] t=  109.0s #20 governor_hold   2.9s cart= -43.6mm v=    +1mm/s arm1=  +2.0 arm2= +54.6 arm3= +34.6 deg swing= 94.8 f0=0.677Hz  100Hz loop<= 6.5ms miss=2 glitch=0
+[  117.30s] [RUN] t=  110.0s #20 governor_hold   3.9s cart= -43.5mm v=    +0mm/s arm1= +14.7 arm2= +38.3 arm3= +41.4 deg swing=109.4 f0=0.677Hz  100Hz loop<= 5.1ms miss=2 glitch=0
+[  118.01s] [SAFE] resuming after 4.6 s (energy 0.67 J, spin 477 deg/s)
+[  118.02s] [SEG] #21 shake 7.4s peak |x|=55mm |v|=0.33m/s |a|=5.4m/s2
+[  118.31s] [RUN] t=  111.0s #21 shake           0.3s cart= -44.4mm v=  +342mm/s arm1=  +4.1 arm2= -58.8 arm3= -80.5 deg swing= 80.5 f0=0.677Hz  100Hz loop<= 9.3ms miss=2 glitch=0
+[  118.56s] [SAFE] arm energy 2.53 J > cap 2.15 J: holding the cart
+[  118.57s] [SEG] #22 governor_hold peak |x|=46mm |v|=0.29m/s |a|=4.0m/s2
+[  119.32s] [RUN] t=  112.0s #22 governor_hold   0.8s cart= -35.8mm v=    -1mm/s arm1= +10.9 arm2= -58.5 arm3= -54.6 deg swing= 93.0 f0=0.677Hz  100Hz loop<= 5.1ms miss=2 glitch=0
+[  120.26s] [SAFE] resuming after 1.7 s (energy 0.41 J, spin 261 deg/s)
+[  120.29s] [SEG] #23 chirp 44.2s peak |x|=124mm |v|=0.24m/s |a|=2.9m/s2
+[  120.33s] [RUN] t=  113.0s #23 chirp           0.1s cart= -35.9mm v=    +1mm/s arm1= +22.5 arm2= +46.7 arm3= +44.3 deg swing= 61.1 f0=0.677Hz   99Hz loop<=24.3ms miss=2 glitch=0
+[  120.76s] [SAFE] arm energy 2.74 J > cap 2.16 J: holding the cart
+[  120.77s] [SEG] #24 governor_hold peak |x|=28mm |v|=0.00m/s |a|=0.0m/s2
+[  121.34s] [RUN] t=  114.0s #24 governor_hold   0.6s cart= -28.4mm v=    -0mm/s arm1= -22.4 arm2=  +5.4 arm3=  +4.5 deg swing= 84.6 f0=0.677Hz  100Hz loop<= 7.6ms miss=2 glitch=0
+[  121.87s] [SAFE] resuming after 1.1 s (energy 0.13 J, spin 90 deg/s)
+[  121.88s] [SEG] #25 rest 5.5s peak |x|=28mm |v|=0.00m/s |a|=0.0m/s2
+[  122.35s] [RUN] t=  115.0s #25 rest            0.5s cart= -28.4mm v=    -0mm/s arm1= -19.3 arm2=  -3.7 arm3=  -1.1 deg swing= 44.9 f0=0.677Hz  100Hz loop<= 7.6ms miss=2 glitch=0
+[  123.36s] [RUN] t=  116.0s #25 rest            1.5s cart= -28.4mm v=    -0mm/s arm1= +28.5 arm2= +20.1 arm3= +17.0 deg swing= 79.3 f0=0.681Hz  100Hz loop<= 5.2ms miss=2 glitch=0
+[  124.37s] [RUN] t=  117.0s #25 rest            2.5s cart= -28.3mm v=    -1mm/s arm1=  +2.3 arm2= -38.0 arm3= -35.8 deg swing= 60.6 f0=0.682Hz  100Hz loop<= 5.1ms miss=2 glitch=0
+[  124.44s] [SAFE] arm energy 2.38 J > cap 2.17 J: holding the cart
+[  124.45s] [SEG] #26 governor_hold peak |x|=28mm |v|=0.00m/s |a|=0.0m/s2
+[  125.37s] [RUN] t=  118.0s #26 governor_hold   0.9s cart= -28.4mm v=    +0mm/s arm1= -21.7 arm2=  +4.5 arm3=  +0.4 deg swing= 68.5 f0=0.682Hz  100Hz loop<= 5.8ms miss=2 glitch=0
+[  125.48s] [SAFE] resuming after 1.0 s (energy 0.09 J, spin 97 deg/s)
+[  125.49s] [SEG] #27 sweep 11.6s peak |x|=99mm |v|=0.19m/s |a|=4.9m/s2
+[  126.38s] [RUN] t=  119.0s #27 sweep           0.9s cart= +41.6mm v=    -0mm/s arm1=  +6.6 arm2= +39.6 arm3= +41.5 deg swing= 62.0 f0=0.682Hz  100Hz loop<=14.2ms miss=2 glitch=0
+[  127.39s] [RUN] t=  120.1s #27 sweep           1.9s cart= -65.0mm v=  -192mm/s arm1= +10.3 arm2= -37.5 arm3= -31.6 deg swing= 42.3 f0=0.682Hz  100Hz loop<= 5.3ms miss=2 glitch=0
+[  128.40s] [RUN] t=  121.1s #27 sweep           2.9s cart= -53.4mm v=  +192mm/s arm1=  -7.5 arm2= -18.5 arm3= -28.8 deg swing= 62.0 f0=0.682Hz  100Hz loop<= 5.2ms miss=2 glitch=0
+[  129.41s] [RUN] t=  122.1s #27 sweep           3.9s cart= +41.6mm v=    +0mm/s arm1=  -5.5 arm2= +20.2 arm3= +33.1 deg swing= 42.3 f0=0.682Hz  100Hz loop<= 5.2ms miss=2 glitch=0
+[  130.42s] [RUN] t=  123.1s #27 sweep           4.9s cart= -98.6mm v=    -0mm/s arm1= +17.7 arm2=  +0.9 arm3=  +0.0 deg swing= 40.0 f0=0.682Hz  100Hz loop<= 5.2ms miss=2 glitch=0
+[  131.42s] [RUN] t=  124.1s #27 sweep           5.9s cart= +17.4mm v=  +193mm/s arm1= -17.1 arm2= -18.5 arm3= -20.4 deg swing= 48.8 f0=0.682Hz  100Hz loop<= 5.1ms miss=2 glitch=0
+[  132.43s] [RUN] t=  125.1s #27 sweep           6.9s cart= -11.3mm v=  -192mm/s arm1=  -2.6 arm2= +28.2 arm3= +28.8 deg swing= 42.6 f0=0.682Hz  100Hz loop<= 5.1ms miss=2 glitch=0
+[  133.44s] [RUN] t=  126.1s #27 sweep           7.9s cart= -98.7mm v=    +0mm/s arm1= +17.9 arm2=  +6.8 arm3=  +6.8 deg swing= 46.2 f0=0.682Hz  100Hz loop<= 5.1ms miss=2 glitch=0
+[  134.45s] [RUN] t=  127.1s #27 sweep           9.0s cart= -28.2mm v=    -0mm/s arm1= -10.9 arm2= -34.1 arm3= -38.6 deg swing= 55.2 f0=0.682Hz  100Hz loop<= 5.2ms miss=2 glitch=0
+[  135.45s] [RUN] t=  128.1s #27 sweep          10.0s cart= -28.2mm v=    -0mm/s arm1=  -8.7 arm2= +10.1 arm3= +10.1 deg swing= 34.9 f0=0.682Hz  100Hz loop<= 5.2ms miss=2 glitch=0
+[  136.46s] [RUN] t=  129.1s #27 sweep          11.0s cart= -28.3mm v=    +0mm/s arm1= +19.6 arm2= +10.6 arm3= +15.9 deg swing= 49.5 f0=0.682Hz  100Hz loop<= 5.2ms miss=2 glitch=0
+[  137.09s] [SEG] #28 kick 8.7s peak |x|=59mm |v|=0.37m/s |a|=5.0m/s2
+[  137.47s] [RUN] t=  130.1s #28 kick            0.4s cart= -56.8mm v=    -0mm/s arm1=  -6.1 arm2= -17.8 arm3= -26.7 deg swing= 48.1 f0=0.682Hz  100Hz loop<= 9.6ms miss=2 glitch=0
+[  138.48s] [RUN] t=  131.1s #28 kick            1.4s cart= -56.8mm v=    -0mm/s arm1= -12.8 arm2= -10.9 arm3= -10.7 deg swing= 35.8 f0=0.682Hz  100Hz loop<= 5.1ms miss=2 glitch=0
+[  139.48s] [RUN] t=  132.2s #28 kick            2.4s cart= -56.8mm v=    -0mm/s arm1= +21.1 arm2= +19.4 arm3= +22.1 deg swing= 46.9 f0=0.682Hz  100Hz loop<= 5.1ms miss=2 glitch=0
+[  140.50s] [RUN] t=  133.2s #28 kick            3.4s cart= -56.8mm v=    -0mm/s arm1=  -7.6 arm2=  -5.1 arm3=  -4.0 deg swing= 42.3 f0=0.682Hz  100Hz loop<= 5.1ms miss=2 glitch=0
+[  141.51s] [RUN] t=  134.2s #28 kick            4.4s cart= -56.8mm v=    -0mm/s arm1= -10.3 arm2= -20.5 arm3= -27.0 deg swing= 27.0 f0=0.682Hz  100Hz loop<= 5.2ms miss=2 glitch=0
+[  142.52s] [RUN] t=  135.2s #28 kick            5.4s cart= -56.8mm v=    -0mm/s arm1= +14.3 arm2= +14.7 arm3= +21.1 deg swing= 42.6 f0=0.682Hz  100Hz loop<= 5.1ms miss=2 glitch=0
+[  143.53s] [RUN] t=  136.2s #28 kick            6.4s cart= -56.8mm v=    -0mm/s arm1=  -2.1 arm2=  +9.9 arm3= +11.7 deg swing= 40.0 f0=0.682Hz  100Hz loop<= 5.2ms miss=2 glitch=0
+[  144.54s] [RUN] t=  137.2s #28 kick            7.4s cart= -56.8mm v=    -0mm/s arm1=  -9.5 arm2= -27.9 arm3= -36.4 deg swing= 36.4 f0=0.682Hz  100Hz loop<= 5.2ms miss=2 glitch=0
+[  145.55s] [RUN] t=  138.2s #28 kick            8.5s cart= -56.8mm v=    -0mm/s arm1=  +7.3 arm2= +18.1 arm3= +22.0 deg swing= 38.0 f0=0.683Hz  100Hz loop<= 5.2ms miss=2 glitch=0
+[  145.78s] [SEG] #29 pump 30.0s peak |x|=57mm |v|=0.00m/s |a|=0.0m/s2
+[  146.53s] [SAFE] arm energy 2.41 J > cap 2.28 J: holding the cart
+[  146.54s] [SEG] #30 governor_hold peak |x|=42mm |v|=0.48m/s |a|=4.0m/s2
+[  146.55s] [RUN] t=  139.2s #30 governor_hold   0.0s cart= -32.2mm v=  +404mm/s arm1= +20.0 arm2= +48.9 arm3= +50.3 deg swing= 50.3 f0=0.683Hz  100Hz loop<= 6.8ms miss=2 glitch=0
+[  147.56s] [RUN] t=  140.2s #30 governor_hold   1.0s cart= -12.1mm v=    -1mm/s arm1= -28.4 arm2= -33.0 arm3= -36.7 deg swing= 94.9 f0=0.683Hz  100Hz loop<= 5.3ms miss=2 glitch=0
+[  148.13s] [SAFE] resuming after 1.6 s (energy 0.33 J, spin 222 deg/s)
+[  148.15s] [SEG] #31 bang 16.6s peak |x|=249mm |v|=0.48m/s |a|=5.7m/s2
+[  148.57s] [RUN] t=  141.2s #31 bang            0.4s cart= +90.7mm v=    +1mm/s arm1= -19.5 arm2= +27.3 arm3= +41.0 deg swing= 72.1 f0=0.683Hz  100Hz loop<=14.4ms miss=2 glitch=0
+[  148.71s] [SAFE] arm energy 2.60 J > cap 2.29 J: holding the cart
+[  148.72s] [SEG] #32 governor_hold peak |x|=92mm |v|=0.04m/s |a|=2.0m/s2
+[  149.58s] [RUN] t=  142.2s #32 governor_hold   0.9s cart= +91.8mm v=    -0mm/s arm1=  -7.1 arm2= +40.0 arm3= +83.5 deg swing=133.0 f0=0.683Hz  100Hz loop<= 7.9ms miss=2 glitch=0
+[  150.58s] [RUN] t=  143.3s #32 governor_hold   1.9s cart= +91.9mm v=    -0mm/s arm1=  -7.8 arm2= -33.9 arm3= -66.4 deg swing= 86.1 f0=0.683Hz  100Hz loop<= 4.9ms miss=2 glitch=0
+[  151.59s] [RUN] t=  144.3s #32 governor_hold   2.9s cart= +91.8mm v=    -0mm/s arm1= +17.0 arm2= -23.7 arm3= -27.0 deg swing=112.3 f0=0.683Hz  100Hz loop<= 5.0ms miss=2 glitch=0
+[  152.57s] [SAFE] resuming after 3.9 s (energy 1.08 J, spin 530 deg/s)
+[  152.57s] [SEG] #33 kick 8.5s peak |x|=92mm |v|=0.32m/s |a|=4.2m/s2
+[  152.60s] [RUN] t=  145.3s #33 kick            0.0s cart= +90.6mm v=  -126mm/s arm1= +27.6 arm2= +41.3 arm3= +44.6 deg swing= 63.9 f0=0.683Hz  100Hz loop<= 6.3ms miss=2 glitch=0
+[  153.05s] [SAFE] arm energy 2.46 J > cap 2.32 J: holding the cart
+[  153.05s] [SEG] #34 governor_hold peak |x|=66mm |v|=0.00m/s |a|=0.0m/s2
+[  153.61s] [RUN] t=  146.3s #34 governor_hold   0.5s cart= +66.3mm v=    -0mm/s arm1= -34.5 arm2= -31.2 arm3= -21.6 deg swing= 93.1 f0=0.683Hz  100Hz loop<= 5.5ms miss=2 glitch=0
+[  154.17s] [SAFE] resuming after 1.1 s (energy 0.63 J, spin 310 deg/s)
+[  154.17s] [SEG] #35 pump 27.1s peak |x|=66mm |v|=0.00m/s |a|=0.0m/s2
+[  154.61s] [RUN] t=  147.3s #35 pump            0.4s cart= -58.9mm v=  -143mm/s arm1= -11.3 arm2= +14.5 arm3=  -3.5 deg swing= 60.2 f0=0.683Hz  100Hz loop<= 5.3ms miss=2 glitch=0
+[  154.66s] [SAFE] arm energy 2.50 J > cap 2.32 J: holding the cart
+[  154.66s] [SEG] #36 governor_hold peak |x|=63mm |v|=0.00m/s |a|=0.0m/s2
+[  155.63s] [RUN] t=  148.3s #36 governor_hold   1.0s cart= -63.3mm v=    -0mm/s arm1=  +8.6 arm2= +89.5 arm3= +86.6 deg swing=116.3 f0=0.683Hz  100Hz loop<= 5.1ms miss=2 glitch=0
+[  156.63s] [RUN] t=  149.3s #36 governor_hold   2.0s cart= -63.3mm v=    -0mm/s arm1=  +6.0 arm2= -23.9 arm3= -35.2 deg swing= 93.0 f0=0.683Hz  100Hz loop<= 5.3ms miss=2 glitch=0
+[  156.90s] [SAFE] resuming after 2.2 s (energy 1.11 J, spin 760 deg/s)
+[  156.97s] [SEG] #37 noise 34.1s peak |x|=76mm |v|=0.25m/s |a|=5.8m/s2
+[  156.98s] [SAFE] arm energy 2.79 J > cap 2.34 J: holding the cart
+[  156.99s] [SEG] #38 governor_hold peak |x|=63mm |v|=0.00m/s |a|=0.0m/s2
+[  157.64s] [RUN] t=  150.3s #38 governor_hold   0.6s cart= -63.2mm v=    -0mm/s arm1=  +0.7 arm2= -86.7 arm3= -82.2 deg swing= 86.7 f0=0.683Hz   94Hz loop<=71.1ms miss=2 glitch=0
+[  158.60s] [SAFE] resuming after 1.6 s (energy 0.28 J, spin 125 deg/s)
+[  158.61s] [SEG] #39 bang 15.5s peak |x|=237mm |v|=0.49m/s |a|=5.9m/s2
+[  158.64s] [RUN] t=  151.3s #39 bang            0.0s cart= -57.6mm v=  +294mm/s arm1= +25.6 arm2= -32.3 arm3= -15.0 deg swing= 97.0 f0=0.683Hz  100Hz loop<= 9.5ms miss=2 glitch=0
+[  159.22s] [SAFE] arm energy 2.79 J > cap 2.35 J: holding the cart
+[  159.22s] [SEG] #40 governor_hold peak |x|=134mm |v|=0.49m/s |a|=4.0m/s2
+[  159.66s] [RUN] t=  152.3s #40 governor_hold   0.4s cart=-132.0mm v=    -0mm/s arm1=  +9.6 arm2=+125.9 arm3=+154.2 deg swing=180.0 f0=0.683Hz  100Hz loop<= 4.9ms miss=2 glitch=0
+[  160.66s] [RUN] t=  153.3s #40 governor_hold   1.4s cart=-132.0mm v=    -0mm/s arm1= -20.7 arm2= -36.4 arm3= -57.2 deg swing=151.5 f0=0.683Hz  100Hz loop<= 4.9ms miss=2 glitch=0
+[  161.68s] [RUN] t=  154.3s #40 governor_hold   2.4s cart=-131.9mm v=    -1mm/s arm1= +12.2 arm2= -48.3 arm3= -48.8 deg swing=114.4 f0=0.683Hz  100Hz loop<= 4.9ms miss=2 glitch=0
+[  162.69s] [RUN] t=  155.4s #40 governor_hold   3.5s cart=-132.0mm v=    -0mm/s arm1= +23.6 arm2= +21.9 arm3= +58.2 deg swing=127.8 f0=0.683Hz  100Hz loop<= 5.2ms miss=2 glitch=0
+[  163.70s] [RUN] t=  156.4s #40 governor_hold   4.5s cart=-132.0mm v=    -0mm/s arm1= -17.2 arm2=-135.5 arm3=-122.0 deg swing=138.3 f0=0.683Hz  100Hz loop<= 5.2ms miss=2 glitch=0
+[  164.71s] [RUN] t=  157.4s #40 governor_hold   5.5s cart=-132.0mm v=    -0mm/s arm1= +19.3 arm2= +65.7 arm3= +14.2 deg swing=147.0 f0=0.683Hz  100Hz loop<= 5.5ms miss=2 glitch=0
+[  165.71s] [RUN] t=  158.4s #40 governor_hold   6.5s cart=-132.0mm v=    -0mm/s arm1= +26.3 arm2=+119.8 arm3= +90.4 deg swing=119.8 f0=0.683Hz  100Hz loop<= 4.9ms miss=2 glitch=0
+[  166.73s] [RUN] t=  159.4s #40 governor_hold   7.5s cart=-131.9mm v=    -1mm/s arm1=  +0.1 arm2=  -8.4 arm3= -36.2 deg swing=135.2 f0=0.683Hz  100Hz loop<= 4.9ms miss=2 glitch=0
+[  167.73s] [RUN] t=  160.4s #40 governor_hold   8.5s cart=-132.0mm v=    -0mm/s arm1= +23.9 arm2=  +6.2 arm3= -40.7 deg swing=129.2 f0=0.683Hz  100Hz loop<= 4.9ms miss=2 glitch=0
+[  168.74s] [RUN] t=  161.4s #40 governor_hold   9.5s cart=-131.9mm v=    -1mm/s arm1= +35.6 arm2= +62.1 arm3= +39.2 deg swing= 74.5 f0=0.683Hz  100Hz loop<= 4.9ms miss=2 glitch=0
+[  169.74s] [RUN] t=  162.4s #40 governor_hold  10.5s cart=-132.0mm v=    -0mm/s arm1=  -3.4 arm2= +37.0 arm3=  +5.9 deg swing=102.5 f0=0.683Hz  100Hz loop<= 4.9ms miss=2 glitch=0
+[  170.76s] [RUN] t=  163.4s #40 governor_hold  11.5s cart=-132.0mm v=    -0mm/s arm1= -17.8 arm2= -42.7 arm3= -34.2 deg swing= 52.3 f0=0.683Hz  100Hz loop<= 5.1ms miss=2 glitch=0
+[  171.76s] [RUN] t=  164.4s #40 governor_hold  12.5s cart=-131.9mm v=    -1mm/s arm1= +16.8 arm2= -24.5 arm3=  +4.1 deg swing= 83.4 f0=0.683Hz  100Hz loop<= 5.3ms miss=2 glitch=0
+[  171.83s] [SAFE] resuming after 12.6 s (energy 0.10 J, spin 222 deg/s)
+[  171.84s] [SEG] #41 recenter 1.8s peak |x|=132mm |v|=0.20m/s |a|=1.8m/s2
+[  172.77s] [RUN] t=  165.4s #41 recenter        0.9s cart=  -0.1mm v=    +0mm/s arm1=  -9.0 arm2=  -0.9 arm3=  -6.2 deg swing= 65.9 f0=0.683Hz  100Hz loop<= 8.8ms miss=2 glitch=0
+[  172.77s] [SAFE] arm energy 2.66 J > cap 2.41 J: holding the cart
+[  172.77s] [SEG] #42 governor_hold peak |x|=0mm |v|=0.00m/s |a|=0.0m/s2
+[  173.77s] [RUN] t=  166.4s #42 governor_hold   1.0s cart=  -0.1mm v=    +0mm/s arm1=  -3.7 arm2= +12.7 arm3=  -9.9 deg swing= 52.7 f0=0.683Hz  100Hz loop<= 7.0ms miss=2 glitch=0
+[  173.84s] [SAFE] resuming after 1.1 s (energy 1.57 J, spin 637 deg/s)
+[  173.85s] [SEG] #43 sine 8.0s peak |x|=16mm |v|=0.28m/s |a|=5.2m/s2
+[  174.79s] [RUN] t=  167.5s #43 sine            0.9s cart= -12.5mm v=  -155mm/s arm1= +15.4 arm2= -12.2 arm3=  +2.1 deg swing= 70.3 f0=0.683Hz  100Hz loop<= 6.0ms miss=2 glitch=0
+[  175.79s] [RUN] t=  168.5s #43 sine            2.0s cart=  +1.8mm v=  -278mm/s arm1=  -8.9 arm2= -13.0 arm3=  +0.3 deg swing= 47.6 f0=0.683Hz  100Hz loop<= 5.1ms miss=2 glitch=0
+[  176.80s] [RUN] t=  169.5s #43 sine            2.9s cart= +15.3mm v=   -94mm/s arm1=  -9.6 arm2=  +7.1 arm3=  -7.7 deg swing= 67.0 f0=0.683Hz  100Hz loop<= 5.1ms miss=2 glitch=0
+[  177.81s] [RUN] t=  170.5s #43 sine            4.0s cart=  -0.1mm v=    +0mm/s arm1= +25.4 arm2= +27.2 arm3=  +9.3 deg swing= 49.1 f0=0.683Hz  100Hz loop<= 5.1ms miss=2 glitch=0
+[  178.82s] [RUN] t=  171.5s #43 sine            5.0s cart=  -0.1mm v=    +0mm/s arm1=  -0.9 arm2=  +2.5 arm3= +12.6 deg swing= 51.5 f0=0.683Hz  100Hz loop<= 5.4ms miss=2 glitch=0
+[  179.82s] [RUN] t=  172.5s #43 sine            6.0s cart=  -0.1mm v=    +0mm/s arm1= -18.5 arm2= -15.8 arm3= -16.6 deg swing= 51.9 f0=0.683Hz  100Hz loop<= 5.2ms miss=2 glitch=0
+[  180.84s] [RUN] t=  173.5s #43 sine            7.0s cart=  -0.2mm v=    +0mm/s arm1= +15.5 arm2=  +5.3 arm3=  -2.7 deg swing= 43.0 f0=0.683Hz  100Hz loop<= 5.1ms miss=2 glitch=0
+[  181.84s] [RUN] t=  174.5s #43 sine            8.0s cart=  -0.1mm v=    +0mm/s arm1=  +0.5 arm2= +15.0 arm3= +27.6 deg swing= 33.8 f0=0.684Hz  100Hz loop<= 5.2ms miss=2 glitch=0
+[  181.90s] [SEG] #44 prbs 34.1s peak |x|=228mm |v|=0.49m/s |a|=5.5m/s2
+[  182.85s] [RUN] t=  175.5s #44 prbs            1.0s cart=+225.7mm v=    +0mm/s arm1= -13.0 arm2= -34.5 arm3= -53.3 deg swing= 53.3 f0=0.684Hz   99Hz loop<=28.5ms miss=2 glitch=0
+[  183.85s] [RUN] t=  176.5s #44 prbs            2.0s cart=+225.7mm v=    +0mm/s arm1= +10.1 arm2= -15.6 arm3=  -5.1 deg swing= 67.1 f0=0.684Hz  100Hz loop<= 5.1ms miss=2 glitch=0
+[  184.87s] [RUN] t=  177.5s #44 prbs            3.0s cart=+225.7mm v=    +0mm/s arm1=  +6.6 arm2= +50.8 arm3= +53.9 deg swing= 53.9 f0=0.684Hz  100Hz loop<= 5.2ms miss=2 glitch=0
+[  185.87s] [RUN] t=  178.5s #44 prbs            4.0s cart=+225.7mm v=    -0mm/s arm1= -17.2 arm2= -40.5 arm3= -45.5 deg swing= 60.5 f0=0.684Hz  100Hz loop<= 5.1ms miss=2 glitch=0
+[  186.88s] [RUN] t=  179.5s #44 prbs            5.0s cart=+225.8mm v=    -0mm/s arm1=  +8.8 arm2=  -6.5 arm3=  -9.8 deg swing= 58.8 f0=0.685Hz  100Hz loop<= 5.2ms miss=2 glitch=0
+[  187.88s] [RUN] t=  180.6s #44 prbs            6.0s cart=+225.8mm v=    -0mm/s arm1=  +5.7 arm2= +36.2 arm3= +51.1 deg swing= 51.1 f0=0.684Hz  100Hz loop<= 5.3ms miss=2 glitch=0
+[  188.90s] [RUN] t=  181.6s #44 prbs            7.0s cart=+225.8mm v=    -0mm/s arm1=  -9.8 arm2= -29.6 arm3= -39.9 deg swing= 53.5 f0=0.684Hz  100Hz loop<= 5.1ms miss=2 glitch=0
+[  189.90s] [RUN] t=  182.6s #44 prbs            8.0s cart=+225.8mm v=    -0mm/s arm1=  -2.3 arm2= -10.9 arm3= -12.6 deg swing= 52.0 f0=0.685Hz  100Hz loop<= 5.2ms miss=2 glitch=0
+[  190.92s] [RUN] t=  183.6s #44 prbs            9.0s cart=+166.2mm v=  -490mm/s arm1=  -2.8 arm2= +27.5 arm3= +49.4 deg swing= 49.4 f0=0.684Hz  100Hz loop<= 5.3ms miss=2 glitch=0
+[  191.92s] [RUN] t=  184.6s #44 prbs           10.0s cart=+222.1mm v=  +242mm/s arm1=  +9.8 arm2= +65.7 arm3= +51.7 deg swing= 65.9 f0=0.684Hz  100Hz loop<= 5.2ms miss=2 glitch=0
+[  192.93s] [RUN] t=  185.6s #44 prbs           11.0s cart=+225.7mm v=    +0mm/s arm1=  +0.2 arm2= -19.2 arm3=  -6.8 deg swing= 65.7 f0=0.684Hz  100Hz loop<= 6.9ms miss=2 glitch=0
+[  193.93s] [RUN] t=  186.6s #44 prbs           12.1s cart=+225.8mm v=    -0mm/s arm1= -10.0 arm2= -43.6 arm3= -42.7 deg swing= 57.7 f0=0.684Hz  100Hz loop<= 4.9ms miss=2 glitch=0
+[  194.95s] [RUN] t=  187.6s #44 prbs           13.1s cart=+224.1mm v=  -161mm/s arm1=  +3.6 arm2= +43.5 arm3= +36.4 deg swing= 47.6 f0=0.685Hz  100Hz loop<= 4.9ms miss=2 glitch=0
+[  195.95s] [RUN] t=  188.6s #44 prbs           14.1s cart=-227.3mm v=   +74mm/s arm1= +10.6 arm2= +14.5 arm3= +33.1 deg swing= 70.3 f0=0.685Hz  100Hz loop<= 4.9ms miss=2 glitch=0
+[  196.63s] [SAFE] arm energy 3.77 J > cap 2.53 J: holding the cart
+[  196.63s] [SEG] #45 governor_hold peak |x|=226mm |v|=0.00m/s |a|=0.0m/s2
+[  196.96s] [RUN] t=  189.6s #45 governor_hold   0.3s cart=-226.0mm v=    +0mm/s arm1=  -8.4 arm2= -50.6 arm3= -86.8 deg swing= 87.3 f0=0.685Hz  100Hz loop<= 5.6ms miss=2 glitch=0
+[  197.98s] [RUN] t=  190.6s #45 governor_hold   1.3s cart=-226.1mm v=    +0mm/s arm1=  -0.0 arm2= +25.8 arm3= +36.5 deg swing= 85.9 f0=0.685Hz  100Hz loop<= 5.1ms miss=2 glitch=0
+[  198.27s] [SAFE] resuming after 1.6 s (energy 1.14 J, spin 367 deg/s)
+[  198.28s] [SEG] #46 recenter 2.2s peak |x|=226mm |v|=0.21m/s |a|=1.9m/s2
+[  198.76s] [SAFE] arm energy 2.68 J > cap 2.54 J: holding the cart
+[  198.76s] [SEG] #47 governor_hold peak |x|=133mm |v|=0.21m/s |a|=4.0m/s2
+[  198.98s] [RUN] t=  191.7s #47 governor_hold   0.2s cart=-127.6mm v=    -0mm/s arm1=  -0.3 arm2= +49.6 arm3= +68.8 deg swing= 86.5 f0=0.685Hz  100Hz loop<= 8.0ms miss=2 glitch=0
+[  199.81s] [SAFE] resuming after 1.0 s (energy 0.41 J, spin 275 deg/s)
+[  199.82s] [SEG] #48 recenter 1.7s peak |x|=128mm |v|=0.21m/s |a|=1.9m/s2
+[  200.00s] [RUN] t=  192.7s #48 recenter        0.2s cart=-100.2mm v=  +212mm/s arm1=  -1.8 arm2= -44.3 arm3= -64.2 deg swing= 69.3 f0=0.685Hz  100Hz loop<= 8.0ms miss=2 glitch=0
+[  200.30s] [SAFE] arm energy 3.04 J > cap 2.55 J: holding the cart
+[  200.30s] [SEG] #49 governor_hold peak |x|=35mm |v|=0.21m/s |a|=4.0m/s2
+[  201.00s] [RUN] t=  193.7s #49 governor_hold   0.7s cart= -29.0mm v=    +0mm/s arm1=  +9.8 arm2= -53.1 arm3= -55.7 deg swing= 88.6 f0=0.685Hz  100Hz loop<= 5.4ms miss=2 glitch=0
+[  201.90s] [SAFE] resuming after 1.6 s (energy 0.36 J, spin 767 deg/s)
+[  201.91s] [SEG] #50 multisine 31.7s peak |x|=159mm |v|=0.38m/s |a|=4.3m/s2
+[  202.02s] [RUN] t=  194.7s #50 multisine       0.1s cart= -32.9mm v=   -71mm/s arm1= +17.1 arm2= +44.0 arm3= +44.5 deg swing= 59.8 f0=0.685Hz  100Hz loop<=10.9ms miss=2 glitch=0
+[  202.45s] [SAFE] arm energy 2.70 J > cap 2.56 J: holding the cart
+[  202.45s] [SEG] #51 governor_hold peak |x|=84mm |v|=0.02m/s |a|=1.2m/s2
+[  203.03s] [RUN] t=  195.7s #51 governor_hold   0.6s cart= -84.2mm v=    +0mm/s arm1= -15.6 arm2= +23.6 arm3= +20.1 deg swing= 89.0 f0=0.685Hz  100Hz loop<= 5.8ms miss=2 glitch=0
+[  203.51s] [SAFE] resuming after 1.1 s (energy 0.28 J, spin 191 deg/s)
+[  203.52s] [SEG] #52 recenter 1.5s peak |x|=84mm |v|=0.21m/s |a|=1.9m/s2
+[  204.03s] [RUN] t=  196.7s #52 recenter        0.5s cart=  +0.9mm v=   -40mm/s arm1= -26.9 arm2= +14.5 arm3= +21.0 deg swing= 54.5 f0=0.685Hz  100Hz loop<= 6.6ms miss=2 glitch=0
+[  204.64s] [SAFE] arm energy 2.70 J > cap 2.57 J: holding the cart
+[  204.64s] [SEG] #53 governor_hold peak |x|=0mm |v|=0.00m/s |a|=0.0m/s2
+[  205.05s] [RUN] t=  197.7s #53 governor_hold   0.4s cart=  +0.0mm v=    -0mm/s arm1= +11.9 arm2= +57.9 arm3= +58.9 deg swing= 82.8 f0=0.685Hz  100Hz loop<= 7.0ms miss=2 glitch=0
+[  205.71s] [SAFE] resuming after 1.1 s (energy 0.17 J, spin 15 deg/s)
+[  205.72s] [SEG] #54 sweep 19.7s peak |x|=250mm |v|=0.21m/s |a|=5.5m/s2
+[  206.05s] [RUN] t=  198.7s #54 sweep           0.3s cart= +69.1mm v=  +213mm/s arm1=  +8.9 arm2= -49.9 arm3= -41.8 deg swing= 56.2 f0=0.685Hz  100Hz loop<=14.3ms miss=2 glitch=0
+[  207.07s] [RUN] t=  199.7s #54 sweep           1.4s cart=+248.8mm v=    +0mm/s arm1=  -7.2 arm2= -57.2 arm3= -63.7 deg swing= 72.8 f0=0.685Hz  100Hz loop<= 5.2ms miss=2 glitch=0
+[  208.08s] [RUN] t=  200.7s #54 sweep           2.4s cart=+248.8mm v=    +0mm/s arm1=  +2.5 arm2= +59.1 arm3= +65.3 deg swing= 65.7 f0=0.685Hz  100Hz loop<= 5.2ms miss=2 glitch=0
+[  209.08s] [RUN] t=  201.8s #54 sweep           3.4s cart=+234.9mm v=  -213mm/s arm1= -11.1 arm2= +14.0 arm3= +30.9 deg swing= 78.0 f0=0.685Hz  100Hz loop<= 5.1ms miss=2 glitch=0
+[  210.10s] [RUN] t=  202.8s #54 sweep           4.4s cart= +19.8mm v=  -213mm/s arm1=  +1.4 arm2= -34.2 arm3= -53.6 deg swing= 53.6 f0=0.685Hz  100Hz loop<= 5.2ms miss=2 glitch=0
+[  211.10s] [RUN] t=  203.8s #54 sweep           5.4s cart=-194.8mm v=  -213mm/s arm1= +10.0 arm2=  +4.7 arm3=  +4.0 deg swing= 55.5 f0=0.685Hz  100Hz loop<= 5.1ms miss=2 glitch=0
+[  212.12s] [RUN] t=  204.8s #54 sweep           6.4s cart=-249.0mm v=    -0mm/s arm1=  -9.7 arm2= +23.7 arm3= +44.9 deg swing= 58.5 f0=0.685Hz  100Hz loop<= 5.1ms miss=2 glitch=0
+[  213.12s] [RUN] t=  205.8s #54 sweep           7.4s cart= -75.5mm v=  +213mm/s arm1=  -0.7 arm2= -14.4 arm3= -27.6 deg swing= 45.6 f0=0.685Hz  100Hz loop<= 5.1ms miss=2 glitch=0
+[  214.13s] [RUN] t=  206.8s #54 sweep           8.4s cart=+137.1mm v=  +213mm/s arm1= +13.0 arm2= -28.9 arm3= -30.3 deg swing= 51.5 f0=0.685Hz  100Hz loop<= 5.1ms miss=2 glitch=0
+[  215.13s] [RUN] t=  207.8s #54 sweep           9.4s cart=+248.9mm v=    -0mm/s arm1=  -2.3 arm2= +12.3 arm3= +19.1 deg swing= 35.6 f0=0.685Hz  100Hz loop<= 5.3ms miss=2 glitch=0
+[  216.15s] [RUN] t=  208.8s #54 sweep          10.4s cart=+132.9mm v=  -213mm/s arm1= -12.4 arm2=  -4.4 arm3=  -8.6 deg swing= 41.9 f0=0.685Hz  100Hz loop<= 4.9ms miss=2 glitch=0
+[  217.15s] [RUN] t=  209.8s #54 sweep          11.4s cart= -81.9mm v=  -213mm/s arm1=  +7.4 arm2= -19.5 arm3= -21.5 deg swing= 43.3 f0=0.685Hz  100Hz loop<= 4.9ms miss=2 glitch=0
+[  218.16s] [RUN] t=  210.8s #54 sweep          12.4s cart=-249.0mm v=    -0mm/s arm1=  +7.8 arm2= +27.2 arm3= +34.9 deg swing= 34.9 f0=0.685Hz  100Hz loop<= 4.9ms miss=2 glitch=0
+[  219.17s] [RUN] t=  211.8s #54 sweep          13.5s cart=-188.5mm v=  +213mm/s arm1=  -9.3 arm2= -12.5 arm3= -11.6 deg swing= 45.6 f0=0.685Hz  100Hz loop<= 4.9ms miss=2 glitch=0
+[  220.18s] [RUN] t=  212.8s #54 sweep          14.5s cart=  +0.1mm v=    +0mm/s arm1=  -6.5 arm2= -19.1 arm3= -22.1 deg swing= 36.1 f0=0.685Hz  100Hz loop<= 5.2ms miss=2 glitch=0
+[  221.18s] [RUN] t=  213.9s #54 sweep          15.5s cart=  +0.1mm v=    +0mm/s arm1= +11.0 arm2= +33.4 arm3= +41.5 deg swing= 42.3 f0=0.685Hz  100Hz loop<= 5.1ms miss=2 glitch=0
+[  222.20s] [RUN] t=  214.9s #54 sweep          16.5s cart=  +0.1mm v=    +0mm/s arm1=  -1.0 arm2= -16.3 arm3= -17.3 deg swing= 40.9 f0=0.685Hz  100Hz loop<= 5.3ms miss=2 glitch=0
+[  223.20s] [RUN] t=  215.9s #54 sweep          17.5s cart=  +0.1mm v=    +0mm/s arm1= -12.7 arm2= -13.4 arm3= -18.9 deg swing= 39.5 f0=0.685Hz  100Hz loop<= 5.2ms miss=2 glitch=0
+[  224.21s] [RUN] t=  216.9s #54 sweep          18.5s cart=  +0.1mm v=    +0mm/s arm1= +11.1 arm2= +22.1 arm3= +28.3 deg swing= 37.7 f0=0.684Hz  100Hz loop<= 5.3ms miss=2 glitch=0
+[  225.21s] [RUN] t=  217.9s #54 sweep          19.5s cart=  +0.1mm v=    +0mm/s arm1=  +3.4 arm2=  -1.3 arm3=  -2.0 deg swing= 27.1 f0=0.684Hz  100Hz loop<= 5.6ms miss=2 glitch=0
+[  225.41s] [SEG] #55 prbs 26.0s peak |x|=43mm |v|=0.36m/s |a|=2.8m/s2
+[  226.23s] [RUN] t=  218.9s #55 prbs            0.8s cart=  +5.8mm v=  +356mm/s arm1=  -5.0 arm2=  +9.3 arm3=  -3.7 deg swing= 35.7 f0=0.684Hz   99Hz loop<=23.2ms miss=2 glitch=0
+[  227.23s] [RUN] t=  219.9s #55 prbs            1.8s cart= +41.8mm v=    -0mm/s arm1=  -2.9 arm2= -10.5 arm3=  +7.7 deg swing= 30.9 f0=0.684Hz  100Hz loop<= 5.1ms miss=2 glitch=0
+[  228.24s] [RUN] t=  220.9s #55 prbs            2.8s cart= -41.3mm v=    -0mm/s arm1=  +4.1 arm2= +34.3 arm3= +30.7 deg swing= 34.3 f0=0.684Hz  100Hz loop<= 5.3ms miss=2 glitch=0
+[  229.26s] [RUN] t=  221.9s #55 prbs            3.9s cart= -41.4mm v=    +0mm/s arm1=  -5.6 arm2= -27.8 arm3= -24.5 deg swing= 34.0 f0=0.684Hz  100Hz loop<= 5.2ms miss=2 glitch=0
+[  230.26s] [RUN] t=  222.9s #55 prbs            4.9s cart= +43.5mm v=   +12mm/s arm1=  +1.9 arm2=  -5.6 arm3=  -0.1 deg swing= 27.9 f0=0.684Hz  100Hz loop<= 5.2ms miss=2 glitch=0
+[  231.28s] [RUN] t=  223.9s #55 prbs            5.9s cart= +41.8mm v=    -0mm/s arm1=  -0.9 arm2= +39.0 arm3= +46.5 deg swing= 48.6 f0=0.684Hz  100Hz loop<= 5.0ms miss=2 glitch=0
+[  232.28s] [RUN] t=  225.0s #55 prbs            6.9s cart= +41.7mm v=    +0mm/s arm1=  -2.9 arm2= -31.4 arm3= -38.1 deg swing= 46.8 f0=0.684Hz  100Hz loop<= 4.9ms miss=2 glitch=0
+[  233.29s] [RUN] t=  226.0s #55 prbs            7.9s cart= +41.7mm v=    +0mm/s arm1=  +0.6 arm2= -14.9 arm3= -14.6 deg swing= 44.7 f0=0.685Hz  100Hz loop<= 4.9ms miss=2 glitch=0
+[  234.30s] [RUN] t=  227.0s #55 prbs            8.9s cart= +41.7mm v=    +0mm/s arm1=  +2.5 arm2= +38.8 arm3= +45.4 deg swing= 45.4 f0=0.686Hz  100Hz loop<= 4.9ms miss=2 glitch=0
+[  235.31s] [RUN] t=  228.0s #55 prbs            9.9s cart= +41.8mm v=    -0mm/s arm1=  -2.5 arm2= -26.1 arm3= -27.1 deg swing= 45.1 f0=0.686Hz  100Hz loop<= 5.3ms miss=2 glitch=0
+[  236.31s] [RUN] t=  229.0s #55 prbs           10.9s cart= +41.8mm v=    -0mm/s arm1=  -2.3 arm2= -10.6 arm3= -16.6 deg swing= 42.2 f0=0.685Hz  100Hz loop<= 5.1ms miss=2 glitch=0
+[  237.32s] [RUN] t=  230.0s #55 prbs           11.9s cart= +41.7mm v=    -0mm/s arm1=  +2.5 arm2= +28.2 arm3= +37.2 deg swing= 39.3 f0=0.684Hz  100Hz loop<= 5.3ms miss=2 glitch=0
+[  238.33s] [RUN] t=  231.0s #55 prbs           12.9s cart= -41.4mm v=    +0mm/s arm1=  +4.6 arm2= -29.9 arm3= -21.9 deg swing= 43.9 f0=0.684Hz  100Hz loop<= 5.1ms miss=2 glitch=0
+[  239.34s] [RUN] t=  232.0s #55 prbs           13.9s cart= -41.4mm v=    +0mm/s arm1= -12.3 arm2=  +2.6 arm3= -14.3 deg swing= 49.9 f0=0.684Hz   99Hz loop<= 5.5ms miss=2 glitch=0
+[  240.34s] [RUN] t=  233.0s #55 prbs           14.9s cart= -41.5mm v=    +0mm/s arm1=  +2.5 arm2= +19.1 arm3= +32.0 deg swing= 54.5 f0=0.684Hz  101Hz loop<= 5.3ms miss=2 glitch=0
+[  241.36s] [RUN] t=  234.0s #55 prbs           16.0s cart= -41.4mm v=    +0mm/s arm1= +15.2 arm2=  +1.4 arm3=  -5.1 deg swing= 34.4 f0=0.684Hz  100Hz loop<= 5.1ms miss=2 glitch=0
+[  242.36s] [RUN] t=  235.0s #55 prbs           17.0s cart= -41.4mm v=    +0mm/s arm1= -20.9 arm2= -17.6 arm3= -16.4 deg swing= 48.0 f0=0.684Hz  100Hz loop<= 5.3ms miss=2 glitch=0
+[  243.37s] [RUN] t=  236.0s #55 prbs           18.0s cart= -41.5mm v=    +0mm/s arm1=  +5.6 arm2= +16.3 arm3= +16.0 deg swing= 44.3 f0=0.684Hz  100Hz loop<= 5.2ms miss=2 glitch=0
+[  244.37s] [RUN] t=  237.0s #55 prbs           19.0s cart= -41.4mm v=    +0mm/s arm1= +13.0 arm2=  +2.6 arm3=  +6.3 deg swing= 34.2 f0=0.684Hz  100Hz loop<= 5.0ms miss=2 glitch=0
+[  245.39s] [RUN] t=  238.1s #55 prbs           20.0s cart= -41.4mm v=    +0mm/s arm1= -17.3 arm2=  -5.7 arm3=  -9.8 deg swing= 43.4 f0=0.684Hz  100Hz loop<= 5.1ms miss=2 glitch=0
+[  246.39s] [RUN] t=  239.1s #55 prbs           21.0s cart= +41.8mm v=    -0mm/s angles MISSING swing= 52.5 f0=0.684Hz  100Hz loop<= 5.2ms miss=3 glitch=0
+[  247.40s] [RUN] t=  240.1s #55 prbs           22.0s cart= +41.8mm v=    -0mm/s arm1=  +8.5 arm2= +16.1 arm3= +28.4 deg swing= 39.7 f0=0.684Hz  100Hz loop<= 5.2ms miss=3 glitch=0
+[  248.41s] [RUN] t=  241.1s #55 prbs           23.0s cart=  +0.1mm v=    +1mm/s arm1=  -3.9 arm2=  +8.8 arm3=  -1.7 deg swing= 41.2 f0=0.684Hz  100Hz loop<= 5.5ms miss=3 glitch=0
+[  249.42s] [RUN] t=  242.1s #55 prbs           24.0s cart=  +0.2mm v=    +0mm/s arm1=  -5.7 arm2= -43.7 arm3= -44.2 deg swing= 45.7 f0=0.684Hz  100Hz loop<= 5.1ms miss=3 glitch=0
+[  250.42s] [RUN] t=  243.1s #55 prbs           25.0s cart=  +0.1mm v=    +1mm/s arm1=  +9.9 arm2= +42.8 arm3= +45.3 deg swing= 45.3 f0=0.684Hz  100Hz loop<= 5.1ms miss=3 glitch=0
+[  251.40s] [SEG] #56 pump 33.9s peak |x|=0mm |v|=0.00m/s |a|=0.0m/s2
+[  251.43s] [RUN] t=  244.1s #56 pump            0.0s cart=  +2.5mm v=  +142mm/s arm1=  -1.5 arm2=  -4.4 arm3=  -0.0 deg swing= 45.7 f0=0.684Hz  100Hz loop<= 5.5ms miss=3 glitch=0
+[  252.16s] [SAFE] arm energy 4.47 J > cap 2.81 J: holding the cart
+[  252.16s] [SEG] #57 governor_hold peak |x|=82mm |v|=0.44m/s |a|=4.0m/s2
+[  252.44s] [RUN] t=  245.1s #57 governor_hold   0.3s cart= +79.7mm v=    -0mm/s arm1= -29.3 arm2=-141.9 arm3= -83.6 deg swing=147.2 f0=0.684Hz  100Hz loop<= 7.4ms miss=3 glitch=0
+[  253.45s] [RUN] t=  246.1s #57 governor_hold   1.3s cart= +79.7mm v=    -0mm/s arm1= -20.2 arm2= -44.9 arm3=  +1.3 deg swing=139.2 f0=0.684Hz  100Hz loop<= 5.3ms miss=3 glitch=0
+[  254.46s] [RUN] t=  247.1s #57 governor_hold   2.3s cart= +79.6mm v=    +0mm/s arm1= +18.4 arm2= +91.3 arm3= +61.6 deg swing=109.0 f0=0.684Hz  100Hz loop<= 5.1ms miss=3 glitch=0
+[  255.47s] [RUN] t=  248.1s #57 governor_hold   3.3s cart= +79.6mm v=    +0mm/s arm1= +22.7 arm2= +19.8 arm3= -33.6 deg swing= 85.5 f0=0.684Hz  100Hz loop<= 5.5ms miss=3 glitch=0
+[  256.47s] [RUN] t=  249.1s #57 governor_hold   4.3s cart= +79.6mm v=    +0mm/s arm1= +14.9 arm2= +29.6 arm3= -13.3 deg swing=105.8 f0=0.684Hz  100Hz loop<= 5.1ms miss=3 glitch=0
+[  257.48s] [RUN] t=  250.1s #57 governor_hold   5.3s cart= +79.7mm v=    -0mm/s arm1= +16.7 arm2= +87.1 arm3= +59.1 deg swing= 93.3 f0=0.684Hz  100Hz loop<= 5.3ms miss=3 glitch=0
+[  258.49s] [RUN] t=  251.2s #57 governor_hold   6.3s cart= +79.6mm v=    +0mm/s arm1=  +9.6 arm2=  +1.9 arm3= -13.7 deg swing= 83.9 f0=0.684Hz  100Hz loop<= 5.2ms miss=3 glitch=0
+[  258.64s] [SAFE] resuming after 6.5 s (energy 0.38 J, spin 189 deg/s)
+[  258.64s] [SEG] #58 pulse 3.9s peak |x|=138mm |v|=0.49m/s |a|=4.7m/s2
+[  258.76s] [SAFE] arm energy 2.87 J > cap 2.84 J: holding the cart
+[  258.76s] [SEG] #59 governor_hold peak |x|=147mm |v|=0.48m/s |a|=4.0m/s2
+[  259.50s] [RUN] t=  252.2s #59 governor_hold   0.7s cart=+144.3mm v=    -0mm/s arm1=  -0.3 arm2= -59.4 arm3= -70.2 deg swing= 86.2 f0=0.684Hz  100Hz loop<= 7.0ms miss=3 glitch=0
+[  260.50s] [RUN] t=  253.2s #59 governor_hold   1.7s cart=+144.4mm v=    -1mm/s arm1=  -1.3 arm2=  -2.8 arm3= +23.8 deg swing= 96.2 f0=0.684Hz  100Hz loop<= 5.3ms miss=3 glitch=0
+[  260.84s] [SAFE] resuming after 2.1 s (energy 0.90 J, spin 582 deg/s)
+[  260.84s] [SEG] #60 recenter 1.7s peak |x|=144mm |v|=0.24m/s |a|=2.1m/s2
+[  260.90s] [SAFE] arm energy 3.67 J > cap 2.85 J: holding the cart
+[  260.90s] [SEG] #61 governor_hold peak |x|=140mm |v|=0.12m/s |a|=4.0m/s2
+[  261.51s] [RUN] t=  254.2s #61 governor_hold   0.6s cart=+137.6mm v=    +1mm/s arm1= -19.8 arm2=  -5.9 arm3= +33.2 deg swing= 96.5 f0=0.684Hz  100Hz loop<= 6.5ms miss=3 glitch=0
+[  261.97s] [SAFE] resuming after 1.1 s (energy 0.27 J, spin 105 deg/s)
+[  261.97s] [SEG] #62 recenter 1.7s peak |x|=138mm |v|=0.24m/s |a|=2.1m/s2
+[  262.52s] [RUN] t=  255.2s #62 recenter        0.5s cart= +18.8mm v=  -237mm/s arm1= -14.6 arm2= -52.6 arm3= -57.1 deg swing= 64.0 f0=0.684Hz  100Hz loop<= 6.9ms miss=3 glitch=0
+[  263.53s] [RUN] t=  256.2s #62 recenter        1.5s cart=  +0.0mm v=    +0mm/s arm1= +23.6 arm2=  +2.7 arm3= -17.4 deg swing= 99.1 f0=0.684Hz  100Hz loop<= 5.2ms miss=3 glitch=0
+[  263.70s] [SEG] #63 chirp 42.6s peak |x|=241mm |v|=0.57m/s |a|=5.6m/s2
+[  264.53s] [RUN] t=  257.2s #63 chirp           0.8s cart=  -2.5mm v=   -66mm/s arm1= +16.6 arm2= +42.0 arm3= +43.8 deg swing= 57.7 f0=0.684Hz   99Hz loop<=21.3ms miss=3 glitch=0
+[  265.00s] [SAFE] arm energy 3.06 J > cap 2.87 J: holding the cart
+[  265.00s] [SEG] #64 governor_hold peak |x|=8mm |v|=0.10m/s |a|=4.0m/s2
+[  265.54s] [RUN] t=  258.2s #64 governor_hold   0.5s cart=  +5.8mm v=    +0mm/s arm1= -33.8 arm2= -33.4 arm3= -17.5 deg swing= 66.4 f0=0.684Hz  100Hz loop<= 4.9ms miss=3 glitch=0
+[  266.07s] [SAFE] resuming after 1.1 s (energy 1.51 J, spin 446 deg/s)
+[  266.07s] [SEG] #65 kick 7.0s peak |x|=21mm |v|=0.28m/s |a|=6.7m/s2
+[  266.55s] [RUN] t=  259.2s #65 kick            0.5s cart= +19.2mm v=    +1mm/s arm1= +10.7 arm2=  -0.7 arm3= -18.8 deg swing= 75.7 f0=0.684Hz  100Hz loop<= 7.1ms miss=3 glitch=0
+[  267.56s] [RUN] t=  260.2s #65 kick            1.5s cart= +19.3mm v=    +0mm/s arm1= +16.4 arm2= +20.6 arm3= +35.8 deg swing= 60.8 f0=0.684Hz  100Hz loop<= 4.9ms miss=3 glitch=0
+[  268.57s] [RUN] t=  261.2s #65 kick            2.5s cart= +19.2mm v=    +1mm/s arm1= -22.3 arm2= -10.3 arm3=  -8.1 deg swing= 59.1 f0=0.684Hz  100Hz loop<= 4.9ms miss=3 glitch=0
+[  269.57s] [RUN] t=  262.2s #65 kick            3.5s cart= +19.3mm v=    +0mm/s arm1=  +1.6 arm2= -21.8 arm3= -31.7 deg swing= 56.8 f0=0.685Hz  100Hz loop<= 5.2ms miss=3 glitch=0
+[  270.58s] [RUN] t=  263.2s #65 kick            4.5s cart= +19.3mm v=    +0mm/s arm1= +15.1 arm2= +22.7 arm3= +37.8 deg swing= 55.3 f0=0.686Hz  100Hz loop<= 5.1ms miss=3 glitch=0
+[  271.59s] [RUN] t=  264.3s #65 kick            5.5s cart= +19.3mm v=    +0mm/s arm1= -10.0 arm2=  +7.4 arm3=  -1.2 deg swing= 51.6 f0=0.686Hz  100Hz loop<= 5.2ms miss=3 glitch=0
+[  272.60s] [RUN] t=  265.3s #65 kick            6.5s cart= +19.3mm v=    +0mm/s arm1=  -6.7 arm2= -39.6 arm3= -42.4 deg swing= 44.6 f0=0.685Hz  100Hz loop<= 5.7ms miss=3 glitch=0
+[  273.06s] [SEG] #66 pump 21.0s peak |x|=19mm |v|=0.00m/s |a|=0.0m/s2
+[  273.61s] [RUN] t=  266.3s #66 pump            0.5s cart=+165.5mm v=  -380mm/s arm1=  +0.5 arm2= +44.3 arm3= +74.3 deg swing= 74.3 f0=0.685Hz  100Hz loop<= 5.1ms miss=3 glitch=0
+[  273.87s] [SAFE] arm energy 2.96 J > cap 2.91 J: holding the cart
+[  273.87s] [SEG] #67 governor_hold peak |x|=41mm |v|=0.61m/s |a|=4.0m/s2
+[  274.61s] [RUN] t=  267.3s #67 governor_hold   0.7s cart= -37.9mm v=    -0mm/s arm1= +22.0 arm2= -85.9 arm3= -72.0 deg swing=178.0 f0=0.685Hz  100Hz loop<= 5.5ms miss=3 glitch=0
+[  275.62s] [RUN] t=  268.3s #67 governor_hold   1.7s cart= -37.9mm v=    -0mm/s arm1= -17.3 arm2=-123.7 arm3= -38.2 deg swing=140.2 f0=0.685Hz  100Hz loop<= 5.1ms miss=3 glitch=0
+[  276.63s] [RUN] t=  269.3s #67 governor_hold   2.8s cart= -37.9mm v=    -0mm/s arm1=  +5.9 arm2=-129.3 arm3= -98.4 deg swing=129.3 f0=0.685Hz  100Hz loop<= 5.1ms miss=3 glitch=0
+[  277.64s] [RUN] t=  270.3s #67 governor_hold   3.8s cart= -37.8mm v=    -1mm/s arm1=  +4.7 arm2=-108.5 arm3= -55.1 deg swing=133.7 f0=0.685Hz  100Hz loop<= 5.1ms miss=3 glitch=0
+[  278.65s] [RUN] t=  271.3s #67 governor_hold   4.8s cart= -37.9mm v=    -0mm/s arm1=  +8.0 arm2=-107.4 arm3= -70.2 deg swing=110.2 f0=0.685Hz  100Hz loop<= 5.1ms miss=3 glitch=0
+[  279.65s] [RUN] t=  272.3s #67 governor_hold   5.8s cart= -37.8mm v=    -1mm/s arm1=  +5.8 arm2=-106.3 arm3= -82.3 deg swing=114.0 f0=0.685Hz  100Hz loop<= 5.4ms miss=3 glitch=0
+[  280.66s] [RUN] t=  273.3s #67 governor_hold   6.8s cart= -37.9mm v=    -0mm/s arm1=  +3.8 arm2= -90.0 arm3= -54.8 deg swing=103.5 f0=0.685Hz  100Hz loop<= 5.0ms miss=3 glitch=0
+[  281.67s] [RUN] t=  274.3s #67 governor_hold   7.8s cart= -37.9mm v=    -0mm/s arm1=  +3.9 arm2= -56.0 arm3= -33.7 deg swing= 98.0 f0=0.685Hz  100Hz loop<= 4.9ms miss=3 glitch=0
+[  282.68s] [RUN] t=  275.3s #67 governor_hold   8.8s cart= -37.8mm v=    -1mm/s arm1=  +5.2 arm2= -17.0 arm3= -25.6 deg swing= 91.3 f0=0.685Hz  100Hz loop<= 4.9ms miss=3 glitch=0
+[  283.69s] [RUN] t=  276.4s #67 governor_hold   9.8s cart= -37.9mm v=    -0mm/s arm1=  -3.3 arm2= +38.8 arm3= +30.4 deg swing= 73.3 f0=0.685Hz  100Hz loop<= 4.9ms miss=3 glitch=0
+[  283.76s] [SAFE] resuming after 9.9 s (energy 0.41 J, spin 231 deg/s)
+[  283.76s] [SEG] #68 shake 11.2s peak |x|=64mm |v|=0.58m/s |a|=7.4m/s2
+[  284.70s] [RUN] t=  277.4s #68 shake           0.9s cart= -18.9mm v=  +175mm/s arm1= -10.0 arm2= +55.3 arm3= +53.4 deg swing=108.5 f0=0.685Hz  100Hz loop<= 7.2ms miss=3 glitch=0
+[  285.71s] [RUN] t=  278.4s #68 shake           2.0s cart= -37.7mm v=  +398mm/s arm1= -28.8 arm2= +28.9 arm3= +49.6 deg swing= 71.1 f0=0.685Hz  100Hz loop<= 5.2ms miss=3 glitch=0
+[  286.72s] [RUN] t=  279.4s #68 shake           3.0s cart= -58.0mm v=  +331mm/s arm1= -29.0 arm2= +22.3 arm3= +42.4 deg swing= 87.7 f0=0.685Hz  100Hz loop<= 5.4ms miss=3 glitch=0
+[  287.73s] [RUN] t=  280.4s #68 shake           4.0s cart= -57.9mm v=  +119mm/s arm1=  -5.2 arm2= +37.3 arm3= +28.7 deg swing= 62.0 f0=0.685Hz  100Hz loop<= 5.1ms miss=3 glitch=0
+[  288.74s] [RUN] t=  281.4s #68 shake           5.0s cart= -49.9mm v=  -102mm/s arm1=  +2.7 arm2= -20.3 arm3= -16.3 deg swing= 87.1 f0=0.685Hz  100Hz loop<= 5.3ms miss=3 glitch=0
+[  289.75s] [RUN] t=  282.4s #68 shake           6.0s cart= -34.8mm v=  -326mm/s arm1=  +4.7 arm2= -76.9 arm3= -59.9 deg swing= 76.9 f0=0.685Hz  100Hz loop<= 5.2ms miss=3 glitch=0
+[  290.75s] [RUN] t=  283.4s #68 shake           7.0s cart= -23.1mm v=  -341mm/s arm1= +19.0 arm2= -35.3 arm3= -41.0 deg swing= 85.8 f0=0.685Hz  100Hz loop<= 5.1ms miss=3 glitch=0
+[  291.76s] [RUN] t=  284.4s #68 shake           8.0s cart= -24.0mm v=  -119mm/s arm1= +10.2 arm2= +17.7 arm3=  +4.5 deg swing= 62.8 f0=0.685Hz  100Hz loop<= 5.2ms miss=3 glitch=0
+[  292.77s] [RUN] t=  285.4s #68 shake           9.0s cart= -37.9mm v=    -0mm/s arm1= -18.6 arm2= +28.1 arm3= +35.0 deg swing= 49.4 f0=0.685Hz  100Hz loop<= 5.2ms miss=3 glitch=0
+[  293.78s] [RUN] t=  286.4s #68 shake          10.0s cart= -37.8mm v=    -0mm/s arm1=  -8.3 arm2= +26.4 arm3= +26.1 deg swing= 43.7 f0=0.685Hz  100Hz loop<= 5.2ms miss=3 glitch=0
+[  294.78s] [RUN] t=  287.4s #68 shake          11.0s cart= -37.9mm v=    -0mm/s arm1= +10.9 arm2= -21.8 arm3= -22.1 deg swing= 47.1 f0=0.686Hz  100Hz loop<= 5.2ms miss=3 glitch=0
+[  294.94s] [SEG] #69 sine 14.1s peak |x|=103mm |v|=0.29m/s |a|=1.4m/s2
+[  295.79s] [RUN] t=  288.5s #69 sine            0.8s cart= -64.6mm v=  -195mm/s arm1=  +2.8 arm2= -36.8 arm3= -37.8 deg swing= 41.9 f0=0.686Hz  100Hz loop<= 5.0ms miss=3 glitch=0
+[  296.80s] [RUN] t=  289.5s #69 sine            1.9s cart= +19.9mm v=  -135mm/s arm1= -13.3 arm2= +30.4 arm3= +31.8 deg swing= 35.4 f0=0.686Hz  100Hz loop<= 4.9ms miss=3 glitch=0
+[  297.81s] [RUN] t=  290.5s #69 sine            2.9s cart= -20.5mm v=  +277mm/s arm1= +14.2 arm2= +46.5 arm3= +67.8 deg swing= 75.7 f0=0.686Hz  100Hz loop<= 4.9ms miss=3 glitch=0
+[  298.82s] [RUN] t=  291.5s #69 sine            3.9s cart=-102.4mm v=   +28mm/s arm1=  -1.1 arm2= -59.7 arm3= -73.9 deg swing= 82.8 f0=0.686Hz  100Hz loop<= 4.9ms miss=3 glitch=0
+[  298.99s] [SAFE] arm energy 3.48 J > cap 3.04 J: holding the cart
+[  298.99s] [SEG] #70 governor_hold peak |x|=81mm |v|=0.21m/s |a|=4.0m/s2
+[  299.83s] [RUN] t=  292.5s #70 governor_hold   0.8s cart= -75.9mm v=    -0mm/s arm1=  +2.1 arm2= -21.6 arm3= -51.3 deg swing=116.1 f0=0.686Hz  100Hz loop<= 5.6ms miss=3 glitch=0
+[  300.84s] [RUN] t=  293.5s #70 governor_hold   1.9s cart= -76.0mm v=    +0mm/s arm1= +10.7 arm2= +48.6 arm3= +90.5 deg swing= 91.6 f0=0.686Hz  100Hz loop<= 5.2ms miss=3 glitch=0
+[  301.85s] [RUN] t=  294.5s #70 governor_hold   2.9s cart= -76.0mm v=    +0mm/s arm1= -17.6 arm2= -23.2 arm3= -25.3 deg swing= 90.2 f0=0.686Hz  100Hz loop<= 5.1ms miss=3 glitch=0
+[  302.29s] [SAFE] resuming after 3.3 s (energy 1.02 J, spin 240 deg/s)
+[  302.29s] [SEG] #71 pump 28.4s peak |x|=76mm |v|=0.00m/s |a|=0.0m/s2
+[  302.73s] [SAFE] arm energy 3.13 J > cap 3.05 J: holding the cart
+[  302.73s] [SEG] #72 governor_hold peak |x|=275mm |v|=0.47m/s |a|=4.0m/s2
+[  302.86s] [RUN] t=  295.5s #72 governor_hold   0.1s cart=-274.6mm v=   +53mm/s arm1=  +6.5 arm2= -56.3 arm3= -91.7 deg swing= 96.3 f0=0.686Hz  100Hz loop<= 6.7ms miss=3 glitch=0
+[  303.87s] [RUN] t=  296.5s #72 governor_hold   1.1s cart=-272.6mm v=    +1mm/s arm1= +47.4 arm2= +39.8 arm3= +18.7 deg swing=129.3 f0=0.686Hz  100Hz loop<= 5.1ms miss=3 glitch=0
+[  304.44s] [SAFE] resuming after 1.7 s (energy 1.56 J, spin 600 deg/s)
+[  304.44s] [SEG] #73 recenter 2.2s peak |x|=272mm |v|=0.26m/s |a|=2.3m/s2
+[  304.88s] [RUN] t=  297.5s #73 recenter        0.4s cart=-173.3mm v=  +257mm/s arm1= +13.0 arm2= -21.1 arm3= -15.5 deg swing= 73.0 f0=0.686Hz  100Hz loop<= 7.1ms miss=3 glitch=0
+[  305.53s] [SAFE] arm energy 3.63 J > cap 3.07 J: holding the cart
+[  305.53s] [SEG] #74 governor_hold peak |x|=8mm |v|=0.21m/s |a|=4.0m/s2
+[  305.88s] [RUN] t=  298.5s #74 governor_hold   0.3s cart=  -2.5mm v=    +0mm/s arm1= -18.5 arm2= -48.0 arm3= -66.5 deg swing=120.3 f0=0.686Hz  100Hz loop<= 6.5ms miss=3 glitch=0
+[  306.58s] [SAFE] resuming after 1.0 s (energy 2.25 J, spin 552 deg/s)
+[  306.59s] [SEG] #75 bang 16.0s peak |x|=246mm |v|=0.64m/s |a|=7.7m/s2
+[  306.89s] [RUN] t=  299.6s #75 bang            0.3s cart= -10.1mm v=  -635mm/s arm1= -23.5 arm2= +16.6 arm3= +76.5 deg swing= 95.8 f0=0.686Hz  100Hz loop<=17.3ms miss=3 glitch=0
+[  307.13s] [SAFE] arm energy 4.60 J > cap 3.08 J: holding the cart
+[  307.13s] [SEG] #76 governor_hold peak |x|=36mm |v|=0.00m/s |a|=0.0m/s2
+[  307.90s] [RUN] t=  300.6s #76 governor_hold   0.8s cart= -36.2mm v=    -0mm/s arm1=  -3.1 arm2= +37.6 arm3= +24.6 deg swing=172.5 f0=0.686Hz  100Hz loop<= 5.0ms miss=3 glitch=0
+[  308.91s] [RUN] t=  301.6s #76 governor_hold   1.8s cart= -36.3mm v=    +0mm/s arm1= -31.1 arm2= -38.1 arm3= -33.5 deg swing=135.9 f0=0.686Hz  100Hz loop<= 4.9ms miss=3 glitch=0
+[  309.92s] [RUN] t=  302.6s #76 governor_hold   2.8s cart= -36.3mm v=    +0mm/s arm1= -15.8 arm2= +32.0 arm3= +84.0 deg swing= 93.8 f0=0.686Hz  100Hz loop<= 4.9ms miss=3 glitch=0
+[  310.93s] [RUN] t=  303.6s #76 governor_hold   3.8s cart= -36.2mm v=    -0mm/s arm1= -15.3 arm2= +23.3 arm3= +37.4 deg swing=114.3 f0=0.686Hz  100Hz loop<= 5.0ms miss=3 glitch=0
+[  311.32s] [SAFE] resuming after 4.2 s (energy 0.15 J, spin 92 deg/s)
+[  311.32s] [SEG] #77 rest 9.8s peak |x|=36mm |v|=0.00m/s |a|=0.0m/s2
+[  311.93s] [RUN] t=  304.6s #77 rest            0.6s cart= -36.2mm v=    -0mm/s arm1=  -5.1 arm2= -31.6 arm3= -66.2 deg swing= 66.2 f0=0.686Hz  100Hz loop<= 4.9ms miss=3 glitch=0
+[  312.33s] [SAFE] arm energy 3.27 J > cap 3.10 J: holding the cart
+[  312.33s] [SEG] #78 governor_hold peak |x|=36mm |v|=0.00m/s |a|=0.0m/s2
+[  312.94s] [RUN] t=  305.6s #78 governor_hold   0.6s cart= -36.3mm v=    +0mm/s arm1= +38.6 arm2= +29.0 arm3= +12.2 deg swing= 91.8 f0=0.686Hz  100Hz loop<= 5.7ms miss=3 glitch=0
+[  313.44s] [SAFE] resuming after 1.1 s (energy 2.33 J, spin 666 deg/s)
+[  313.45s] [SEG] #79 kick 8.7s peak |x|=67mm |v|=0.43m/s |a|=7.0m/s2
+[  313.95s] [RUN] t=  306.6s #79 kick            0.5s cart= -64.6mm v=    -0mm/s arm1=  -6.2 arm2=  +8.4 arm3= +27.6 deg swing= 84.1 f0=0.686Hz  100Hz loop<= 9.9ms miss=3 glitch=0
+[  314.96s] [RUN] t=  307.6s #79 kick            1.5s cart= -64.6mm v=    -0mm/s arm1= -30.6 arm2=  -6.1 arm3= -20.7 deg swing= 90.9 f0=0.686Hz  100Hz loop<= 5.1ms miss=3 glitch=0
+[  315.96s] [RUN] t=  308.6s #79 kick            2.5s cart= -64.7mm v=    +0mm/s arm1= +26.7 arm2= +42.1 arm3= +29.8 deg swing= 69.8 f0=0.686Hz  100Hz loop<= 5.4ms miss=3 glitch=0
+[  316.97s] [RUN] t=  309.6s #79 kick            3.5s cart= -64.7mm v=    +0mm/s arm1=  +7.2 arm2=  +5.7 arm3= +18.0 deg swing= 48.7 f0=0.686Hz  100Hz loop<= 5.2ms miss=3 glitch=0
+[  317.98s] [RUN] t=  310.6s #79 kick            4.5s cart= -64.7mm v=    +0mm/s arm1= -29.5 arm2=  -6.5 arm3= -19.2 deg swing= 80.1 f0=0.686Hz  100Hz loop<= 5.1ms miss=3 glitch=0
+[  318.99s] [RUN] t=  311.7s #79 kick            5.5s cart= -64.6mm v=    -0mm/s arm1= +11.2 arm2= +18.3 arm3= +22.7 deg swing= 71.4 f0=0.686Hz  100Hz loop<= 5.4ms miss=3 glitch=0
+[  320.00s] [RUN] t=  312.7s #79 kick            6.6s cart= -64.6mm v=    -0mm/s arm1= +18.3 arm2= +26.1 arm3= +24.2 deg swing= 38.9 f0=0.685Hz  100Hz loop<= 5.2ms miss=3 glitch=0
+[  321.01s] [RUN] t=  313.7s #79 kick            7.6s cart= -64.7mm v=    +0mm/s arm1= -28.8 arm2= -17.1 arm3= -21.1 deg swing= 63.7 f0=0.685Hz  100Hz loop<= 5.0ms miss=3 glitch=0
+[  322.01s] [RUN] t=  314.7s #79 kick            8.6s cart= -64.7mm v=    +0mm/s arm1=  +8.1 arm2=  +3.5 arm3=  +5.6 deg swing= 64.4 f0=0.685Hz  100Hz loop<= 4.9ms miss=3 glitch=0
+[  322.13s] [SEG] #80 multisine 27.0s peak |x|=84mm |v|=0.33m/s |a|=7.9m/s2
+[  323.02s] [RUN] t=  315.7s #80 multisine       0.9s cart= -69.7mm v=   +83mm/s arm1= +16.8 arm2= +23.7 arm3= +28.8 deg swing= 40.4 f0=0.685Hz  100Hz loop<= 7.3ms miss=3 glitch=0
+[  324.03s] [RUN] t=  316.7s #80 multisine       1.9s cart= -69.5mm v=   +73mm/s arm1= -25.8 arm2= -15.4 arm3= -20.3 deg swing= 60.2 f0=0.685Hz  100Hz loop<= 5.2ms miss=3 glitch=0
+[  325.04s] [RUN] t=  317.7s #80 multisine       2.9s cart= -77.4mm v=   +63mm/s arm1=  +2.6 arm2= -17.7 arm3= -17.1 deg swing= 64.3 f0=0.685Hz  100Hz loop<= 5.2ms miss=3 glitch=0
+[  326.05s] [RUN] t=  318.7s #80 multisine       3.9s cart= -66.5mm v=    -3mm/s arm1= +20.2 arm2= +20.3 arm3= +27.5 deg swing= 53.9 f0=0.685Hz  100Hz loop<= 5.2ms miss=3 glitch=0
+[  327.06s] [RUN] t=  319.7s #80 multisine       4.9s cart= -64.7mm v=  +148mm/s arm1= -22.5 arm2=  -1.1 arm3=  -3.9 deg swing= 57.4 f0=0.685Hz  100Hz loop<= 5.3ms miss=3 glitch=0
+[  328.07s] [RUN] t=  320.7s #80 multisine       5.9s cart= -74.9mm v=   -65mm/s arm1=  -9.6 arm2= -28.4 arm3= -20.1 deg swing= 56.0 f0=0.685Hz  100Hz loop<= 5.3ms miss=3 glitch=0
+[  329.08s] [RUN] t=  321.7s #80 multisine       7.0s cart= -64.7mm v=   -86mm/s arm1= +30.6 arm2= +18.2 arm3= +14.1 deg swing= 63.5 f0=0.685Hz  100Hz loop<= 5.1ms miss=3 glitch=0
+[  330.09s] [RUN] t=  322.8s #80 multisine       8.0s cart= -63.3mm v=   +39mm/s arm1= -15.7 arm2=  -7.3 arm3=  -4.5 deg swing= 65.9 f0=0.685Hz  100Hz loop<= 5.4ms miss=3 glitch=0
+[  331.09s] [RUN] t=  323.8s #80 multisine       9.0s cart= -64.6mm v=  -108mm/s arm1= -14.1 arm2=  -7.6 arm3= -11.3 deg swing= 34.2 f0=0.685Hz  100Hz loop<= 5.3ms miss=3 glitch=0
+[  332.10s] [RUN] t=  324.8s #80 multisine      10.0s cart= -68.0mm v=    +6mm/s arm1= +25.6 arm2=  +6.0 arm3=  +7.5 deg swing= 66.0 f0=0.685Hz  100Hz loop<= 5.1ms miss=3 glitch=0
+[  333.11s] [RUN] t=  325.8s #80 multisine      11.0s cart= -64.6mm v=   +78mm/s arm1=  -0.8 arm2= -18.0 arm3= -18.5 deg swing= 57.1 f0=0.685Hz  100Hz loop<= 5.2ms miss=3 glitch=0
+[  334.12s] [RUN] t=  326.8s #80 multisine      12.0s cart= -65.1mm v=  +142mm/s arm1= -25.1 arm2=  -2.2 arm3=  -1.1 deg swing= 53.2 f0=0.685Hz  100Hz loop<= 5.3ms miss=3 glitch=0
+[  335.12s] [RUN] t=  327.8s #80 multisine      13.0s cart= -73.9mm v=   -74mm/s arm1= +10.3 arm2= +29.2 arm3= +35.1 deg swing= 65.7 f0=0.685Hz  100Hz loop<= 5.1ms miss=3 glitch=0
+[  336.13s] [RUN] t=  328.8s #80 multisine      14.0s cart= -64.5mm v=   -19mm/s arm1=  +8.7 arm2= -31.3 arm3= -24.3 deg swing= 36.1 f0=0.685Hz  100Hz loop<= 5.1ms miss=3 glitch=0
+[  337.14s] [RUN] t=  329.8s #80 multisine      15.0s cart= -64.3mm v=    +0mm/s arm1= -20.5 arm2= -12.9 arm3= -14.8 deg swing= 60.1 f0=0.685Hz  100Hz loop<= 5.2ms miss=3 glitch=0
+[  338.15s] [RUN] t=  330.8s #80 multisine      16.0s cart= -60.6mm v=  -302mm/s arm1=  -4.1 arm2= +47.2 arm3= +56.7 deg swing= 66.5 f0=0.685Hz  100Hz loop<= 5.2ms miss=3 glitch=0
+[  339.16s] [RUN] t=  331.8s #80 multisine      17.0s cart= -57.6mm v=  -111mm/s arm1= +14.6 arm2=  -0.0 arm3=  +0.9 deg swing= 66.2 f0=0.685Hz  100Hz loop<= 5.1ms miss=3 glitch=0
+[  340.17s] [RUN] t=  332.8s #80 multisine      18.0s cart= -57.9mm v=   -39mm/s arm1=  -2.6 arm2= -52.4 arm3= -60.1 deg swing= 64.4 f0=0.685Hz  100Hz loop<= 5.1ms miss=3 glitch=0
+[  341.17s] [RUN] t=  333.8s #80 multisine      19.0s cart= -54.9mm v=   -72mm/s arm1=  +0.2 arm2= +32.9 arm3= +32.5 deg swing= 60.1 f0=0.685Hz  100Hz loop<= 5.2ms miss=3 glitch=0
+[  342.18s] [RUN] t=  334.8s #80 multisine      20.0s cart= -65.6mm v=   -22mm/s arm1=  -1.0 arm2= +40.8 arm3= +49.8 deg swing= 64.1 f0=0.685Hz  100Hz loop<= 5.2ms miss=3 glitch=0
+[  343.19s] [RUN] t=  335.9s #80 multisine      21.1s cart= -65.1mm v=   +72mm/s arm1=  +1.0 arm2= -42.7 arm3= -56.3 deg swing= 56.3 f0=0.685Hz  100Hz loop<= 5.4ms miss=3 glitch=0
+[  344.20s] [RUN] t=  336.9s #80 multisine      22.1s cart= -65.1mm v=   +11mm/s arm1=  +7.3 arm2= -23.9 arm3= -27.8 deg swing= 65.2 f0=0.685Hz  100Hz loop<= 5.1ms miss=3 glitch=0
+[  345.21s] [RUN] t=  337.9s #80 multisine      23.1s cart= -64.7mm v=    +0mm/s arm1=  -1.4 arm2= +43.5 arm3= +57.6 deg swing= 57.6 f0=0.685Hz  100Hz loop<= 5.3ms miss=3 glitch=0
+[  346.22s] [RUN] t=  338.9s #80 multisine      24.1s cart= -64.7mm v=    +0mm/s arm1= -10.4 arm2=  +5.3 arm3=  -1.2 deg swing= 62.1 f0=0.685Hz  100Hz loop<= 4.9ms miss=3 glitch=0
+[  347.22s] [RUN] t=  339.9s #80 multisine      25.1s cart= -64.6mm v=    -0mm/s arm1=  +3.9 arm2= -39.2 arm3= -43.0 deg swing= 53.5 f0=0.685Hz  100Hz loop<= 6.9ms miss=3 glitch=0
+[  348.23s] [RUN] t=  340.9s #80 multisine      26.1s cart= -64.6mm v=    -0mm/s arm1= +10.0 arm2= +28.1 arm3= +32.3 deg swing= 49.3 f0=0.686Hz  100Hz loop<= 5.0ms miss=3 glitch=0
+[  349.19s] [SEG] #81 prbs 23.0s peak |x|=251mm |v|=0.45m/s |a|=5.0m/s2
+[  349.24s] [RUN] t=  341.9s #81 prbs            0.1s cart= -75.0mm v=  -354mm/s arm1= -13.5 arm2= +12.1 arm3= +15.7 deg swing= 49.1 f0=0.686Hz  100Hz loop<=10.5ms miss=3 glitch=0
+[  350.25s] [RUN] t=  342.9s #81 prbs            1.1s cart=-110.2mm v=  +446mm/s arm1=  +9.0 arm2=  -3.0 arm3=  +8.3 deg swing= 44.1 f0=0.686Hz  100Hz loop<= 5.3ms miss=3 glitch=0
+[  351.25s] [RUN] t=  343.9s #81 prbs            2.1s cart=+119.4mm v=    +0mm/s arm1=  +0.4 arm2= -14.4 arm3= -16.1 deg swing= 34.2 f0=0.686Hz  100Hz loop<= 5.1ms miss=3 glitch=0
+[  352.26s] [RUN] t=  344.9s #81 prbs            3.1s cart= -59.0mm v=  -447mm/s arm1= -23.0 arm2= -27.7 arm3= -35.0 deg swing= 42.4 f0=0.686Hz  100Hz loop<= 5.5ms miss=3 glitch=0
+[  353.27s] [RUN] t=  345.9s #81 prbs            4.1s cart=-248.8mm v=    -0mm/s arm1= +21.0 arm2= +41.2 arm3= +47.3 deg swing= 59.1 f0=0.686Hz  100Hz loop<= 5.2ms miss=3 glitch=0
+[  354.28s] [RUN] t=  346.9s #81 prbs            5.1s cart=-248.8mm v=    -0mm/s arm1=  +6.1 arm2= +14.1 arm3= +18.1 deg swing= 56.3 f0=0.686Hz  100Hz loop<= 5.3ms miss=3 glitch=0
+[  355.28s] [RUN] t=  347.9s #81 prbs            6.1s cart=-248.7mm v=    -0mm/s arm1= -25.4 arm2= -36.5 arm3= -51.2 deg swing= 56.1 f0=0.686Hz  100Hz loop<= 5.1ms miss=3 glitch=0
+[  356.29s] [RUN] t=  349.0s #81 prbs            7.1s cart=-248.8mm v=    -0mm/s arm1= +16.6 arm2= +28.6 arm3= +37.3 deg swing= 55.3 f0=0.686Hz  100Hz loop<= 5.2ms miss=3 glitch=0
+[  357.30s] [RUN] t=  350.0s #81 prbs            8.1s cart=-174.1mm v=  -447mm/s arm1=  +2.7 arm2=  -1.5 arm3= -21.7 deg swing= 41.7 f0=0.686Hz  100Hz loop<= 5.4ms miss=3 glitch=0
+[  358.15s] [SAFE] arm energy 3.45 J > cap 3.33 J: holding the cart
+[  358.15s] [SEG] #82 governor_hold peak |x|=121mm |v|=0.44m/s |a|=4.0m/s2
+[  358.31s] [RUN] t=  351.0s #82 governor_hold   0.2s cart=+119.1mm v=    -1mm/s arm1= -16.4 arm2= -80.0 arm3= -74.3 deg swing= 98.9 f0=0.686Hz  100Hz loop<= 6.2ms miss=3 glitch=0
+[  359.25s] [SAFE] resuming after 1.1 s (energy 1.38 J, spin 321 deg/s)
+[  359.25s] [SEG] #83 recenter 1.5s peak |x|=119mm |v|=0.28m/s |a|=2.5m/s2
+[  359.32s] [RUN] t=  352.0s #83 recenter        0.1s cart=+112.1mm v=  -201mm/s arm1= +35.4 arm2= +87.6 arm3=+101.3 deg swing=101.3 f0=0.686Hz  100Hz loop<= 7.9ms miss=3 glitch=0
+[  359.71s] [SAFE] arm energy 3.88 J > cap 3.34 J: holding the cart
+[  359.71s] [SEG] #84 governor_hold peak |x|=7mm |v|=0.21m/s |a|=4.0m/s2
+[  360.33s] [RUN] t=  353.0s #84 governor_hold   0.6s cart=  +1.6mm v=    -0mm/s arm1= -18.7 arm2=  +6.9 arm3= -14.6 deg swing=113.0 f0=0.686Hz  100Hz loop<= 5.1ms miss=3 glitch=0
+[  361.33s] [RUN] t=  354.0s #84 governor_hold   1.6s cart=  +1.6mm v=    -0mm/s arm1= -20.4 arm2= -66.1 arm3= -48.4 deg swing= 74.3 f0=0.686Hz  100Hz loop<= 5.1ms miss=3 glitch=0
+[  362.34s] [RUN] t=  355.0s #84 governor_hold   2.6s cart=  +1.6mm v=    -0mm/s arm1= +41.5 arm2= +22.4 arm3= +30.7 deg swing= 90.6 f0=0.686Hz  100Hz loop<= 4.9ms miss=3 glitch=0
+[  363.00s] [SAFE] resuming after 3.3 s (energy 0.89 J, spin 165 deg/s)
+[  363.00s] [SEG] #85 noise 28.2s peak |x|=96mm |v|=0.70m/s |a|=6.0m/s2
+[  363.35s] [RUN] t=  356.0s #85 noise           0.4s cart=  -6.5mm v=   -15mm/s arm1= -15.8 arm2= -24.5 arm3= -33.1 deg swing= 93.7 f0=0.686Hz  100Hz loop<= 5.9ms miss=3 glitch=0
+[  364.36s] [RUN] t=  357.0s #85 noise           1.4s cart= +23.1mm v=  -122mm/s arm1= -17.3 arm2= -40.7 arm3= -38.7 deg swing= 51.3 f0=0.686Hz  100Hz loop<= 5.0ms miss=3 glitch=0
+[  365.36s] [RUN] t=  358.0s #85 noise           2.4s cart= +47.6mm v=   -39mm/s arm1= +34.6 arm2= +53.9 arm3= +72.3 deg swing= 72.3 f0=0.686Hz  100Hz loop<= 5.1ms miss=3 glitch=0
+[  365.74s] [SAFE] arm energy 3.78 J > cap 3.37 J: holding the cart
+[  365.74s] [SEG] #86 governor_hold peak |x|=28mm |v|=0.00m/s |a|=0.0m/s2
+[  366.37s] [RUN] t=  359.0s #86 governor_hold   0.6s cart= -28.2mm v=    +0mm/s arm1= -25.0 arm2= -14.3 arm3=  -7.7 deg swing=100.8 f0=0.686Hz  100Hz loop<= 5.9ms miss=3 glitch=0
+[  366.82s] [SAFE] resuming after 1.1 s (energy 0.27 J, spin 101 deg/s)
+[  366.82s] [SEG] #87 pulse 4.3s peak |x|=32mm |v|=0.47m/s |a|=5.6m/s2
+[  367.38s] [RUN] t=  360.0s #87 pulse           0.6s cart= -14.4mm v=  -399mm/s arm1= -18.6 arm2= -49.8 arm3= -64.7 deg swing= 71.7 f0=0.686Hz  100Hz loop<= 7.2ms miss=3 glitch=0
+[  367.92s] [SAFE] arm energy 3.63 J > cap 3.38 J: holding the cart
+[  367.92s] [SEG] #88 governor_hold peak |x|=28mm |v|=0.00m/s |a|=0.0m/s2
+[  368.39s] [RUN] t=  361.1s #88 governor_hold   0.5s cart= -28.1mm v=    +0mm/s arm1= +50.7 arm2= +64.3 arm3= +57.0 deg swing=120.7 f0=0.686Hz  100Hz loop<= 5.3ms miss=3 glitch=0
+[  369.01s] [SAFE] resuming after 1.1 s (energy 1.06 J, spin 325 deg/s)
+[  369.01s] [SEG] #89 step 8.6s peak |x|=105mm |v|=0.37m/s |a|=3.2m/s2
+[  369.40s] [RUN] t=  362.1s #89 step            0.4s cart= +95.9mm v=  +227mm/s arm1=  -5.4 arm2= -72.8 arm3= -51.6 deg swing=101.0 f0=0.686Hz  100Hz loop<= 8.6ms miss=3 glitch=0
+[  369.49s] [SAFE] arm energy 5.14 J > cap 3.38 J: holding the cart
+[  369.49s] [SEG] #90 governor_hold peak |x|=105mm |v|=0.00m/s |a|=0.0m/s2
+[  370.41s] [RUN] t=  363.1s #90 governor_hold   0.9s cart=+104.7mm v=    +1mm/s arm1=  -5.9 arm2= -61.8 arm3= -72.5 deg swing=137.9 f0=0.686Hz  100Hz loop<= 7.7ms miss=3 glitch=0
+[  370.64s] [SAFE] resuming after 1.1 s (energy 0.80 J, spin 334 deg/s)
+[  370.64s] [SEG] #91 recenter 1.5s peak |x|=105mm |v|=0.28m/s |a|=2.5m/s2
+[  371.41s] [RUN] t=  364.1s #91 recenter        0.8s cart=  +0.0mm v=    +0mm/s arm1= +11.6 arm2= +65.7 arm3= +97.1 deg swing= 97.5 f0=0.686Hz  100Hz loop<= 8.7ms miss=3 glitch=0
+[  371.79s] [SAFE] arm energy 3.71 J > cap 3.40 J: holding the cart
+[  371.79s] [SEG] #92 governor_hold peak |x|=0mm |v|=0.00m/s |a|=0.0m/s2
+[  372.42s] [RUN] t=  365.1s #92 governor_hold   0.6s cart=  +0.0mm v=    +0mm/s arm1= -26.1 arm2= -87.5 arm3= -56.1 deg swing=124.3 f0=0.686Hz  100Hz loop<= 5.6ms miss=3 glitch=0
+[  373.43s] [RUN] t=  366.1s #92 governor_hold   1.6s cart=  -0.1mm v=    +0mm/s arm1= -23.0 arm2= +29.8 arm3= +13.2 deg swing=105.7 f0=0.686Hz  100Hz loop<= 5.1ms miss=3 glitch=0
+[  374.44s] [RUN] t=  367.1s #92 governor_hold   2.6s cart=  +0.0mm v=    -0mm/s arm1= +21.5 arm2= +96.4 arm3= +96.6 deg swing=116.9 f0=0.686Hz  100Hz loop<= 5.3ms miss=3 glitch=0
+[  375.44s] [RUN] t=  368.1s #92 governor_hold   3.6s cart=  +0.0mm v=    +0mm/s arm1= +16.1 arm2=  +4.5 arm3= -33.2 deg swing=109.3 f0=0.686Hz  100Hz loop<= 5.0ms miss=3 glitch=0
+[  376.45s] [RUN] t=  369.1s #92 governor_hold   4.7s cart=  +0.0mm v=    +0mm/s arm1=  +5.9 arm2= -45.2 arm3= -70.9 deg swing=113.4 f0=0.686Hz  100Hz loop<= 5.0ms miss=3 glitch=0
+[  376.80s] [SAFE] resuming after 5.0 s (energy 1.95 J, spin 1000 deg/s)
+[  376.80s] [SEG] #93 sine 21.2s peak |x|=93mm |v|=0.20m/s |a|=0.4m/s2
+[  377.46s] [RUN] t=  370.1s #93 sine            0.7s cart= +10.9mm v=   +36mm/s arm1=  +6.5 arm2= +21.1 arm3= +55.2 deg swing= 85.6 f0=0.686Hz  100Hz loop<= 5.2ms miss=3 glitch=0
+[  377.78s] [SAFE] arm energy 3.99 J > cap 3.43 J: holding the cart
+[  377.78s] [SEG] #94 governor_hold peak |x|=20mm |v|=0.00m/s |a|=0.0m/s2
+[  378.47s] [RUN] t=  371.1s #94 governor_hold   0.7s cart= +20.2mm v=    +0mm/s arm1= -19.3 arm2= +20.6 arm3= +26.6 deg swing= 89.9 f0=0.686Hz  100Hz loop<= 5.3ms miss=3 glitch=0
+[  378.91s] [SAFE] resuming after 1.1 s (energy 0.18 J, spin 127 deg/s)
+[  378.91s] [SEG] #95 resonance 39.8s peak |x|=79mm |v|=0.26m/s |a|=1.2m/s2
+[  379.48s] [RUN] t=  372.1s #95 resonance       0.6s cart= +32.6mm v=   -34mm/s arm1= -15.3 arm2=  -5.3 arm3= -14.9 deg swing= 52.4 f0=0.686Hz  100Hz loop<= 8.3ms miss=4 glitch=0
+[  379.93s] [SAFE] arm energy 5.51 J > cap 3.44 J: holding the cart
+[  379.93s] [SEG] #96 governor_hold peak |x|=27mm |v|=0.10m/s |a|=4.0m/s2
+[  380.49s] [RUN] t=  373.2s #96 governor_hold   0.6s cart= -27.3mm v=    +0mm/s arm1= +27.3 arm2= +10.0 arm3= +22.9 deg swing= 80.5 f0=0.686Hz  100Hz loop<= 5.2ms miss=4 glitch=0
+[  380.98s] [SAFE] resuming after 1.0 s (energy 0.68 J, spin 279 deg/s)
+[  380.99s] [SEG] #97 shake 11.0s peak |x|=83mm |v|=0.72m/s |a|=8.6m/s2
+[  381.50s] [RUN] t=  374.2s #97 shake           0.5s cart= -35.9mm v=  +719mm/s arm1=  +8.8 arm2= +51.6 arm3= +20.7 deg swing= 71.8 f0=0.686Hz  100Hz loop<=10.8ms miss=4 glitch=0
+[  381.95s] [SAFE] arm energy 5.42 J > cap 3.45 J: holding the cart
+[  381.95s] [SEG] #98 governor_hold peak |x|=52mm |v|=0.54m/s |a|=4.0m/s2
+[  382.51s] [RUN] t=  375.2s #98 governor_hold   0.6s cart= +49.0mm v=    -0mm/s arm1= -35.2 arm2= -12.6 arm3= -19.7 deg swing= 97.8 f0=0.686Hz  100Hz loop<= 7.4ms miss=4 glitch=0
+[  383.52s] [RUN] t=  376.2s #98 governor_hold   1.6s cart= +49.0mm v=    -0mm/s arm1= -21.7 arm2= -29.7 arm3= +36.4 deg swing=148.0 f0=0.686Hz  100Hz loop<= 5.3ms miss=4 glitch=0
+[  384.53s] [RUN] t=  377.2s #98 governor_hold   2.6s cart= +49.0mm v=    -0mm/s arm1=  -3.0 arm2= -62.2 arm3=  -9.4 deg swing= 88.3 f0=0.686Hz  100Hz loop<= 5.1ms miss=4 glitch=0
+[  385.54s] [RUN] t=  378.2s #98 governor_hold   3.6s cart= +49.0mm v=    -0mm/s arm1= -28.9 arm2=  -9.6 arm3= -17.3 deg swing=120.8 f0=0.686Hz  100Hz loop<= 5.1ms miss=4 glitch=0
+[  386.54s] [RUN] t=  379.2s #98 governor_hold   4.6s cart= +49.1mm v=    -1mm/s arm1= +17.3 arm2= +30.6 arm3=  +7.6 deg swing= 90.4 f0=0.686Hz  100Hz loop<= 5.2ms miss=4 glitch=0
+[  387.55s] [RUN] t=  380.2s #98 governor_hold   5.6s cart= +49.0mm v=    -0mm/s arm1= +22.1 arm2= +21.0 arm3= +23.8 deg swing= 89.2 f0=0.686Hz  100Hz loop<= 5.1ms miss=4 glitch=0
+[  388.56s] [RUN] t=  381.2s #98 governor_hold   6.6s cart= +49.0mm v=    -0mm/s arm1= -32.9 arm2= -30.2 arm3= -18.4 deg swing= 83.1 f0=0.686Hz  100Hz loop<= 5.2ms miss=4 glitch=0
+[  389.12s] [SAFE] resuming after 7.2 s (energy 0.16 J, spin 382 deg/s)
+[  389.13s] [SEG] #99 chirp 32.7s peak |x|=195mm |v|=0.53m/s |a|=6.3m/s2
+[  389.57s] [RUN] t=  382.2s #99 chirp           0.4s cart= +48.8mm v=    -4mm/s arm1= -12.2 arm2= -37.9 arm3= -13.6 deg swing= 83.9 f0=0.686Hz   99Hz loop<=21.6ms miss=4 glitch=0
+[  390.57s] [RUN] t=  383.2s #99 chirp           1.4s cart= +48.6mm v=   +50mm/s arm1= +24.8 arm2= +23.9 arm3= +27.5 deg swing= 57.7 f0=0.686Hz  100Hz loop<= 5.2ms miss=4 glitch=0
+[  391.58s] [RUN] t=  384.2s #99 chirp           2.5s cart= +44.8mm v=   +71mm/s arm1= -12.8 arm2= +11.6 arm3=  -7.8 deg swing= 73.6 f0=0.686Hz  100Hz loop<= 5.2ms miss=4 glitch=0
+[  392.59s] [RUN] t=  385.3s #99 chirp           3.5s cart= +57.0mm v=   +60mm/s arm1= -10.1 arm2= -38.8 arm3= -26.6 deg swing= 59.4 f0=0.686Hz  100Hz loop<= 5.2ms miss=4 glitch=0
+[  393.60s] [RUN] t=  386.3s #99 chirp           4.5s cart= +56.7mm v=  +187mm/s arm1= +22.7 arm2= +16.3 arm3= +25.4 deg swing= 58.1 f0=0.686Hz  100Hz loop<= 5.0ms miss=4 glitch=0
+[  394.60s] [RUN] t=  387.3s #99 chirp           5.5s cart= +39.7mm v=  -220mm/s arm1=  -7.4 arm2= +23.2 arm3=  +1.9 deg swing= 76.8 f0=0.686Hz  100Hz loop<= 5.2ms miss=4 glitch=0
+[  395.06s] [SAFE] arm energy 5.09 J > cap 3.51 J: holding the cart
+[  395.06s] [SEG] #100 governor_hold peak |x|=69mm |v|=0.28m/s |a|=4.0m/s2
+[  395.61s] [RUN] t=  388.3s #100 governor_hold   0.5s cart= +67.7mm v=    +0mm/s arm1=  +4.7 arm2=  +2.9 arm3= -31.1 deg swing= 62.9 f0=0.686Hz  100Hz loop<= 5.1ms miss=4 glitch=0
+[  396.11s] [SAFE] resuming after 1.0 s (energy 0.22 J, spin 327 deg/s)
+[  396.11s] [SEG] #101 step 9.9s peak |x|=165mm |v|=0.69m/s |a|=7.7m/s2
+[  396.62s] [RUN] t=  389.3s #101 step            0.5s cart=+161.9mm v=    +0mm/s arm1= +16.9 arm2= +32.0 arm3= +35.7 deg swing= 96.0 f0=0.686Hz  100Hz loop<=10.9ms miss=4 glitch=0
+[  397.63s] [RUN] t=  390.3s #101 step            1.5s cart=+161.9mm v=    +0mm/s arm1=  +0.7 arm2=  +7.2 arm3= +12.8 deg swing= 51.4 f0=0.686Hz  100Hz loop<= 5.1ms miss=4 glitch=0
+[  398.64s] [RUN] t=  391.3s #101 step            2.5s cart=+161.9mm v=    +0mm/s arm1= -13.9 arm2= -30.3 arm3= -45.1 deg swing= 45.1 f0=0.686Hz  100Hz loop<= 5.1ms miss=4 glitch=0
+[  399.65s] [RUN] t=  392.3s #101 step            3.5s cart=+161.9mm v=    +0mm/s arm1=  +7.4 arm2= +20.3 arm3= +29.2 deg swing= 46.1 f0=0.686Hz  100Hz loop<= 5.1ms miss=4 glitch=0
+[  400.65s] [RUN] t=  393.3s #101 step            4.5s cart=+161.9mm v=    +0mm/s arm1=  +9.6 arm2= +14.9 arm3= +16.0 deg swing= 42.1 f0=0.688Hz  100Hz loop<= 5.1ms miss=4 glitch=0
+[  401.66s] [RUN] t=  394.3s #101 step            5.5s cart=+161.9mm v=    +0mm/s arm1= -17.7 arm2= -31.7 arm3= -38.3 deg swing= 40.8 f0=0.688Hz  100Hz loop<= 5.3ms miss=4 glitch=0
+[  402.67s] [RUN] t=  395.3s #101 step            6.6s cart=+161.8mm v=    +1mm/s arm1=  +5.2 arm2= +16.2 arm3= +17.6 deg swing= 38.1 f0=0.688Hz  100Hz loop<= 5.2ms miss=4 glitch=0
+[  403.68s] [RUN] t=  396.3s #101 step            7.6s cart=+161.9mm v=    +0mm/s arm1= +13.1 arm2= +16.7 arm3= +22.1 deg swing= 36.5 f0=0.689Hz  100Hz loop<= 5.1ms miss=4 glitch=0
+[  404.69s] [RUN] t=  397.4s #101 step            8.6s cart=+161.8mm v=    +1mm/s arm1= -16.1 arm2= -21.3 arm3= -28.2 deg swing= 36.5 f0=0.689Hz  100Hz loop<= 5.2ms miss=4 glitch=0
+[  405.70s] [RUN] t=  398.4s #101 step            9.6s cart=+161.9mm v=    +0mm/s arm1=  +0.8 arm2=  -2.4 arm3=  -1.9 deg swing= 36.4 f0=0.688Hz  100Hz loop<= 5.2ms miss=4 glitch=0
+[  405.99s] [SEG] #102 bang 22.4s peak |x|=252mm |v|=0.74m/s |a|=8.9m/s2
+[  406.70s] [RUN] t=  399.4s #102 bang            0.7s cart= -77.8mm v=  +742mm/s arm1= +20.0 arm2= +37.8 arm3= +36.9 deg swing= 37.8 f0=0.688Hz   99Hz loop<=20.3ms miss=4 glitch=0
+[  407.71s] [RUN] t=  400.4s #102 bang            1.7s cart=-148.9mm v=  -364mm/s arm1= -17.9 arm2= -32.5 arm3= -42.3 deg swing= 60.5 f0=0.688Hz  100Hz loop<= 5.1ms miss=4 glitch=0
+[  408.18s] [STOP] Arduino stopped replying: a limit switch or the stop button was triggered (or the USB link dropped)
+[  408.18s] [STOP] Move the cart off the switch / release the stop button. Rerunning resets the Arduino.
+[  408.18s] [STOP] sent the Arduino stop command (motor disabled)
+[  408.20s] [STOP] 40063 cycles, 401 s, motions {'baseline': 1, 'step': 4, 'recenter': 11, 'prbs': 4, 'resonance': 2, 'governor_hold': 42, 'pump': 6, 'pulse': 4, 'chirp': 4, 'shake': 4, 'sine': 4, 'rest': 2, 'sweep': 2, 'kick': 4, 'bang': 4, 'noise': 2, 'multisine': 2}
+[  408.20s] [STOP] saved /home/engt481/Desktop/PendulumExcite3/run_logs/hot_20261202_181835 (20.0 MB)
