@@ -1,0 +1,4 @@
+segment,motion,t_start_s,t_end_s,duration_s,planned_duration_s,end_reason,x_start_m,x_end_planned_m,peak_abs_x_m,peak_abs_v_m_s,peak_abs_a_m_s2,max_swing_deg,params_json
+1,baseline,0.0056,5.0155,5.0099,5.000,done,0.000000,0.000000,0.000000,0.00000,0.0000,0.22,"{""x0"": 0.0, ""duration_s"": 5.0}"
+2,pump,5.0155,31.8651,26.8496,29.530,stop_requested,0.000000,0.000000,0.000000,0.00000,0.0000,0.07,"{""x0"": 0.0, ""pump_s"": 24.81127, ""rest_s"": 4.71021, ""X"": 0.13041, ""A"": 3.82306, ""vmax"": 2.85, ""amax"": 7.6, ""sign"": 1.0, ""energy_level"": 1.0, ""sign_start"": 1.0, ""flips"": 2, ""confirmed"": false, ""energy_check"": [0.0, 0.0]}"
+3,stop,31.8651,32.1749,0.3098,,stopped,0.000096,0.000096,0.000096,0.00000,0.0000,0.07,"{""x0"": 9.600494717916824e-05, ""v0"": -0.0003841997346839613}"
