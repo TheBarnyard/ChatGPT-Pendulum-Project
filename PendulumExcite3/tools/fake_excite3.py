@@ -51,9 +51,9 @@ class ExciteSim(fr.Sim):
         return ''
 
 
-def run(T_end=60.0, radio=None, seed=0, args=(), logdir=None, script=None, fine=True):
+def run(T_end=60.0, radio=None, seed=0, args=(), logdir=None, script=None, fine=True, noise=1.0):
     rig = fr.true_rig('a18')
-    sim = ExciteSim(rig, seed=seed, noise_counts=1.0, radio=radio, T_end=T_end)
+    sim = ExciteSim(rig, seed=seed, noise_counts=noise, radio=radio, T_end=T_end)
     sim.fine = fine
     fake_time = types.SimpleNamespace(monotonic=sim.monotonic, sleep=sim.sleep, time=lambda: 1.7e9 + sim.monotonic(),
                                       perf_counter=sim.monotonic)

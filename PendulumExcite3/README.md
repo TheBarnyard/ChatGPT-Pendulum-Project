@@ -90,3 +90,11 @@ A copy of PendulumExcite3_hot.py (unchanged). Barney: no max energy or velocity,
   at 8 m/s^2 the peak was 5.2 J (1.6 x all-upright) and 1650 deg/s; at 12 m/s^2 it was 18.7 J and 2550 deg/s. Cart up to
   1.9 m/s (8) / 2.4 m/s (12), sent accel <= 9.7 / 14.8 m/s^2, travel <= 0.26 m. With the model's original low friction the
   sim runs away (arms > 15000 deg/s), so the real friction is what limits it.
+
+## 2026-12-03 fix: pump starter (hot + accel)
+First rig run accel_20261203_152335 drew pump first and the cart sat still for 27 s: the rig's encoders read 0 counts of
+noise at rest, so arm 1's rate was exactly 0 and the closed loop `sgn(w1 cos th1)` never gave a drive (the sim had 1 count
+of noise, which hid it). Now, while arm 1 swings less than ~3 deg, the pump drives an open-loop square wave at the hanging
+frequency (0.68 Hz) until the swing passes ~8 deg, then pumps closed-loop as before. Falling back to the starter after
+closed-loop pumping counts as a wrong sign and flips it. [SIM] quiet encoders (tools/run_hot.py ... quiet): the pump now
+starts and confirms its sign. Not yet run on the rig.

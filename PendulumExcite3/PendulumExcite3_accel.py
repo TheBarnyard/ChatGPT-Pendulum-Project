@@ -211,6 +211,8 @@ OSCILLATING = {"sine", "chirp", "multisine", "noise", "prbs", "sweep", "resonanc
 SCRIPT_VERSION = "2026-12-03 triple ACCEL-only"
 RUN_PREFIX = "accel_"
 PUMP_W0 = 2 * math.pi * 0.68               # arm 1 swing energy scale (slowest hanging mode)
+PUMP_START_ENTER = 1.0 - math.cos(math.radians(3.0))   # arm 1 swing below ~3 deg: open-loop starter
+PUMP_START_EXIT = 1.0 - math.cos(math.radians(8.0))    # swing above ~8 deg: closed-loop pump
 
 # =====================================================================================
 # Receiver protocol v1 (same as Code/*/angle_protocol.py, copied so this file stands alone)
@@ -836,7 +838,11 @@ class PumpSegment(Segment):
     """Closed-loop energy pumping, built while it runs: cart acceleration +/-A in phase with
     arm 1's swing (a = sign * A * sgn(w1 cos th1)), kept inside +/-X of x0, then back to x0 and a
     free rest. The sign that adds energy is learned: if arm 1's swing energy has not grown by 25 %
-    after 4 s, the sign flips (at most twice)."""
+    after 4 s, the sign flips (at most twice).
+    Starter: a still arm gives w1 = 0, so the closed loop alone never begins (the rig's encoders read
+    0 counts of noise at rest; seen 2026-12-03 run accel_20261203_152335, 27 s with no motion).
+    Below ~3 deg of swing the cart drives an open-loop square wave at the hanging frequency until the
+    swing passes ~8 deg. Falling back to the starter after closed-loop pumping counts as a wrong sign."""
 
     def __init__(self, index, params, t_start, x0, pump_s, rest_s, X, A, vmax, amax, sign):
         super().__init__(index, "pump", np.full(int((pump_s + rest_s) / T) + 2, float(x0)), params, t_start)
@@ -846,6 +852,7 @@ class PumpSegment(Segment):
         self.k, self.xr, self.vr, self.ar = 0, float(x0), 0.0, 0.0
         self.drive = 0.0
         self.e_hist, self.t_check0 = [], 0.0
+        self.starting, self.t_start0, self.closed_seen, self.starts = False, 0.0, False, 0
         self.pk = [abs(x0), 0.0, 0.0]
         self.peaks = tuple(self.pk)
 
@@ -870,8 +877,21 @@ class PumpSegment(Segment):
             self.e_hist.append((ts, (1.0 - math.cos(th)) + w * w / (2 * PUMP_W0 * PUMP_W0)))
             if len(self.e_hist) > 1000:
                 del self.e_hist[:200]
-            self._check_sign(ts)
-            self.drive = math.copysign(1.0, w * math.cos(th)) if abs(w) > math.radians(3.0) else 0.0
+            e_now = (1.0 - math.cos(th)) + w * w / (2 * PUMP_W0 * PUMP_W0)
+            if self.starting and e_now > PUMP_START_EXIT:
+                self.starting, self.t_check0 = False, ts      # sign learning starts once it swings
+            elif not self.starting and e_now < PUMP_START_ENTER and self.k < self.n_pump:
+                self.starting, self.t_start0, self.starts = True, ts, self.starts + 1
+                if self.closed_seen and not self.confirmed and self.flips < 2:
+                    self.sign, self.flips = -self.sign, self.flips + 1   # pumping lost energy
+                self.params.update(sign=self.sign, flips=self.flips, starts=self.starts)
+            if self.starting:
+                self.t_check0 = ts
+                self.drive = 1.0 if math.sin(PUMP_W0 * (ts - self.t_start0)) >= 0.0 else -1.0
+            else:
+                self.closed_seen = True
+                self._check_sign(ts)
+                self.drive = math.copysign(1.0, w * math.cos(th)) if abs(w) > math.radians(3.0) else 0.0
         target_k = min(int(max(ts, 0.0) / T) + 1, len(self.path) - 1)
         wc = 2 * math.pi * 0.25
         while self.k < target_k:
