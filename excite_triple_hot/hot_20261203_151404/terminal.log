@@ -1,0 +1,31 @@
+[    3.02s] [LOG] saving to /home/engt481/Desktop/PendulumExcite3/run_logs/hot_20261203_151404
+[    3.02s] [READY] Motor power OFF. Centre the cart. Let the arm(s) hang completely still.
+[    7.42s] [CAL] channel 1: hanging=12030.0 counts, noise std=0.00, max dev=0, valid 100%  <- arm
+[    7.42s] [CAL] channel 2: hanging=3741.0 counts, noise std=0.00, max dev=0, valid 100%  <- arm
+[    7.42s] [CAL] channel 3: hanging=483.0 counts, noise std=0.00, max dev=0, valid 100%  <- arm
+[    7.42s] [CAL] arm channels [1, 3, 2] (3 arms)
+[    7.44s] [READY] Turn motor power ON. Keep the arm(s) hanging. Keep hands clear of the track.
+[   13.54s] [RUN] Arduino replied (step count -24 = cart zero). Running until Ctrl+C.
+[   13.55s] [SEG] #1 baseline 5.0s peak |x|=0mm |v|=0.00m/s |a|=0.0m/s2
+[   13.55s] [RUN] t=    0.0s #1 baseline        0.0s cart=  +0.0mm v=    +0mm/s arm1=  +0.0 arm2=  +0.0 arm3=  +0.0 deg swing=  0.0 f0=0.680Hz   84Hz loop<= 5.3ms miss=0 glitch=0
+[   14.56s] [RUN] t=    1.0s #1 baseline        1.0s cart=  +0.0mm v=    +0mm/s arm1=  +0.0 arm2=  +0.0 arm3=  +0.0 deg swing=  0.1 f0=0.680Hz  100Hz loop<= 6.6ms miss=0 glitch=0
+[   15.57s] [RUN] t=    2.0s #1 baseline        2.0s cart=  +0.0mm v=    +0mm/s arm1=  +0.0 arm2=  +0.0 arm3=  -0.0 deg swing=  0.0 f0=0.680Hz  100Hz loop<= 5.1ms miss=0 glitch=0
+[   16.58s] [RUN] t=    3.0s #1 baseline        3.0s cart=  +0.1mm v=    -0mm/s arm1=  +0.0 arm2=  +0.0 arm3=  +0.0 deg swing=  0.0 f0=0.680Hz  100Hz loop<= 5.8ms miss=0 glitch=0
+[   17.59s] [RUN] t=    4.0s #1 baseline        4.0s cart=  +0.0mm v=    +0mm/s arm1=  +0.0 arm2=  +0.0 arm3=  +0.0 deg swing=  0.0 f0=0.680Hz  100Hz loop<= 5.1ms miss=0 glitch=0
+[   18.56s] [SEG] #2 pump 23.4s peak |x|=0mm |v|=0.00m/s |a|=0.0m/s2
+[   18.60s] [RUN] t=    5.1s #2 pump            0.0s cart=  +0.0mm v=    +0mm/s arm1=  +0.0 arm2=  +0.0 arm3=  +0.0 deg swing=  0.0 f0=0.680Hz  100Hz loop<= 5.3ms miss=0 glitch=0
+[   19.61s] [RUN] t=    6.1s #2 pump            1.0s cart=  +0.1mm v=    -0mm/s arm1=  +0.0 arm2=  +0.0 arm3=  +0.0 deg swing=  0.0 f0=0.680Hz  100Hz loop<= 5.5ms miss=0 glitch=0
+[   20.61s] [RUN] t=    7.1s #2 pump            2.1s cart=  +0.0mm v=    +0mm/s arm1=  +0.0 arm2=  +0.0 arm3=  +0.0 deg swing=  0.0 f0=0.680Hz  100Hz loop<= 5.0ms miss=0 glitch=0
+[   21.62s] [RUN] t=    8.1s #2 pump            3.1s cart=  +0.0mm v=    +0mm/s arm1=  +0.0 arm2=  +0.0 arm3=  +0.0 deg swing=  0.0 f0=0.680Hz  100Hz loop<= 5.9ms miss=0 glitch=0
+[   22.63s] [RUN] t=    9.1s #2 pump            4.1s cart=  +0.0mm v=    +0mm/s arm1=  +0.0 arm2=  +0.0 arm3=  +0.0 deg swing=  0.0 f0=0.680Hz  100Hz loop<= 5.0ms miss=0 glitch=0
+[   23.64s] [RUN] t=   10.1s #2 pump            5.1s cart=  +0.1mm v=    -0mm/s arm1=  +0.0 arm2=  +0.0 arm3=  +0.0 deg swing=  0.0 f0=0.680Hz  100Hz loop<= 5.1ms miss=0 glitch=0
+[   24.65s] [RUN] t=   11.1s #2 pump            6.1s cart=  +0.0mm v=    +0mm/s arm1=  +0.0 arm2=  +0.0 arm3=  +0.0 deg swing=  0.0 f0=0.680Hz  100Hz loop<= 5.1ms miss=0 glitch=0
+[   25.65s] [RUN] t=   12.1s #2 pump            7.1s cart=  +0.0mm v=    +0mm/s arm1=  +0.0 arm2=  +0.0 arm3=  +0.0 deg swing=  0.0 f0=0.680Hz  100Hz loop<= 5.4ms miss=0 glitch=0
+[   26.66s] [RUN] t=   13.1s #2 pump            8.1s cart=  +0.1mm v=    -0mm/s arm1=  +0.0 arm2=  +0.0 arm3=  +0.0 deg swing=  0.0 f0=0.680Hz  100Hz loop<= 6.2ms miss=0 glitch=0
+[   27.67s] [RUN] t=   14.1s #2 pump            9.1s cart=  +0.0mm v=    +0mm/s arm1=  +0.0 arm2=  +0.0 arm3=  +0.0 deg swing=  0.0 f0=0.680Hz  100Hz loop<= 5.2ms miss=0 glitch=0
+[   28.68s] [RUN] t=   15.1s #2 pump           10.1s cart=  +0.0mm v=    +0mm/s arm1=  +0.0 arm2=  +0.0 arm3=  +0.0 deg swing=  0.0 f0=0.680Hz  100Hz loop<= 9.8ms miss=0 glitch=0
+[   29.22s] [STOP] Ctrl+C: braking to a stop (Ctrl+C again = motor off now)
+[   29.23s] [SEG] #3 stop peak |x|=0mm |v|=0.00m/s |a|=0.0m/s2
+[   29.54s] [STOP] sent the Arduino stop command (motor disabled)
+[   29.55s] [STOP] 1600 cycles, 16 s, motions {'baseline': 1, 'pump': 1, 'stop': 1}
+[   29.55s] [STOP] saved /home/engt481/Desktop/PendulumExcite3/run_logs/hot_20261203_151404 (0.9 MB)
