@@ -1,0 +1,4 @@
+segment,motion,t_start_s,t_end_s,duration_s,planned_duration_s,end_reason,x_start_m,x_end_planned_m,peak_abs_x_m,peak_abs_v_m_s,peak_abs_a_m_s2,max_swing_deg,params_json
+1,baseline,0.0004,5.0096,5.0092,5.000,done,0.000000,0.000000,0.000000,0.00000,0.0000,0.00,"{""x0"": 0.0, ""duration_s"": 5.0}"
+2,chirp,5.0096,12.0794,7.0698,42.820,stop_requested,0.000000,0.000000,0.234449,1.28651,7.3844,179.89,"{""x0"": 0.0, ""f_start_hz"": 1.5192250242078535, ""f_end_hz"": 0.8139162574487873, ""duration_s"": 38.191853836617696, ""sweep"": ""log"", ""amplitude_fraction"": 0.937828241606496, ""tail_rest_s"": 4.637655634826643, ""energy_level"": 1.0, ""excite_gain"": 1.0}"
+3,stop,12.0794,12.3892,0.3098,,stopped,0.077219,0.096787,0.099465,0.54408,7.6000,179.25,"{""x0"": 0.07721869560166299, ""v0"": 0.5493603175641322}"

@@ -1,0 +1,8 @@
+t_run_s,unix_time_s,cycle,event,detail
+,1796329473.914244,0,calibration,"{""channels"": [1, 3, 2], ""references"": {""1"": 12029.000000000002, ""3"": 480.0000000000001, ""2"": 3746.0000000000005}}"
+0.0,1796329477.850581,0,motor_on,first step reply -18 = zero
+0.0004,1796329477.851694,1,segment_start,"1 baseline {""x0"": 0.0, ""duration_s"": 5.0}"
+5.00961,1796329482.880173,502,segment_start,"2 chirp {""x0"": 0.0, ""f_start_hz"": 1.5192250242078535, ""f_end_hz"": 0.8139162574487873, ""duration_s"": 38.191853836617696, ""sweep"": ""log"", ""amplitude_fraction"": 0.937828241606496, ""tail_rest_s"": 4.637655634826643, ""energy_level"": 1.0, ""excite_gain"": 1.0}"
+12.07939,1796329489.930108,1208,stop_requested,Ctrl+C; braking to a stop
+12.07939,1796329489.931198,1208,segment_start,"3 stop {""x0"": 0.07721869560166299, ""v0"": 0.5493603175641322}"
+12.40514,1796329490.255719,1239,stop,Ctrl+C
