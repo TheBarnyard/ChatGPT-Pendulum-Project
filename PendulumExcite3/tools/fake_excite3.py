@@ -11,6 +11,32 @@ SCRIPT = Path(__file__).resolve().parent.parent / 'PendulumExcite3.py'
 
 
 class ExciteSim(fr.Sim):
+    fine = True       # fake Arduino = ArduinoSlave_Fine (/8 timer, TMR8 probe); False = old sketch
+
+    def ard_write(self, data):
+        import math, struct
+        self.ard_buf.extend(data)
+        while len(self.ard_buf) >= 4:
+            cmd = struct.unpack('<i', bytes(self.ard_buf[:4]))[0]
+            del self.ard_buf[:4]
+            self.advance(self.t + self.compute)
+            if cmd == 0x2FFFF and self.fine:
+                self.ard_ready.append((self.t + 0.0008, b'TMR8'))
+                continue
+            mag = abs(cmd)
+            if cmd == -1 or mag == 65535 or (cmd == 0x2FFFF):
+                v = 0.0
+            elif mag >= 0x10000 and self.fine:
+                v = -math.copysign(1e6 / (mag - 0x10000 + 1), cmd) * fr.M_STEP
+            else:
+                v = -math.copysign(125000.0 / ((mag & 0xFFFF) + 1), cmd) * fr.M_STEP
+            self.pending.append((self.t + self.ard_delay + self.extra, v))
+            self.pending.sort()
+            steps = int(round(self.z[6] / fr.M_STEP)) + self.steps_offset
+            steps = (steps + 32768) % 65536 - 32768
+            self.ard_ready.append((self.t + 0.0008, struct.pack('>h', steps)))
+        return len(data)
+
     def on_input(self, prompt):
         self.prompts += 1
         if 'stopped swinging' in prompt:
@@ -25,9 +51,10 @@ class ExciteSim(fr.Sim):
         return ''
 
 
-def run(T_end=60.0, radio=None, seed=0, args=(), logdir=None, script=None):
+def run(T_end=60.0, radio=None, seed=0, args=(), logdir=None, script=None, fine=True):
     rig = fr.true_rig('a18')
     sim = ExciteSim(rig, seed=seed, noise_counts=1.0, radio=radio, T_end=T_end)
+    sim.fine = fine
     fake_time = types.SimpleNamespace(monotonic=sim.monotonic, sleep=sim.sleep, time=lambda: 1.7e9 + sim.monotonic(),
                                       perf_counter=sim.monotonic)
     acc = []

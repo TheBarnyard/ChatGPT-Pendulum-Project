@@ -77,3 +77,16 @@ It is a copy of PendulumExcite3.py (unchanged), for big motions, chaos and rattl
 
 ## Also in this folder
 `AngleSensorDiagnostic.py` (unchanged copy from TripleRig_A18 / DoubleSwingUp_Alu, needs `angle_protocol.py`): live receiver status and ages for the three angles.
+
+# PendulumExcite3_accel.py: acceleration limit only (2026-12-03)
+A copy of PendulumExcite3_hot.py (unchanged). Barney: no max energy or velocity, only a max acceleration.
+- It has no arm energy hold, no spin hold and no ramp (full level from the start), and no cart speed limit in the motions.
+  The speed ceilings that remain are physical: the track (soft brake from sqrt(2 x accel x distance to 0.30 m)) and the
+  Arduino timer (3.0 m/s with ArduinoSlave_Fine, detected at start by its TMR8 probe; 1.2 m/s with the old sketch).
+- Accel limit 8 m/s^2 by default, `--accel` up to 12. The sent speed changes by at most 1.25 x that per 10 ms.
+- Kept: plan +/-0.25 m, soft 0.30 m, abort 0.36 m, missing-angle pause and stop, limit switches, stop button, Ctrl+C.
+- Logs: `run_logs/accel_<stamp>/`, pushed to rig-logs `excite_triple_accel/`.
+- [SIM] With the joint friction fitted from the 2026-12-02 rig run (ModelCheck_A18), the energy chokes off by itself:
+  at 8 m/s^2 the peak was 5.2 J (1.6 x all-upright) and 1650 deg/s; at 12 m/s^2 it was 18.7 J and 2550 deg/s. Cart up to
+  1.9 m/s (8) / 2.4 m/s (12), sent accel <= 9.7 / 14.8 m/s^2, travel <= 0.26 m. With the model's original low friction the
+  sim runs away (arms > 15000 deg/s), so the real friction is what limits it.
