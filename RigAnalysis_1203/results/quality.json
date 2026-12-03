@@ -1,0 +1,513 @@
+[
+ {
+  "run": "accel_20261203_152335",
+  "n": 3218,
+  "dur_s": 32.2,
+  "frame_ok_%": 99.627,
+  "ch1_valid_%": 99.845,
+  "ch1_bad": {
+   "wireless_timeout": 5
+  },
+  "ch1_age_p50/p99/max_ms": [
+   2.0,
+   26.9,
+   50.0
+  ],
+  "ch1_longest_gap_frames": 2,
+  "ch2_valid_%": 99.938,
+  "ch2_bad": {
+   "wireless_timeout": 2
+  },
+  "ch2_age_p50/p99/max_ms": [
+   4.0,
+   30.0,
+   50.0
+  ],
+  "ch2_longest_gap_frames": 1,
+  "ch3_valid_%": 99.782,
+  "ch3_bad": {
+   "wireless_timeout": 7
+  },
+  "ch3_age_p50/p99/max_ms": [
+   4.0,
+   30.9,
+   49.0
+  ],
+  "ch3_longest_gap_frames": 1,
+  "cycle_ms_p50/p99/max": [
+   10.0,
+   10.3,
+   12.9
+  ],
+  "cycles_over_15ms": 0,
+  "arduino_reply_p50/p99/max_ms": [
+   2.66,
+   4.66,
+   5.37
+  ],
+  "loop_ms_p99/max": [
+   5.2,
+   8.4
+  ],
+  "sequence_gaps": 216,
+  "superseded_frames": 204,
+  "missing_frames": 12,
+  "step_glitches": 0,
+  "crc_errors": 0,
+  "discarded_bytes": 37,
+  "log_dropped": 0,
+  "governor_%": 0.0,
+  "cart_range_mm": [
+   0.0,
+   0.1
+  ],
+  "max|v_sent|": 0.0,
+  "seq_step_counts": {
+   "1": 3217
+  }
+ },
+ {
+  "run": "accel_20261203_152430",
+  "n": 1239,
+  "dur_s": 12.4,
+  "frame_ok_%": 100.0,
+  "ch1_valid_%": 100.0,
+  "ch1_age_p50/p99/max_ms": [
+   2.0,
+   18.2,
+   44.0
+  ],
+  "ch1_longest_gap_frames": 0,
+  "ch2_valid_%": 100.0,
+  "ch2_age_p50/p99/max_ms": [
+   4.0,
+   14.0,
+   39.0
+  ],
+  "ch2_longest_gap_frames": 0,
+  "ch3_valid_%": 100.0,
+  "ch3_age_p50/p99/max_ms": [
+   3.0,
+   18.0,
+   29.0
+  ],
+  "ch3_longest_gap_frames": 0,
+  "cycle_ms_p50/p99/max": [
+   10.0,
+   10.2,
+   25.2
+  ],
+  "cycles_over_15ms": 1,
+  "arduino_reply_p50/p99/max_ms": [
+   2.67,
+   4.65,
+   4.72
+  ],
+  "loop_ms_p99/max": [
+   5.1,
+   24.3
+  ],
+  "sequence_gaps": 458,
+  "superseded_frames": 208,
+  "missing_frames": 0,
+  "step_glitches": 0,
+  "crc_errors": 0,
+  "discarded_bytes": 111,
+  "log_dropped": 0,
+  "governor_%": 0.0,
+  "cart_range_mm": [
+   -97.7,
+   99.4
+  ],
+  "max|v_sent|": 0.838,
+  "seq_step_counts": {
+   "1": 1237
+  }
+ },
+ {
+  "run": "excite_20261202_175009",
+  "n": 970,
+  "dur_s": 9.7,
+  "frame_ok_%": 100.0,
+  "ch1_valid_%": 100.0,
+  "ch1_age_p50/p99/max_ms": [
+   4.0,
+   13.3,
+   23.0
+  ],
+  "ch1_longest_gap_frames": 0,
+  "ch2_valid_%": 100.0,
+  "ch2_age_p50/p99/max_ms": [
+   3.0,
+   9.0,
+   14.0
+  ],
+  "ch2_longest_gap_frames": 0,
+  "ch3_valid_%": 100.0,
+  "ch3_age_p50/p99/max_ms": [
+   2.0,
+   11.0,
+   16.0
+  ],
+  "ch3_longest_gap_frames": 0,
+  "cycle_ms_p50/p99/max": [
+   10.0,
+   10.3,
+   10.8
+  ],
+  "cycles_over_15ms": 0,
+  "arduino_reply_p50/p99/max_ms": [
+   2.64,
+   4.65,
+   4.74
+  ],
+  "loop_ms_p99/max": [
+   5.0,
+   7.2
+  ],
+  "sequence_gaps": 1161,
+  "superseded_frames": 206,
+  "missing_frames": 0,
+  "step_glitches": 0,
+  "crc_errors": 0,
+  "discarded_bytes": 74,
+  "log_dropped": 0,
+  "governor_%": 0.0,
+  "cart_range_mm": [
+   -8.6,
+   8.6
+  ],
+  "max|v_sent|": 0.035,
+  "seq_step_counts": {
+   "1": 969
+  }
+ },
+ {
+  "run": "excite_20261202_175048",
+  "n": 120603,
+  "dur_s": 1206.1,
+  "frame_ok_%": 99.997,
+  "ch1_valid_%": 99.998,
+  "ch1_bad": {
+   "wireless_timeout": 2
+  },
+  "ch1_age_p50/p99/max_ms": [
+   3.0,
+   14.0,
+   47.0
+  ],
+  "ch1_longest_gap_frames": 2,
+  "ch2_valid_%": 100.0,
+  "ch2_age_p50/p99/max_ms": [
+   3.0,
+   14.0,
+   47.0
+  ],
+  "ch2_longest_gap_frames": 0,
+  "ch3_valid_%": 99.998,
+  "ch3_bad": {
+   "wireless_timeout": 2
+  },
+  "ch3_age_p50/p99/max_ms": [
+   3.0,
+   15.0,
+   49.0
+  ],
+  "ch3_longest_gap_frames": 1,
+  "cycle_ms_p50/p99/max": [
+   10.0,
+   10.3,
+   68.4
+  ],
+  "cycles_over_15ms": 12,
+  "arduino_reply_p50/p99/max_ms": [
+   2.66,
+   4.66,
+   9.78
+  ],
+  "loop_ms_p99/max": [
+   5.1,
+   67.7
+  ],
+  "sequence_gaps": 69,
+  "superseded_frames": 170,
+  "missing_frames": 4,
+  "step_glitches": 0,
+  "crc_errors": 0,
+  "discarded_bytes": 74,
+  "log_dropped": 0,
+  "governor_%": 6.0,
+  "cart_range_mm": [
+   -133.4,
+   139.7
+  ],
+  "max|v_sent|": 0.499,
+  "seq_step_counts": {
+   "1": 120596,
+   "2": 5,
+   "6": 1
+  }
+ },
+ {
+  "run": "hot_20261202_181835",
+  "n": 40062,
+  "dur_s": 400.7,
+  "frame_ok_%": 99.99,
+  "ch1_valid_%": 100.0,
+  "ch1_age_p50/p99/max_ms": [
+   3.0,
+   15.0,
+   38.0
+  ],
+  "ch1_longest_gap_frames": 0,
+  "ch2_valid_%": 99.998,
+  "ch2_bad": {
+   "wireless_timeout": 1
+  },
+  "ch2_age_p50/p99/max_ms": [
+   3.0,
+   14.0,
+   41.0
+  ],
+  "ch2_longest_gap_frames": 1,
+  "ch3_valid_%": 99.993,
+  "ch3_bad": {
+   "wireless_timeout": 3
+  },
+  "ch3_age_p50/p99/max_ms": [
+   3.0,
+   16.0,
+   44.0
+  ],
+  "ch3_longest_gap_frames": 2,
+  "cycle_ms_p50/p99/max": [
+   10.0,
+   10.3,
+   72.2
+  ],
+  "cycles_over_15ms": 11,
+  "arduino_reply_p50/p99/max_ms": [
+   2.65,
+   4.66,
+   6.42
+  ],
+  "loop_ms_p99/max": [
+   5.1,
+   71.1
+  ],
+  "sequence_gaps": 125,
+  "superseded_frames": 206,
+  "missing_frames": 4,
+  "step_glitches": 0,
+  "crc_errors": 0,
+  "discarded_bytes": 37,
+  "log_dropped": 0,
+  "governor_%": 28.5,
+  "cart_range_mm": [
+   -274.8,
+   249.3
+  ],
+  "max|v_sent|": 0.779,
+  "seq_step_counts": {
+   "1": 40053,
+   "2": 7,
+   "7": 1
+  }
+ },
+ {
+  "run": "hot_20261203_151404",
+  "n": 1600,
+  "dur_s": 16.0,
+  "frame_ok_%": 100.0,
+  "ch1_valid_%": 100.0,
+  "ch1_age_p50/p99/max_ms": [
+   4.0,
+   17.0,
+   43.0
+  ],
+  "ch1_longest_gap_frames": 0,
+  "ch2_valid_%": 100.0,
+  "ch2_age_p50/p99/max_ms": [
+   3.0,
+   14.0,
+   34.0
+  ],
+  "ch2_longest_gap_frames": 0,
+  "ch3_valid_%": 100.0,
+  "ch3_age_p50/p99/max_ms": [
+   4.0,
+   15.0,
+   45.0
+  ],
+  "ch3_longest_gap_frames": 0,
+  "cycle_ms_p50/p99/max": [
+   10.0,
+   10.3,
+   11.2
+  ],
+  "cycles_over_15ms": 0,
+  "arduino_reply_p50/p99/max_ms": [
+   2.68,
+   4.69,
+   9.18
+  ],
+  "loop_ms_p99/max": [
+   5.2,
+   9.8
+  ],
+  "sequence_gaps": 729,
+  "superseded_frames": 207,
+  "missing_frames": 0,
+  "step_glitches": 0,
+  "crc_errors": 0,
+  "discarded_bytes": 74,
+  "log_dropped": 0,
+  "governor_%": 0.0,
+  "cart_range_mm": [
+   0.0,
+   0.1
+  ],
+  "max|v_sent|": 0.0,
+  "seq_step_counts": {
+   "1": 1599
+  }
+ },
+ {
+  "run": "hot_20261203_151458",
+  "n": 42815,
+  "dur_s": 428.4,
+  "frame_ok_%": 99.911,
+  "ch1_valid_%": 99.979,
+  "ch1_bad": {
+   "wireless_timeout": 9
+  },
+  "ch1_age_p50/p99/max_ms": [
+   3.0,
+   23.0,
+   50.0
+  ],
+  "ch1_longest_gap_frames": 3,
+  "ch2_valid_%": 99.958,
+  "ch2_bad": {
+   "wireless_timeout": 18
+  },
+  "ch2_age_p50/p99/max_ms": [
+   3.0,
+   23.0,
+   50.0
+  ],
+  "ch2_longest_gap_frames": 4,
+  "ch3_valid_%": 99.951,
+  "ch3_bad": {
+   "wireless_timeout": 21
+  },
+  "ch3_age_p50/p99/max_ms": [
+   3.0,
+   26.0,
+   50.0
+  ],
+  "ch3_longest_gap_frames": 3,
+  "cycle_ms_p50/p99/max": [
+   10.0,
+   10.3,
+   169.0
+  ],
+  "cycles_over_15ms": 17,
+  "arduino_reply_p50/p99/max_ms": [
+   2.66,
+   4.66,
+   9.0
+  ],
+  "loop_ms_p99/max": [
+   5.1,
+   167.9
+  ],
+  "sequence_gaps": 434,
+  "superseded_frames": 230,
+  "missing_frames": 38,
+  "step_glitches": 0,
+  "crc_errors": 1,
+  "discarded_bytes": 367,
+  "log_dropped": 0,
+  "governor_%": 34.0,
+  "cart_range_mm": [
+   -233.5,
+   251.3
+  ],
+  "max|v_sent|": 0.656,
+  "seq_step_counts": {
+   "1": 42801,
+   "2": 12,
+   "16": 1
+  }
+ },
+ {
+  "run": "hot_20261203_152547",
+  "n": 37212,
+  "dur_s": 372.2,
+  "frame_ok_%": 99.648,
+  "ch1_valid_%": 99.841,
+  "ch1_bad": {
+   "wireless_timeout": 59
+  },
+  "ch1_age_p50/p99/max_ms": [
+   3.0,
+   28.0,
+   50.0
+  ],
+  "ch1_longest_gap_frames": 7,
+  "ch2_valid_%": 99.772,
+  "ch2_bad": {
+   "wireless_timeout": 85
+  },
+  "ch2_age_p50/p99/max_ms": [
+   3.0,
+   29.0,
+   50.0
+  ],
+  "ch2_longest_gap_frames": 7,
+  "ch3_valid_%": 99.809,
+  "ch3_bad": {
+   "wireless_timeout": 71
+  },
+  "ch3_age_p50/p99/max_ms": [
+   3.0,
+   30.0,
+   50.0
+  ],
+  "ch3_longest_gap_frames": 6,
+  "cycle_ms_p50/p99/max": [
+   10.0,
+   10.3,
+   74.3
+  ],
+  "cycles_over_15ms": 12,
+  "arduino_reply_p50/p99/max_ms": [
+   2.65,
+   4.66,
+   6.15
+  ],
+  "loop_ms_p99/max": [
+   5.1,
+   73.0
+  ],
+  "sequence_gaps": 327,
+  "superseded_frames": 218,
+  "missing_frames": 131,
+  "step_glitches": 0,
+  "crc_errors": 1,
+  "discarded_bytes": 175,
+  "log_dropped": 0,
+  "governor_%": 33.3,
+  "cart_range_mm": [
+   -232.7,
+   253.3
+  ],
+  "max|v_sent|": 0.733,
+  "seq_step_counts": {
+   "1": 37204,
+   "2": 4,
+   "7": 1
+  }
+ }
+]

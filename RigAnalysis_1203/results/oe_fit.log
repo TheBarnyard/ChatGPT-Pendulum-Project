@@ -1,0 +1,27 @@
+windows 1651 fit 700 val 951
+  call 1 rms 2.122 deg  1s
+  call 18 rms 2.122 deg  18s
+  call 35 rms 2.122 deg  35s
+  call 52 rms 2.121 deg  52s
+  call 69 rms 2.121 deg  69s
+  call 86 rms 2.120 deg  86s
+  call 103 rms 2.119 deg  103s
+  call 120 rms 2.115 deg  120s
+  call 137 rms 2.109 deg  136s
+  call 154 rms 2.096 deg  153s
+  call 171 rms 2.075 deg  169s
+  call 188 rms 2.043 deg  186s
+  call 205 rms 2.023 deg  203s
+  call 222 rms 2.009 deg  221s
+  call 239 rms 1.968 deg  237s
+  call 256 rms 1.898 deg  255s
+  call 273 rms 1.830 deg  272s
+  call 290 rms 1.819 deg  288s
+  call 307 rms 1.819 deg  304s
+  call 324 rms 1.824 deg  321s
+  call 341 rms 1.826 deg  338s
+  call 358 rms 1.826 deg  357s
+  call 375 rms 1.826 deg  375s
+  call 392 rms 1.826 deg  394s
+{"Pg1": 5.17491, "Pg2": 3.67992, "Pg3": 1.53079, "H22": 0.8795, "H33": 0.40681, "k_cart": 0.98162, "b1": 0.08324, "b2": 0.00324, "b3": 0.01784, "c1": 0.15315, "c2": 0.00662, "c3": 0.0, "d1": 0.00075, "d2": 0.00062, "d3": 0.0014, "tau": 0.00455}
+{"fitted": {"<90": {"0.25": {"median_end": [0.22, 0.28, 0.38], "rms_path": [0.52, 0.88, 1.46]}, "0.5": {"median_end": [0.23, 0.28, 0.44], "rms_path": [0.74, 1.06, 2.2]}, "1.0": {"median_end": [0.26, 0.33, 0.52], "rms_path": [0.76, 1.1, 2.23]}}, ">=90": {"0.25": {"median_end": [0.39, 0.65, 1.06], "rms_path": [3.48, 3.71, 4.79]}, "0.5": {"median_end": [0.49, 0.65, 1.16], "rms_path": [3.65, 4.99, 6.03]}, "1.0": {"median_end": [0.78, 0.88, 1.61], "rms_path": [5.76, 14.4, 8.77]}}}, "a18": {"<90": {"0.25": {"median_end": [0.49, 0.38, 0.55], "rms_path": [0.63, 0.89, 1.51]}, "0.5": {"median_end": [0.59, 0.56, 0.69], "rms_path": [1.0, 1.15, 2.27]}, "1.0": {"median_end": [0.56, 0.76, 1.46], "rms_path": [1.21, 1.33, 2.57]}}, ">=90": {"0.25": {"median_end": [0.89, 1.03, 1.16], "rms_path": [3.52, 3.79, 4.73]}, "0.5": {"median_end": [1.33, 1.37, 1.51], "rms_path": [3.76, 5.0, 5.82]}, "1.0": {"median_end": [1.69, 2.14, 3.97], "rms_path": [5.63, 14.04, 7.86]}}}}
