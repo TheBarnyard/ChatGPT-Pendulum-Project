@@ -2,8 +2,8 @@
 """PendulumExcite3.py - TRIPLE pendulum excitation logger that pushes its logs to GitHub (2026-12-02).
 
 COPY of PendulumExcite.py (2026-10-27, not changed) with:
-  - three arms by default: receiver slots 1, 3, 2 = arm 1, joint 2, joint 3 (as the triple scripts;
-    --arms 1,2,3 if TX2 sends as ID 1 and TX3 as ID 2). Arm k absolute = sum of the joint angles up to k.
+  - three arms by default: receiver slots 1, 2, 3 = arm 1, joint 2, joint 3 (2026-12-03: the rig logs
+    prove this; logs made before then used 1,3,2, so their arm2_abs_deg is arm 1 + joint 3). Arm k absolute = sum of the joint angles up to k.
   - first resonance guess 0.68 Hz = the slowest hanging mode of the 2026-12-02 three-arm model
     (modes 0.68 / 1.42 / 2.51 Hz [SIM]); the free-swing measurement replaces it as before.
   - triple-safe excitation: arm 3 swings far more than arm 1 near the 1.4 / 2.5 Hz modes, so
@@ -86,7 +86,7 @@ DISTANCE_PER_6400_STEPS_M = 0.638175                   # cart travel for 6400 st
 
 # Receiver channels that are arms, in order from the cart up. None = every channel that reads
 # valid during the hanging calibration. (1,) = single arm on TX1, (1, 2) = double.
-ARM_CHANNELS = (1, 3, 2)   # triple: arm 1, joint 2, joint 3 (receiver slots); --arms to change
+ARM_CHANNELS = (1, 2, 3)   # triple: arm 1, joint 2, joint 3 (receiver slots); --arms to change. 2026-12-03: rig logs prove slot 2 = joint 2, slot 3 = joint 3 (was 1,3,2)
 
 # Random seed. None = new motions every run (the seed used is printed and saved).
 SEED = None
@@ -985,7 +985,7 @@ def parse_args(argv):
     ap = argparse.ArgumentParser(description="Excite the cart in many ways forever and log everything.")
     ap.add_argument("--seed", type=int, default=SEED, help="random seed (repeat a run's motions)")
     ap.add_argument("--only", default="", help="comma list of motions to use, e.g. chirp,step,rest")
-    ap.add_argument("--arms", default="", help="receiver channels in arm order (default 1,3,2 = arm 1, joint 2, joint 3)")
+    ap.add_argument("--arms", default="", help="receiver channels in arm order (default 1,2,3 = arm 1, joint 2, joint 3)")
     ap.add_argument("--no-raw", action="store_true", help="do not save esp32_raw.bin")
     ap.add_argument("--no-push", action="store_true", help="do not push the logs to GitHub after the run")
     ap.add_argument("--push-pending", action="store_true", help="only push runs that were not pushed yet (no motor)")

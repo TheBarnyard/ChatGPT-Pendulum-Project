@@ -22,7 +22,7 @@ All commands run from the folder: `cd ~/Desktop/TripleBalance`. The Python is `$
 $HOME/PythonLibraries/bin/python PythonMaster3_triple.py --check
 ```
 Let the arms hang completely still and press Enter. Then move the arms by hand and watch the line:
-- Bend only arm 3: only `joint3` should change. If `joint2` changes instead, add `--slots 1,2,3` to every command below.
+- Bend only arm 3: only `joint3` should change. If `joint2` changes instead, add `--slots 1,3,2` to every command below. (Default slots are 1,2,3 since 2026-12-03, when the rig logs proved that order.)
 - Bend arm 2 against arm 1 one way (for example clockwise seen from the front), then arm 3 against arm 2 the same way. `joint2` and `joint3` must get the same sign. If they don't, add `--joint3-sign -1` to every command below.
 - If a slot shows `----`, that transmitter isn't heard. Fix that first.
 

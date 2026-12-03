@@ -28,7 +28,7 @@ angle_protocol.py, angle_packet_fallback.py, run_csv_logger.py and triple_swingu
 Prompts:
     1. motor power OFF, cart centred, all three arms hanging still -> hanging calibration
     2. motor power ON, arms hanging still, hands and cables clear  -> Enter: it swings up by itself
-Receiver slots and encoder signs: same flags as the balance script (--slots 1,3,2, --joint2-sign,
+Receiver slots and encoder signs: same flags as the balance script (--slots 1,2,3, --joint2-sign,
 --joint3-sign). Check them first with  python3 PythonMaster3_triple_A18.py --check.
 
 [SIM] Checked only in simulation (nonlinear three-arm model, rig-fitted radio model, encoder noise,
@@ -591,7 +591,7 @@ def main():
     if args.slots:
         s = [int(v) for v in args.slots.split(",")]
         if len(s) != 3 or sorted(s) != [1, 2, 3]:
-            sys.exit("--slots needs the three slots for arm1,joint2,joint3, e.g. --slots 1,3,2")
+            sys.exit("--slots needs the three slots for arm1,joint2,joint3, e.g. --slots 1,2,3")
         pm3.RECEIVER_SLOTS[:] = s
     if args.joint2_sign is not None:
         pm3.ENCODER_SIGNS[1] = args.joint2_sign

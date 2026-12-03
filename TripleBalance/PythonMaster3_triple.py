@@ -168,7 +168,7 @@ ESP32_PORT, ESP32_BAUD = "/dev/ttyUSB0", 921600
 ARDUINO_PORT, ARDUINO_BAUD = "/dev/ttyACM0", 115200
 # Receiver slots (1-3) for: arm 1 encoder, joint 2 encoder (on arm 1's hub), joint 3 encoder (on
 # arm 2's hub). Slot = transmitter SENDER_ID + 1. Override with --slots, check with --check.
-RECEIVER_SLOTS = [1, 3, 2]
+RECEIVER_SLOTS = [1, 2, 3]   # 2026-12-03: rig logs prove slot 2 = joint 2, slot 3 = joint 3 (was 1,3,2)
 # Direction of each encoder: +1 or -1. Arm 1 and joint 2 are the double script's convention. If
 # --check shows joint 3 counting the opposite way to joint 2 for the same bend, use --joint3-sign -1.
 ENCODER_SIGNS = [1, 1, 1]
@@ -967,7 +967,7 @@ def apply_arguments(args):
     if args.slots:
         s = [int(v) for v in args.slots.split(",")]
         if len(s) != 3 or sorted(s) != [1, 2, 3]:
-            sys.exit("--slots needs the three slots for arm1,joint2,joint3, e.g. --slots 1,3,2")
+            sys.exit("--slots needs the three slots for arm1,joint2,joint3, e.g. --slots 1,2,3")
         RECEIVER_SLOTS[:] = s
     if args.joint3_sign is not None:
         ENCODER_SIGNS[2] = args.joint3_sign

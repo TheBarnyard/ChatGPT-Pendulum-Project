@@ -33,7 +33,7 @@ def main():
     if not samples:
         return
     import json
-    slots = [1, 3, 2]
+    slots = [1, 2, 3]   # 2026-12-03: rig logs prove slot 2 = joint 2, slot 3 = joint 3 (was 1,3,2)
     for r in rows:
         if r["record_type"] == "config":
             try:

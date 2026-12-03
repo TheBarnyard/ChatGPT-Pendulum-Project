@@ -13,7 +13,7 @@ finished run to GitHub so it can be read from a Claude thread.
 | `... --push-test` | checks the token by pushing `excite_triple/push_test.txt` |
 | `... --push-pending` | pushes runs that are not pushed yet (no motor) |
 | `... --no-push` | run without pushing |
-| `... --seed 7`, `--only chirp,rest`, `--arms 1,2,3` | as in the original; the default arms are slots 1,3,2 |
+| `... --seed 7`, `--only chirp,rest`, `--arms 1,3,2` | as in the original; the default arms are slots 1,2,3 (since 2026-12-03) |
 
 To start: turn motor power OFF, centre the cart, let the arms hang still, and press Enter. Then turn motor power ON and press Enter again.
 Ctrl+C once brakes the cart and saves the files, then the push runs. Ctrl+C during the push skips it,
@@ -39,7 +39,9 @@ and the run goes up next time.
 
 ## Changes from the original (triple)
 
-- Arms come from receiver slots 1,3,2 (arm 1, joint 2, joint 3). Each arm's absolute angle is the sum of the joint
+- Arms come from receiver slots 1,2,3 (arm 1, joint 2, joint 3). **2026-12-03:** the rig logs prove slot 2 = joint 2 and
+  slot 3 = joint 3. Runs logged before then used 1,3,2, so their `arm2_abs_deg` is arm 1 + joint 3 (wrong); their raw
+  and unwrapped slot columns and `arm3_abs_deg` are right, so the logs stay usable. Each arm's absolute angle is the sum of the joint
   angles up to that arm. The first resonance guess is 0.68 Hz, the slowest hanging mode of the three-arm model; the
   others are 1.42 and 2.51 Hz [SIM].
 - **Adaptive amplitude.** Arm 3 swings far more than arm 1, so the oscillating motions are scaled by a gain. It

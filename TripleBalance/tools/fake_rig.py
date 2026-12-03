@@ -103,7 +103,7 @@ def radio_trace(rng, T_end, lam, dmin, dmean, qmax, retries, fail, a0, a1, perio
 
 class Sim:
     def __init__(self, rig, seed=0, noise_counts=1.0, radio=None, T_end=30.0, enc_err_deg=(0, 0, 0),
-                 slots=(1, 3, 2), signs=(1, 1, 1), ard_delay=0.0015, compute=0.0015, usb=0.0005,
+                 slots=(1, 2, 3), signs=(1, 1, 1), ard_delay=0.0015, compute=0.0015, usb=0.0005,
                  extra_delay=0.0, start_lean_deg=(0, 0, 0), start_rate=(0, 0, 0), release_s=0.05,
                  auto_path_s=2.0, auto_from_deg=(8, -6, 5), auto_err_deg=(0.0, 0.0, 0.0), push=None,
                  stall_accel=None):

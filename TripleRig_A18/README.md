@@ -1,5 +1,8 @@
 # TripleRig_A18: triple balance + triple swing-up on the rig (2026-12-02 three-arm model)
 
+**2026-12-03: receiver slots fixed to 1,2,3** (arm 1, joint 2, joint 3). The rig logs prove this order; the scripts used
+1,3,2 before, so they read joint 3 as joint 2. Reinstall from the new commit. `--slots` still overrides.
+
 New files, no team file changed. Arm values = the 2026-12-02 three-arm model (aluminum arm 1 from CAD
 `arm_1.stp` + hub kit; ABS-printed arms 2 and 3 with the same hub kit, arm 3 without shaft):
 
