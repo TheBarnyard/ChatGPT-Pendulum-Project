@@ -1,0 +1,25 @@
+[    3.02s] [LOG] saving to /home/engt481/Desktop/PendulumExcite3/run_logs/excite_20261202_175009
+[    3.02s] [READY] Motor power OFF. Centre the cart. Let the arm(s) hang completely still.
+[   16.64s] [CAL] channel 1: hanging=12024.0 counts, noise std=0.00, max dev=0, valid 100%  <- arm
+[   16.64s] [CAL] channel 2: hanging=3747.0 counts, noise std=0.00, max dev=0, valid 100%  <- arm
+[   16.64s] [CAL] channel 3: hanging=464.0 counts, noise std=0.00, max dev=0, valid 100%  <- arm
+[   16.64s] [CAL] arm channels [1, 3, 2] (3 arms)
+[   16.66s] [READY] Turn motor power ON. Keep the arm(s) hanging. Keep hands clear of the track.
+[   17.86s] [RUN] Arduino replied (step count -32 = cart zero). Running until Ctrl+C.
+[   17.86s] [SEG] #1 baseline 5.0s peak |x|=0mm |v|=0.00m/s |a|=0.0m/s2
+[   17.87s] [RUN] t=    0.0s #1 baseline        0.0s cart=  +0.0mm v=    +0mm/s arm1=  +0.0 arm2=  +0.0 arm3=  +0.0 deg swing=  0.0 f0=0.680Hz  253Hz loop<= 2.1ms miss=0 glitch=0
+[   18.88s] [RUN] t=    1.0s #1 baseline        1.0s cart=  +0.0mm v=    +0mm/s arm1=  +0.0 arm2=  +0.0 arm3=  +0.0 deg swing=  0.0 f0=0.680Hz  100Hz loop<= 5.9ms miss=0 glitch=0
+[   19.88s] [RUN] t=    2.0s #1 baseline        2.0s cart=  +0.1mm v=    -0mm/s arm1=  +0.0 arm2=  +0.0 arm3=  +0.0 deg swing=  0.0 f0=0.680Hz  100Hz loop<= 4.9ms miss=0 glitch=0
+[   20.89s] [RUN] t=    3.0s #1 baseline        3.0s cart=  +0.0mm v=    +0mm/s arm1=  +0.0 arm2=  +0.0 arm3=  +0.0 deg swing=  0.0 f0=0.680Hz  100Hz loop<= 4.8ms miss=0 glitch=0
+[   21.90s] [RUN] t=    4.0s #1 baseline        4.0s cart=  +0.0mm v=    +0mm/s arm1=  +0.0 arm2=  +0.0 arm3=  +0.0 deg swing=  0.0 f0=0.680Hz  100Hz loop<= 4.9ms miss=0 glitch=0
+[   22.87s] [SEG] #2 resonance 26.5s peak |x|=9mm |v|=0.04m/s |a|=0.2m/s2
+[   22.91s] [RUN] t=    5.0s #2 resonance       0.0s cart=  +0.0mm v=    +0mm/s arm1=  +0.0 arm2=  +0.0 arm3=  +0.0 deg swing=  0.0 f0=0.680Hz  100Hz loop<= 7.2ms miss=0 glitch=0
+[   23.91s] [RUN] t=    6.1s #2 resonance       1.1s cart=  -6.1mm v=   -18mm/s arm1=  +0.0 arm2=  +0.0 arm3=  +0.0 deg swing=  0.0 f0=0.680Hz  100Hz loop<= 5.1ms miss=0 glitch=0
+[   24.92s] [RUN] t=    7.1s #2 resonance       2.1s cart=  +7.6mm v=   -16mm/s arm1=  +0.0 arm2=  +0.0 arm3=  +0.0 deg swing=  0.0 f0=0.680Hz  100Hz loop<= 5.0ms miss=0 glitch=0
+[   25.93s] [RUN] t=    8.1s #2 resonance       3.1s cart=  -1.2mm v=   +35mm/s arm1=  +0.0 arm2=  +0.0 arm3=  +0.0 deg swing=  0.0 f0=0.680Hz  100Hz loop<= 5.2ms miss=0 glitch=0
+[   26.94s] [RUN] t=    9.1s #2 resonance       4.1s cart=  -6.3mm v=   -24mm/s arm1=  +0.0 arm2=  +0.0 arm3=  +0.0 deg swing=  0.0 f0=0.680Hz  100Hz loop<= 5.1ms miss=0 glitch=0
+[   27.24s] [STOP] Ctrl+C: braking to a stop (Ctrl+C again = motor off now)
+[   27.25s] [SEG] #3 stop peak |x|=8mm |v|=0.00m/s |a|=0.0m/s2
+[   27.56s] [STOP] sent the Arduino stop command (motor disabled)
+[   27.57s] [STOP] 970 cycles, 10 s, motions {'baseline': 1, 'resonance': 1, 'stop': 1}
+[   27.57s] [STOP] saved /home/engt481/Desktop/PendulumExcite3/run_logs/excite_20261202_175009 (0.5 MB)

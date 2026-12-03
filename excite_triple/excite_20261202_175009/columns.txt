@@ -1,0 +1,68 @@
+t_run_s: time since the motor turned on (frame arrival on the Pi), s
+t_mono_s: Pi time.monotonic() at frame arrival, s
+unix_time_s: Pi wall clock at frame arrival, s
+cycle: control cycle number
+cycle_period_ms: time since the previous cycle's frame arrival, ms
+sensor_read_ms: time spent waiting for/reading the receiver frame, ms
+cmd_sent_after_frame_ms: frame arrival -> motor command written, ms
+arduino_reply_ms: motor command written -> Arduino step reply received, ms
+loop_ms: whole cycle compute time (frame arrival -> end of cycle), ms
+segment: motion number (see segments.csv)
+motion: motion type of the current segment
+seg_t_s: time since this segment started, s
+phase: move = planned cart path is moving, free = planned cart path is still
+governor: 1 while the swing/angle governor holds the cart
+stopping: 1 after Ctrl+C while braking
+frame_ok: 1 = a frame arrived and every arm channel was valid
+esp32_sequence: receiver frame sequence number
+receiver_ms: receiver uptime stamp in the frame, ms
+status_1: receiver status, channel 1 (valid / encoder_read_failed / wireless_timeout / never_received)
+status_2: receiver status, channel 2
+status_3: receiver status, channel 3
+radio_age_1_ms: age of channel 1's last radio packet at the receiver, ms
+radio_age_2_ms: age of channel 2's last radio packet, ms
+radio_age_3_ms: age of channel 3's last radio packet, ms
+raw_1: raw encoder counts, channel 1 (0..16383, 65535 = missing)
+raw_2: raw encoder counts, channel 2
+raw_3: raw encoder counts, channel 3
+rel_1_deg: channel 1 angle from its hanging reference, wrapped to +/-180, deg (repo sign)
+rel_2_deg: channel 2 angle from its hanging reference (for arm 2: the joint angle), deg
+rel_3_deg: channel 3 angle from its hanging reference, deg
+unwrapped_1_deg: channel 1 angle, continuous through full turns, deg
+unwrapped_2_deg: channel 2 angle, continuous, deg
+unwrapped_3_deg: channel 3 angle, continuous, deg
+arm1_abs_deg: arm 1 absolute angle from hanging (continuous), deg
+arm2_abs_deg: arm 2 absolute angle from hanging = arm 1 + joint (continuous), deg
+arm3_abs_deg: arm 3 absolute angle from hanging, deg
+arm1_rate_deg_s: arm 1 angular speed, finite difference over receiver time, deg/s
+arm2_rate_deg_s: arm 2 absolute angular speed, deg/s
+arm3_rate_deg_s: arm 3 absolute angular speed, deg/s
+swing_amp_deg: largest |arm angle| (wrapped) over the last second, deg
+natural_freq_hz: arm 1 free-swing frequency measured so far (used by resonance motions), Hz
+x_ref_m: planned cart position now, m
+v_ref_m_s: planned cart speed now, m/s
+a_ref_m_s2: planned cart acceleration now, m/s^2
+v_ff_m_s: feed-forward speed: planned average speed over the next 10 ms, m/s
+v_fb_m_s: feedback speed: TRACK_GAIN * (planned - estimated position), m/s
+v_want_m_s: v_ff + v_fb before limits, m/s
+v_cmd_m_s: speed after the speed/accel/soft-limit limiters, m/s
+a_cmd_m_s2: (v_cmd - previous v_cmd) / 10 ms, m/s^2
+limiters: which limiters changed the command: speed / accel / soft
+timer_cmd: int32 sent to the Arduino (timer value; sign = direction; +/-65535 = hold dither)
+step_rate_hz: step rate that timer value gives, + = step count up, steps/s
+v_sent_m_s: cart speed that timer value gives (0 while dithering), m/s
+hold_x_m: position held while the speed is inside the deadband, m
+steps_raw: int16 step count the Arduino replied
+steps_delta: change in step count used (a glitch is replaced by the commanded motion)
+steps: step count since the motor turned on (unwrapped)
+cart_m: cart position from the step count (counted when the command arrived), m (+ = step count up)
+cart_est_m: cart position estimated at the frame time (cart_m + v_sent * time since that send), m
+track_err_m: x_ref - cart_est, m
+step_glitch: 1 = the step count jumped more than the commanded speed allows
+crc_errors: receiver frames with a bad CRC so far
+discarded_bytes: receiver bytes thrown away while resynchronising so far
+sequence_gaps: receiver frames lost (sequence gaps) so far
+superseded_frames: frames skipped because a newer one was already queued, so far
+missing_frames: cycles without a usable frame so far
+step_glitches: step-count glitches so far
+log_dropped: rows the logger had to drop (queue full) so far

@@ -1,0 +1,4 @@
+segment,motion,t_start_s,t_end_s,duration_s,planned_duration_s,end_reason,x_start_m,x_end_planned_m,peak_abs_x_m,peak_abs_v_m_s,peak_abs_a_m_s2,max_swing_deg,params_json
+1,baseline,0.0021,5.0021,5.0000,5.000,done,0.000000,0.000000,0.000000,0.00000,0.0000,0.00,"{""x0"": 0.0, ""duration_s"": 5.0}"
+2,resonance,5.0021,9.3820,4.3799,26.480,stop_requested,0.000000,0.000000,0.008638,0.03504,0.1504,0.00,"{""x0"": 0.0, ""freq_hz"": 0.6457695487128425, ""natural_freq_used_hz"": 0.68, ""amplitude_m"": 0.02159577341743863, ""cycles"": 8, ""free_decay_s"": 14.105767858496923, ""excite_gain"": 0.4}"
+3,stop,9.3820,9.6920,0.3100,,stopped,-0.007530,-0.007530,0.007530,0.00000,0.0000,0.00,"{""x0"": -0.00752975274230188, ""v0"": 0.015431731598452299}"
