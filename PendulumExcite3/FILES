@@ -1,5 +1,8 @@
 FILES
 PendulumExcite3.py
 PendulumExcite3_hot.py
+AngleSensorDiagnostic.py
+angle_protocol.py
+angle_packet_fallback.py
 README.md
 SHA256SUMS

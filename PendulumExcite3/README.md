@@ -74,3 +74,6 @@ It is a copy of PendulumExcite3.py (unchanged), for big motions, chaos and rattl
 - Energy hold instead of the 90 deg hold: the arms' energy is capped at 1.4 x level x E_UP (all arms upright = 3.26 J). Above the cap the cart brakes at 4 m/s^2 and holds until the energy is under 80 % of the cap and the arms are under 1500 deg/s for 1 s. Any arm over 3000 deg/s also triggers a hold.
 - Logs: `run_logs/hot_<stamp>/`, pushed to rig-logs `excite_triple_hot/`.
 - [SIM] Two 12-minute runs with rig radio: clean, sent accel <= 13.9 m/s^2, travel <= 0.26 m. Holds took 39-47 % of the time (the arms keep their energy a long time at the fitted damping). Pump takes the arms over the top in 1-3 s at full level. Not run on the rig yet.
+
+## Also in this folder
+`AngleSensorDiagnostic.py` (unchanged copy from TripleRig_A18 / DoubleSwingUp_Alu, needs `angle_protocol.py`): live receiver status and ages for the three angles.
