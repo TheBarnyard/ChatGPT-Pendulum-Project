@@ -9,7 +9,7 @@ MuJoCo + Stable-Baselines3 training for the **triple balance** and **triple swin
 ```powershell
 python lanes4.py                                  # 4 lanes side by side; Ctrl+C pauses all of them
 python lanes4.py --resume                         # continue where each lane stopped
-python dashboard.py --port 8000 --lane env        # one dashboard per lane: 8001 accel, 8002 free, 8003 robust
+python dashboard.py --port 8000 --lane env        # one dashboard per lane: 8001 accel, 8002 gentle, 8003 robust
 python report.py --prefix rig                     # diagnostic zip of all 8 runs (upload it to Claude)
 ```
 
@@ -30,8 +30,10 @@ python report.py --prefix rig                     # diagnostic zip of all 8 runs
 |---|---|---|
 | `env` | Speed command; every 10 ms step clamped to the motor envelope: abs(a) <= 8 (1 - (v/1.0)^2), at least 2 m/s^2, speeding up and slowing down | Run `envelope_clamp()` on every command |
 | `accel` | The policy commands the acceleration (at most 8 m/s^2), integrated to a speed, same envelope | Integrate the output, then `envelope_clamp()` |
-| `free` | Speed command with only the 18 m/s^2 cap; the slipping drive alone teaches the limit | Clamp speed steps to 0.18 m/s per 10 ms |
+| `gentle` | As `env`, and the reward is multiplied by 1/(1+e^2), e = max(0, abs(commanded accel - the plan's accel at that step) - 2)/4: x0.5 at 6 m/s^2 off the plan, the reference is 0 after the plan. Following the plan costs nothing (the planned controller scores 0.98 during the swing); chatter around it does (`--gentle --gentle-plan --gentle-free 2 --gentle-ref 4`) | As `env` |
 | `robust` | As `env`, in 'hard' rig worlds (2-10 ms latency, up to 50 % radio loss, +-8 % masses, joint friction x0.4-2.5, +-0.5 deg calibration, more Pi stalls, slightly weaker motor) | As `env` |
+
+**Why there is no 18 m/s^2-only lane (turbo6, 2026-12-03).** The 4 v2j seeds on the old V2-arms model (ideal sim) all learned the swing-up, first passing evals at 1.6-2.4M steps (`turbo6_s1` solved at 2.4M, 2 h 4 min with 4 lanes on the RTX 4060). But they swing up by banging the cart at whatever limit there is: during the swing the commanded acceleration has a 95th percentile of 15-74 m/s^2 and peaks of 67-195 m/s^2; once up they balance gently (95th percentile 0.1-0.8 m/s^2). Clamped afterwards they fail: with an 18 m/s^2 cap 9 of 16 test episodes held, with 12 m/s^2 7 of 16, with 8 m/s^2 or the motor envelope 0 of 16 [SIM]. So the limit has to be there while the policy learns, and a policy that learns against an 18 m/s^2 cap would bang at 18 m/s^2 (about 28 N, more than the drive has) and fail the slip test. The `free` lane of the first rig version became `gentle`.
 
 Every lane: `--rig --max-speed 1.0 --rail-limit 0.36`. Balance first (from scratch, `--plan-obs`), then the swing-up
 warm-started from that lane's balance `best.zip`, with the v2j recipe (follow-the-plan reward, hold bonus, 60 %
