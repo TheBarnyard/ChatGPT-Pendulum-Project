@@ -1,16 +1,17 @@
-# ENGT481 triple pendulum RL: RIG MODE, trained on what the rig logs showed (2026-12-03)
+# ENGT481 triple pendulum RL: RIG MODE, trained on what the rig logs showed (18 m/s^2 version, 2026-12-04)
 
 MuJoCo + Stable-Baselines3 training for the **triple balance** and **triple swing-up**, from the a18 folder
-(`engt481_rl_triple_a18`). New here (2026-12-03): **rig mode**, the simulator rebuilt from 41 min of rig logs
-(2026-12-02/03), and four new lanes that all train in it.
+(`engt481_rl_triple_a18`). **Rig mode** (2026-12-03) is the simulator rebuilt from 41 min of rig logs
+(2026-12-02/03); four lanes train in it. **2026-12-04: the limit is the team's 18 m/s^2 rule** (Barney: "the max
+acceleration is 18 not 8"), see "Why 18" below.
 
-## rig (2026-12-03): four lanes in rig mode, balance then swing-up
+## rig18 (2026-12-04): four lanes in rig mode, balance then swing-up, 18 m/s^2
 
 ```powershell
-python lanes4.py                                  # 4 lanes side by side; Ctrl+C pauses all of them
+python lanes4.py                                  # 4 lanes side by side (runs rig18_*); Ctrl+C pauses all of them
 python lanes4.py --resume                         # continue where each lane stopped
 python dashboard.py --port 8000 --lane env        # one dashboard per lane: 8001 accel, 8002 gentle, 8003 robust
-python report.py --prefix rig                     # diagnostic zip of all 8 runs (upload it to Claude)
+python report.py --prefix rig18                   # diagnostic zip of all 8 runs (upload it to Claude)
 ```
 
 **What rig mode adds** (`train.py --rig`; all of it is in `pendulum_env.py`, see its docstring):
@@ -18,42 +19,59 @@ python report.py --prefix rig                     # diagnostic zip of all 8 runs
 | Part | From the rig logs | In the simulator |
 |---|---|---|
 | Arms | CAD model 0.6 deg off 0.5 s ahead; fitted model 0.2-0.4 deg | `model/` = the fitted model (joint 1 damping x8 + dry friction, arm 3 ratios -9 %, cart lag 4.6 ms); every episode +-4 % masses/inertias, joint friction x0.6-1.6 |
-| Cart drive | Follows up to 8-9 m/s^2; falls behind above 9 m/s^2 at 0.5+ m/s, above about 11 N, never catches up | Stepper lag 3-4.5 ms; force cap F0 (1 - (v/V0)^2), F0 20-26 N, V0 0.85-1.05 m/s; slips when 0.04-0.07 m/s behind, then only 15-50 % force until the speeds match; lost distance stays lost |
+| Cart drive | November 2026: clean reversals at 20-28 m/s^2 through 0.78 m/s (about 25-40 N); 2026-12-02/03 logs: falls behind above about 11 N and never catches up (set screw / belt suspected) | Stepper lag 3-4.5 ms; force cap F0 (1 - (v/V0)^2): `--rig-drive healthy` (default, the November cart) F0 40-48 N, V0 1.5-1.8 m/s = 29-38 N at 0.8 m/s; `weak` (the 12-03 logs) F0 20-26 N, V0 0.85-1.05 m/s. Slips when 0.04-0.07 m/s behind, then only 15-50 % force until the speeds match; lost distance stays lost |
 | Cart position | Cart travels 0.982 of the step count | The policy sees the step count and the commanded speed, never the true cart; true cart = 0.97-0.995 of it |
 | Angles | 200 Hz radio, sample age p99 13-31 ms, 14-bit encoders | Samples lost 8-35 %, rare 15-70 ms blocks, +-0.25 deg calibration error; the policy gets the RigObserver estimate |
 | Timing | Arduino replies in 2.7-4.7 ms; Pi loop stalls up to 169 ms | 2-6 ms command latency, /8 timer rounding, rare 10-60 ms loop stalls |
 | Ends | Rig scripts stop at 0.36 m; limit switches at about 0.48 m | Episode ends when the step count passes 0.36 m or the true cart passes 0.48 m |
 
-**The four lanes** differ only in how they live with the drive limit (seeds differ too):
+**The four lanes** differ only in how they live with the 18 m/s^2 rule (seeds differ too):
 
 | Lane | How | Pi script must |
 |---|---|---|
-| `env` | Speed command; every 10 ms step clamped to the motor envelope: abs(a) <= 8 (1 - (v/1.0)^2), at least 2 m/s^2, speeding up and slowing down | Run `envelope_clamp()` on every command |
-| `accel` | The policy commands the acceleration (at most 8 m/s^2), integrated to a speed, same envelope | Integrate the output, then `envelope_clamp()` |
+| `env` | Speed command; every 10 ms step clamped to abs(a) <= 17.5 m/s^2 (the 18 rule less 0.5 for the /8 timer rounding), speeding up and slowing down | Run `envelope_clamp()` on every command (speed step at most 0.175 m/s per 10 ms) |
+| `accel` | The policy commands the acceleration (at most 17.5 m/s^2), integrated to a speed, same clamp | Integrate the output, then `envelope_clamp()` |
 | `gentle` | As `env`, and the reward is multiplied by 1/(1+e^2), e = max(0, abs(commanded accel - the plan's accel at that step) - 2)/4: x0.5 at 6 m/s^2 off the plan, the reference is 0 after the plan. Following the plan costs nothing (the planned controller scores 0.98 during the swing); chatter around it does (`--gentle --gentle-plan --gentle-free 2 --gentle-ref 4`) | As `env` |
-| `robust` | As `env`, in 'hard' rig worlds (2-10 ms latency, up to 50 % radio loss, +-8 % masses, joint friction x0.4-2.5, +-0.5 deg calibration, more Pi stalls, slightly weaker motor) | As `env` |
+| `robust` | As `env`, in 'hard' rig worlds (2-10 ms latency, up to 50 % radio loss, +-8 % masses, joint friction x0.4-2.5, +-0.5 deg calibration, more Pi stalls, weaker drive down to about 22 N at 0.8 m/s) | As `env` |
 
-**Why there is no 18 m/s^2-only lane (turbo6, 2026-12-03).** The 4 v2j seeds on the old V2-arms model (ideal sim) all learned the swing-up, first passing evals at 1.6-2.4M steps (`turbo6_s1` solved at 2.4M, 2 h 4 min with 4 lanes on the RTX 4060). But they swing up by banging the cart at whatever limit there is: during the swing the commanded acceleration has a 95th percentile of 15-74 m/s^2 and peaks of 67-195 m/s^2; once up they balance gently (95th percentile 0.1-0.8 m/s^2). Clamped afterwards they fail: with an 18 m/s^2 cap 9 of 16 test episodes held, with 12 m/s^2 7 of 16, with 8 m/s^2 or the motor envelope 0 of 16 [SIM]. So the limit has to be there while the policy learns, and a policy that learns against an 18 m/s^2 cap would bang at 18 m/s^2 (about 28 N, more than the drive has) and fail the slip test. The `free` lane of the first rig version became `gentle`.
+Every lane: `--rig --rig-drive healthy --max-speed 1.0 --rail-limit 0.36 --upright-spread 0.03`. Balance first (from
+scratch, `--plan-obs`, each joint starts within +-0.03 rad of straight), then the swing-up warm-started from that
+lane's balance `best.zip`, with the v2j recipe (follow-the-plan reward, hold bonus, 60 % plan starts).
 
-Every lane: `--rig --max-speed 1.0 --rail-limit 0.36`. Balance first (from scratch, `--plan-obs`), then the swing-up
-warm-started from that lane's balance `best.zip`, with the v2j recipe (follow-the-plan reward, hold bonus, 60 %
-plan starts).
+**Why 18 and not 8 (first rig run, 2026-12-04).** The first version (prefix `rig`, about 2 h on the RTX 4060) used
+the 12-03 motor envelope abs(a) <= 8 (1 - (v/1.0)^2) and the weak 12-03 drive. None of the four balance lanes passed
+in 2M steps: every eval episode fell within about 0.45 s (upright about 50 %), with the command pinned at the
+8 m/s^2 limit and chattering 20-46 reversals/s; the swing-ups (about 0.36M steps) never got an arm up. The upright
+LQR shows why: from those starts (each joint +-0.08 rad, arm 3 up to 14 deg) it caught 2 of 24 at 8 m/s^2 in the
+rig simulator, and only 7 of 24 even in the ideal simulator with an 18 m/s^2 clip. With +-0.03 rad starts and an
+18 m/s^2 clip it catches 23 of 24 in the ideal simulator [SIM]. So: the team's 18 m/s^2 rule (PUC decision 0005),
+a drive that can deliver it (the November cart), and balance starts the size of what a swing-up catch hands over.
+The 12-03 envelope and drive are still there for a cart that slips (`--env-a 8 --env-vtop 1.0 --rig-drive weak`).
+
+**Why every lane learns with the clamp on (turbo6, 2026-12-03).** The 4 v2j seeds on the old V2-arms model (ideal sim) all learned the swing-up, first passing evals at 1.6-2.4M steps (`turbo6_s1` solved at 2.4M, 2 h 4 min with 4 lanes on the RTX 4060). But they swing up by banging the cart at whatever limit there is: during the swing the commanded acceleration has a 95th percentile of 15-74 m/s^2 and peaks of 67-195 m/s^2; once up they balance gently (95th percentile 0.1-0.8 m/s^2). Clamped afterwards they fail: with an 18 m/s^2 cap 9 of 16 test episodes held, with 12 m/s^2 7 of 16, with 8 m/s^2 0 of 16 [SIM]. So the limit has to be there while the policy learns.
 
 **Pass test** (balance 3 evals in a row, swing-up 5): all eval episodes held, commanded acceleration at or under
 18 m/s^2, and **at most 10 mm of cart travel lost to slip** in every episode (`--slip-pass-mm`). The eval line in
 console.log adds `rig drive: slip max .. mm (.. slips, .. force-capped frames, .. Pi stalls)`; the lanes table shows
 `slip` (`!` = over 10 mm).
 
-**New swing-up plan** (`model/triple_swingup_plan.json`, made by `python model/make_plan_rig.py`): 5.0 s, track 0.26 m, 0.70 m/s, 6.8 m/s^2, 9.5 N drive force, inside 85 % of the motor envelope and at most 0.45 m/s for the last 1.5 s (the catch). In the rig simulator, everything on, the planned controller (`python plan_expert.py`, gentle rig feedback) catches it 5 of 8 times with 2 mm median slip; the first rig plans, 0.7 m/s at the catch, 0-2 of 8 with 50-260 mm slip [SIM]. Needs `pip install casadi` only to re-make it.
+**Swing-up plan** (`model/triple_swingup_plan.json`, made by `python model/make_plan_rig.py`): 5.0 s, track 0.26 m, 0.70 m/s, 6.8 m/s^2, 9.5 N drive force, at most 0.45 m/s for the last 1.5 s (the catch); planned inside the 12-03 envelope, so far inside 18 m/s^2. Needs `pip install casadi` only to re-make it. The planned controller (`python plan_expert.py`, gentle rig feedback) in the rig simulator, healthy drive, 17.5 clamp: 4 of 8 pass, 1 mm median slip; three of the other four catch it, hold 2.5-3.5 s, then the cart walks into the rail end (one misses the catch). That walk is the +-0.25 deg calibration error: an angle reading off by a fraction of a degree makes a fixed-gain balance controller settle with the cart off centre (median about 0.3 m for these gains, 0.7 m at the 90th percentile). With no calibration error (model spread still on) it passes 7 of 8 [SIM]. So on the rig the angle calibration has to be well under a quarter degree per joint, or the balance needs integral action on the cart position.
 
 **What a rig script needs to run one of these policies** (all in `pendulum_env.py`, copy unchanged):
 `RigObserver` (angles and rates from the joint readings, their ages and the commanded acceleration), the step
 count as x and the commanded speed as x-dot, the 24 inputs in `_obs()`, `timer_speed()` for the Fine timer and
-`envelope_clamp()` for the env, accel and robust lanes. Receiver slots 1, 2, 3 = arm 1, joint 2, joint 3.
+`envelope_clamp()` (17.5 m/s^2, flat) for every lane. Receiver slots 1, 2, 3 = arm 1, joint 2, joint 3.
 
-Single runs: `python train.py --task triple_balance --plan-obs --rig --rig-envelope --max-speed 1.0 --rail-limit 0.36`.
-Rig options: `--rig-world normal|hard`, `--env-a 8`, `--rig-est model|kf|diff`, `--rig-obs-s 20`, `--slip-pass-mm 10`,
+Single runs: `python train.py --task triple_balance --plan-obs --rig --rig-envelope --max-speed 1.0 --rail-limit 0.36 --upright-spread 0.03`.
+Rig options: `--rig-world normal|hard`, `--rig-drive healthy|weak`, `--env-a 17.5`, `--env-vtop 0` (> 0 = speed-derated
+envelope), `--upright-spread 0.03`, `--rig-est model|kf|diff`, `--rig-obs-s 20`, `--slip-pass-mm 10`,
 `--rig-off sensor,slip,latency,spread,stall,timer` (tests only).
+
+## rig (2026-12-03): the first rig version (8 m/s^2 envelope, weak drive)
+
+Same lanes with `--rig-drive weak --env-a 8 --env-vtop 1.0 --upright-spread 0.08` and `--max-accel 8` in the accel
+lane, prefix `rig`. Its result is above ("Why 18"). The 12-03 plan test (plan_expert, rig accel cost 1.0): 5 of 8
+pass in the rig simulator, 2 mm median slip; hard worlds 0 of 8 [SIM].
 
 ## a18 (2026-12-02): four lanes, balance then swing-up, 18 m/s^2 to pass
 
