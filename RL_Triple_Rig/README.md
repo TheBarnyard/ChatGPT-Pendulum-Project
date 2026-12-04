@@ -3,7 +3,66 @@
 MuJoCo + Stable-Baselines3 training for the **triple balance** and **triple swing-up**, from the a18 folder
 (`engt481_rl_triple_a18`). **Rig mode** (2026-12-03) is the simulator rebuilt from 41 min of rig logs
 (2026-12-02/03); four lanes train in it. **2026-12-04: the limit is the team's 18 m/s^2 rule** (Barney: "the max
-acceleration is 18 not 8"), see "Why 18" below.
+acceleration is 18 not 8"), see "Why 18" below. **Copy lanes** (`python lanes4.py --imitate`, runs `rig18i_*`)
+are the backup if RL in rig mode stays slow: they copy the rig controllers into the lane networks in about 30 min.
+
+## rig18i (2026-12-04): copy lanes, the backup if rig-mode RL stays slow
+
+```powershell
+python lanes4.py --imitate                        # copy lanes rig18i_env + rig18i_accel, balance then swing-up (CPU)
+python lanes4.py --imitate --resume               # after Ctrl+C: restarts each lane's unfinished copy phase
+python watch.py --run rig18i_accel_swingup --policy best
+python report.py --prefix rig18i                  # zip of the 4 runs (upload it to Claude)
+```
+
+Each phase **copies** a controller that already works in the rig simulator into the lane's network instead of
+learning from reward (`imitate_rig.py`, DAgger, as `imitate.py` did for the swing-up on 2026-11-15): balance = the
+balance LQR with one more state, the cart position averaged over 4 s; swing-up = the 5.0 s plan + time-varying LQR,
+then that LQR. The copy is tested every round on the eval starts and stops once it passes as many as the teacher
+itself, two rounds in a row. No RL after the copy (see the dead ends).
+
+**Why (cloud tests 2026-12-04, 8 envs, [SIM]).** Rig-mode SAC stalls at 0.4-0.7 s holds after 100-120k steps in
+every variant tried, while the ideal simulator passes at 100k. Switching rig parts off one at a time: drive, slip,
+latency, timer, stalls and model spread together still learn (7 s holds at 120k); the sensing chain is what slows it.
+- **Estimator noise:** RigObserver at s=20 leaves about 0.07 rad/s of rate noise on arm 3, and the RL policies use
+  2-4x the LQR's gains (arm-3 rate gain 120-320 m/s^2 per rad/s), so the noise alone saturates 17.5 m/s^2. At s=5
+  the rate error is 0.011-0.04 rad/s with no bias under model spread. Copy lanes use `--rig-obs-s 5`.
+- **Calibration:** +-0.25 deg angle offsets make any fixed-gain balance settle off centre (joint 3: 0.25 deg ->
+  0.46 m) and walk into the rail. The LQR with the averaged position as a state (Bryson 0.05 m, tau 4 s, command
+  weight 2 m/s^2) passes 19 of 24 instead of 12 of 24. Copy lanes add `--x-lp-obs 4` (that averaged step count / 0.36
+  as the last input).
+- **Dead ends:** fine-tuning an ideal-sim policy in rig mode (collapsed 1.1 -> 0.45 s holds in 20k steps); 8 gradient
+  steps / batch 512; target entropy -2.1; s=5 or the averaged-position input for RL (no speedup by 120k); SAC
+  fine-tuning of a copied balance (return 658 -> 38 within 10k steps, as the copied swing-up did in November); a slow
+  trim of the joint-3 reading (the walk to the rail takes 1-2 s); in 'hard' rig worlds the controllers themselves fail
+  (balance LQR 6 of 24, planned swing-up 2 of 16), so the copy lanes skip `robust` (and `gentle`, whose only
+  difference is its reward).
+
+**Results (cloud, strict test: held, commanded accel <= 18 m/s^2, slip <= 10 mm) [SIM]:**
+
+| | Balance: final check / new starts | Swing-up: final check / new starts |
+|---|---|---|
+| `env` copy (speed command) | 16 of 20 / 19 of 24 | 18 of 20 / 34 of 40 |
+| `accel` copy | 16 of 20 / 18 of 24 | 16 of 20 / 30 of 40 |
+| The controller it copies | LQR + averaged position: 19 of 24 | plan + time-varying LQR, then that LQR: 34 of 40 |
+
+Final check = the 20 eval starts (`imitate_rig.py`'s last step; best.zip was picked on 12 of them, so it flatters);
+new starts = starts never used for copying or picking (seeds 20000+ and 30000+). One cloud run of both lanes on 4 CPU
+cores: about 25 min. The balance copies fail on the same starts as the LQR. **Swing-up catch fix:** with `plan_expert.py`'s time-varying LQR (cart weight 0.25 m) the cart drifted
+0.1-0.25 m off the plan's path during the catch (4-5 s; the plan itself is within 40 mm of the centre there) and
+5 of 16 swing-ups ran into the 0.36 m stop; the copies use a cart weight of 0.10 m (`--plan-cart-m`): 34 of 40 new
+starts instead of 26 of 40 for the controller, cart within 0.17-0.20 m instead of 0.25-0.31 m (median of the
+largest excursion while up). The first copies with 0.25 m passed 7 and 10 of 16 new starts.
+
+**What a Pi script needs to run a copy-lane policy:** as for the RL lanes below (RigObserver, step count as x,
+commanded speed as x-dot, `_obs()`, `timer_speed()`, `envelope_clamp()` 17.5 flat; accel integrates the output),
+plus RigObserver `s=5` and the averaged-position input: every control step `x_lp += (x_steps - x_lp) * min(1, dt / 4)`
+(dt = 0.01 s, longer after a loop stall), input `x_lp / 0.36` last. The env lane has 25 inputs, accel 26.
+
+**The same two changes help the existing LQR scripts directly:** the balance gain with the averaged position,
+`acc = -K [th1 w1 th2 w2 th3 w3 x v x_lp]`, K = [-288.28, -10.24, 821.31, 43.20, -655.61, -77.61, -13.77, -17.35,
+-15.31] (`imitate_rig.lqr_with_xlp`, rig-fitted model; joint angles as in `plan_expert.state()`), and an angle
+calibration well under 0.25 deg per joint.
 
 ## rig18 (2026-12-04): four lanes in rig mode, balance then swing-up, 18 m/s^2
 
