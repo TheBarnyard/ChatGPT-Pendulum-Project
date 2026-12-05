@@ -1,0 +1,102 @@
+{
+ "job": "0008_diag12_hard",
+ "title": "What is left at the 12 m/s^2 clamp + L007 copies in hard rig worlds and with the weak (slipping) drive",
+ "started": "2026-12-05 14:20:43",
+ "time_cap_h": 1.0,
+ "stop_reason": "finished",
+ "exit_code": 0,
+ "post": [],
+ "gpu": {
+  "ram_max": 44.0,
+  "temp_max_c": 42.0,
+  "temp_avg_c": 41.2,
+  "util_avg_pct": 0.0,
+  "mem_max_mib": 1735.0,
+  "samples": 6
+ },
+ "changed_files": [
+  "loop_eval_policy.py",
+  "loop_round8.py",
+  "loop_teacher_search.py"
+ ],
+ "error": null,
+ "next_check_h": 0.25,
+ "runner": "2026-12-05.3",
+ "ended": "2026-12-05 14:26:41",
+ "hours": 0.099,
+ "halt": null,
+ "files": [
+  {
+   "path": "runs/loop_search/balance_diag12.json",
+   "bytes": 20447
+  },
+  {
+   "path": "runs/loop_search/swingup_diag12.json",
+   "bytes": 17721
+  },
+  {
+   "path": "runs/loop_search/eval_L007_accel_balance_hard.json",
+   "bytes": 1853
+  },
+  {
+   "path": "runs/loop_search/eval_L007_accel_swingup_hard.json",
+   "bytes": 1497
+  },
+  {
+   "path": "runs/loop_search/eval_L007_env_balance_hard.json",
+   "bytes": 1850
+  },
+  {
+   "path": "runs/loop_search/eval_L007_env_swingup_hard.json",
+   "bytes": 1469
+  },
+  {
+   "path": "runs/loop_search/eval_L007b_accel_balance_hard.json",
+   "bytes": 1832
+  },
+  {
+   "path": "runs/loop_search/eval_L007b_accel_swingup_hard.json",
+   "bytes": 1511
+  },
+  {
+   "path": "runs/loop_search/eval_L007b_env_balance_hard.json",
+   "bytes": 1831
+  },
+  {
+   "path": "runs/loop_search/eval_L007b_env_swingup_hard.json",
+   "bytes": 1489
+  },
+  {
+   "path": "runs/loop_search/eval_L007_accel_balance_weak.json",
+   "bytes": 1041
+  },
+  {
+   "path": "runs/loop_search/eval_L007_accel_swingup_weak.json",
+   "bytes": 814
+  },
+  {
+   "path": "runs/loop_search/eval_L007_env_balance_weak.json",
+   "bytes": 949
+  },
+  {
+   "path": "runs/loop_search/eval_L007_env_swingup_weak.json",
+   "bytes": 762
+  },
+  {
+   "path": "runs/loop_search/eval_L007b_accel_balance_weak.json",
+   "bytes": 1052
+  },
+  {
+   "path": "runs/loop_search/eval_L007b_accel_swingup_weak.json",
+   "bytes": 831
+  },
+  {
+   "path": "runs/loop_search/eval_L007b_env_balance_weak.json",
+   "bytes": 1017
+  },
+  {
+   "path": "runs/loop_search/eval_L007b_env_swingup_weak.json",
+   "bytes": 803
+  }
+ ]
+}
