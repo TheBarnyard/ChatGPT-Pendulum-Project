@@ -1,0 +1,36 @@
+{
+ "job": "0003_teacher_search",
+ "title": "Teacher search: balance LQR and planned swing-up variants in the rig sim (search + holdout starts)",
+ "started": "2026-12-05 12:12:04",
+ "time_cap_h": 2.0,
+ "stop_reason": "finished",
+ "exit_code": 0,
+ "post": [],
+ "gpu": {
+  "ram_max": 42.0,
+  "temp_max_c": 41.0,
+  "temp_avg_c": 40.7,
+  "util_avg_pct": 0.0,
+  "mem_max_mib": 1730.0,
+  "samples": 6
+ },
+ "changed_files": [
+  "loop_teacher_search.py"
+ ],
+ "error": null,
+ "next_check_h": 1.5,
+ "runner": "2026-12-05.3",
+ "ended": "2026-12-05 12:17:49",
+ "hours": 0.096,
+ "halt": null,
+ "files": [
+  {
+   "path": "runs/loop_search/balance_search.json",
+   "bytes": 40826
+  },
+  {
+   "path": "runs/loop_search/swingup_search.json",
+   "bytes": 19343
+  }
+ ]
+}

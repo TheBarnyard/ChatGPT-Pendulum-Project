@@ -1,0 +1,34 @@
+{
+ "title": "Teacher search: balance LQR and planned swing-up variants in the rig sim (search + holdout starts)",
+ "workspace": "triple_rig",
+ "fresh": false,
+ "seed_runs": [],
+ "delete": [],
+ "time_cap_h": 2.0,
+ "grace_min": 2,
+ "post": [],
+ "post_cap_min": 20,
+ "collect": [
+  "runs/loop_search/*.json"
+ ],
+ "progress_collect": [
+  "runs/loop_search/*.json"
+ ],
+ "progress_min": 30,
+ "next_check_h": 1.5,
+ "notes": "Baseline 0002 reproduced rig18i exactly (balance 16/20, swing-up 19/20 final checks, both lanes) in 10 min, and the copies fail on the same starts as their teachers. So the copies are teacher-limited: this job ranks ~40 balance-teacher variants (LQR command weight, averaged-position weight and time constant, estimator s, Bryson angle/rate/cart weights) and ~20 swing-up variants (time-varying LQR cart and command weights) on 96/64 search starts, then re-tests the top ones on 192/128 holdout starts. Next round copies the winners.",
+ "cmd": [
+  "python",
+  "loop_teacher_search.py",
+  "--task",
+  "both",
+  "--starts",
+  "96",
+  "--holdout",
+  "192",
+  "--top",
+  "6",
+  "--workers",
+  "10"
+ ]
+}
