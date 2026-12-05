@@ -1,9 +1,9 @@
 {
- "time": "2026-12-05 11:56:01",
- "utc": "2026-12-05T16:56:01Z",
+ "time": "2026-12-05 11:56:04",
+ "utc": "2026-12-05T16:56:04Z",
  "runner": "2026-12-05.3",
  "state": "running",
- "current_job": "0001_smoke",
+ "current_job": "0002_baseline",
  "done": [
   "0001_smoke"
  ],
@@ -31,5 +31,7 @@
  "halt": null,
  "queue_commit": "dc795fb124a3c3957b64d2f6de30d372da9b8c9b",
  "python": "3.14.3",
- "last_job_result": "0001_smoke"
+ "current_title": "Baseline inside the loop: rig18i copy lanes (env + accel) on the GPU",
+ "job_started": "2026-12-05 11:56:04",
+ "job_deadline": "2026-12-05 13:56:04"
 }
