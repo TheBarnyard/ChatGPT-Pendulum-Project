@@ -1,0 +1,36 @@
+{
+ "job": "0005_slip_aware",
+ "title": "Slip-aware teachers: jerk limit, speed-dependent clamp, lower clamps; swing-up TV-LQR angle/rate weights",
+ "started": "2026-12-05 12:56:27",
+ "time_cap_h": 1.0,
+ "stop_reason": "finished",
+ "exit_code": 0,
+ "post": [],
+ "gpu": {
+  "ram_max": 43.0,
+  "temp_max_c": 41.0,
+  "temp_avg_c": 41.0,
+  "util_avg_pct": 0.0,
+  "mem_max_mib": 1735.0,
+  "samples": 7
+ },
+ "changed_files": [
+  "loop_teacher_search.py"
+ ],
+ "error": null,
+ "next_check_h": 0.33,
+ "runner": "2026-12-05.3",
+ "ended": "2026-12-05 13:03:13",
+ "hours": 0.113,
+ "halt": null,
+ "files": [
+  {
+   "path": "runs/loop_search/balance_search5.json",
+   "bytes": 29537
+  },
+  {
+   "path": "runs/loop_search/swingup_search5.json",
+   "bytes": 34022
+  }
+ ]
+}
