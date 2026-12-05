@@ -1,6 +1,6 @@
 {
- "time": "2026-12-05 17:04:34",
- "utc": "2026-12-05T22:04:34Z",
+ "time": "2026-12-05 17:20:15",
+ "utc": "2026-12-05T22:20:15Z",
  "runner": "2026-12-05.3",
  "state": "running",
  "current_job": "0014_plan_copy",
@@ -17,10 +17,11 @@
   "0010_videos",
   "0011_weakdrive",
   "0012_ensemble",
-  "0013_rail_margin"
+  "0013_rail_margin",
+  "0014_plan_copy"
  ],
- "jobs_run": 13,
- "hours_run": 2.82,
+ "jobs_run": 14,
+ "hours_run": 3.08,
  "limits": {
   "max_job_hours": 24,
   "max_jobs": 60,
@@ -32,18 +33,16 @@
   "net_max_mb_per_day": 2000
  },
  "gpu": {
-  "temp_c": 42.0,
-  "util_pct": 0.0,
-  "mem_mib": 1736.0
+  "temp_c": 43.0,
+  "util_pct": 4.0,
+  "mem_mib": 1745.0
  },
  "cpu_temp_c": null,
  "ram_pct": 32.0,
- "disk_free_gb": 328.2,
- "net_mb_today": 79.0,
+ "disk_free_gb": 327.9,
+ "net_mb_today": 95.6,
  "halt": null,
  "queue_commit": "dae2958a4ea6734dc1aa61b9ca7ce81a43831714",
  "python": "3.14.3",
- "current_title": "Copy lanes L014 with the new swing-up plan (0.20 m track, catch 0.30 m/s, TV-LQR cart 0.05 m) + videos",
- "job_started": "2026-12-05 17:04:30",
- "job_deadline": "2026-12-05 18:34:30"
+ "last_job_result": "0014_plan_copy"
 }
