@@ -1,6 +1,6 @@
 {
- "time": "2026-12-05 14:54:27",
- "utc": "2026-12-05T19:54:27Z",
+ "time": "2026-12-05 15:12:49",
+ "utc": "2026-12-05T20:12:49Z",
  "runner": "2026-12-05.3",
  "state": "running",
  "current_job": "0011_weakdrive",
@@ -14,10 +14,11 @@
   "0007_envclamp_copy",
   "0008_diag12_hard",
   "0009_sensor_hard",
-  "0010_videos"
+  "0010_videos",
+  "0011_weakdrive"
  ],
- "jobs_run": 10,
- "hours_run": 1.71,
+ "jobs_run": 11,
+ "hours_run": 2.01,
  "limits": {
   "max_job_hours": 24,
   "max_jobs": 60,
@@ -29,18 +30,16 @@
   "net_max_mb_per_day": 2000
  },
  "gpu": {
-  "temp_c": 41.0,
-  "util_pct": 1.0,
-  "mem_mib": 1761.0
+  "temp_c": 42.0,
+  "util_pct": 0.0,
+  "mem_mib": 1737.0
  },
  "cpu_temp_c": null,
  "ram_pct": 32.0,
- "disk_free_gb": 327.6,
- "net_mb_today": 53.6,
+ "disk_free_gb": 328.2,
+ "net_mb_today": 61.8,
  "halt": null,
  "queue_commit": "74f1f25688fe9dfb3aeffff6b86d2f87386aef1e",
  "python": "3.14.3",
- "current_title": "Weak-drive teacher search (fallback if the cart still slips) + L011 copies with a calmer observer",
- "job_started": "2026-12-05 14:54:26",
- "job_deadline": "2026-12-05 16:24:26"
+ "last_job_result": "0011_weakdrive"
 }
