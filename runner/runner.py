@@ -40,7 +40,7 @@ import argparse, base64, fnmatch, glob, gzip, hashlib, json, os, platform, re, s
 import urllib.error, urllib.request
 from pathlib import Path
 
-VERSION = '2026-12-05.1'
+VERSION = '2026-12-05.2'
 HERE = Path(__file__).resolve().parent
 CFG_FILE = HERE / 'trainloop.json'
 STATE_FILE = HERE / 'state.json'
@@ -114,7 +114,7 @@ class GitHub:
         self.bytes = 0                                 # up + down traffic, for the daily network cap
 
     def req(self, method, path, body=None, tries=5, ok404=False):
-        url = path if path.startswith('http') else f'{self.api}/repos/{self.repo}/{path}'
+        url = path if path.startswith('http') else f'{self.api}/repos/{self.repo}' + (f'/{path}' if path else '')
         data = json.dumps(body).encode() if body is not None else None
         for k in range(tries):
             r = urllib.request.Request(url, data=data, method=method)
