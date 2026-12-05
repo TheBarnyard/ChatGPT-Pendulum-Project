@@ -1,0 +1,37 @@
+{
+ "job": "0012_ensemble",
+ "title": "Ensembles of copy policies: 2 new L007-style copy lanes (L012, L013) + mean action of 2/4/5 copies",
+ "started": "2026-12-05 15:38:58",
+ "time_cap_h": 1.5,
+ "stop_reason": null,
+ "exit_code": null,
+ "post": [],
+ "gpu": {
+  "ram_max": 37.0,
+  "temp_max_c": 42.0,
+  "temp_avg_c": 41.7,
+  "util_avg_pct": 0.3,
+  "mem_max_mib": 2031.0,
+  "samples": 20
+ },
+ "changed_files": [
+  "imitate_rig_loop.py",
+  "loop_ensemble_eval.py",
+  "loop_round12.py"
+ ],
+ "error": null,
+ "next_check_h": 0.75,
+ "runner": "2026-12-05.3",
+ "progress_at": "2026-12-05 15:59:05",
+ "hours": 0.335,
+ "files": [
+  {
+   "path": "runs/L012_lanes.json",
+   "bytes": 661
+  },
+  {
+   "path": "runs/L013_lanes.json",
+   "bytes": 537
+  }
+ ]
+}

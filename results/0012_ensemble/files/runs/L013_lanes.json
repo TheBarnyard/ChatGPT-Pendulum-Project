@@ -1,0 +1,27 @@
+{
+ "prefix": "L013",
+ "layout": [
+  "cuda",
+  64,
+  8,
+  4096
+ ],
+ "created": "2026-12-05 15:53",
+ "imitate": true,
+ "lanes": {
+  "env": {
+   "phase": "swingup",
+   "balance": "L013_env_balance",
+   "swingup": "L013_env_swingup",
+   "seed": 1000,
+   "balance_result": "copied: 18/20 final check episodes pass"
+  },
+  "accel": {
+   "phase": "swingup",
+   "balance": "L013_accel_balance",
+   "swingup": "L013_accel_swingup",
+   "seed": 2000,
+   "balance_result": "copied: 18/20 final check episodes pass"
+  }
+ }
+}
