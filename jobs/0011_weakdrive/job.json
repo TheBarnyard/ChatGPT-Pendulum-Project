@@ -1,0 +1,14 @@
+{
+ "title": "Weak-drive teacher search (fallback if the cart still slips) + L011 copies with a calmer observer",
+ "workspace": "triple_rig",
+ "cmd": ["python", "loop_round11.py"],
+ "time_cap_h": 1.5,
+ "grace_min": 3,
+ "post": [["python", "report.py", "--prefix", "L011"]],
+ "post_cap_min": 15,
+ "collect": ["runs/loop_search/*_search11.json", "runs/loop_search/eval_L011*.json", "runs/L011_report_*.zip", "runs/L011_lanes.json", "runs/L011_*/status.json", "runs/L011_*/best.zip"],
+ "progress_collect": ["runs/loop_search/*_search11.json", "runs/L011_lanes.json"],
+ "progress_min": 20,
+ "next_check_h": 0.5,
+ "notes": "0009 at 12 m/s^2: observer s=8 best (balance 88.5 %, swing-up 89.8 % vs 86.5 / 88.3), s=20 worse; the kf estimator is a dead end with these gains (4-8 %); no radio loss / no calibration error each give the swing-up +3 pts (91.4 %), both 93.8 %. In 'hard' worlds sensing (52.6 % balance with it off) and model spread (43 %) dominate. The weak 12-03 drive costs ~25 pts, so this round searches a teacher for it as a fallback, and copies L007 with the calmer observer."
+}
