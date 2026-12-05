@@ -1,0 +1,116 @@
+{
+ "task": "triple_swingup",
+ "algo": "sac",
+ "run": "L002_accel_swingup",
+ "phase": "done",
+ "imitation": true,
+ "steps": 187326,
+ "total_steps": 187326,
+ "elapsed_s": 326.27693247795105,
+ "steps_per_s": 0.0,
+ "pass_streak": 0,
+ "patience": 1,
+ "best_eval_return": 1744.1138685081646,
+ "rounds": [
+  {
+   "round": 0,
+   "data": 36801,
+   "fit_error": 0.0029166084714233875,
+   "passed": 0,
+   "of": 12,
+   "mean_return": 383.29463002522726,
+   "median_hold_s": 0.0,
+   "max_cmd_a": 17.614757344470043,
+   "elapsed_s": 61.98215341567993
+  },
+  {
+   "round": 1,
+   "data": 69886,
+   "fit_error": 0.0018274388276040554,
+   "passed": 3,
+   "of": 12,
+   "mean_return": 763.227549554778,
+   "median_hold_s": 0.19,
+   "max_cmd_a": 17.91449652777778,
+   "elapsed_s": 117.00625944137573
+  },
+  {
+   "round": 2,
+   "data": 107642,
+   "fit_error": 0.0012412815121933818,
+   "passed": 7,
+   "of": 12,
+   "mean_return": 1212.3794109552098,
+   "median_hold_s": 7.82,
+   "max_cmd_a": 17.668189368770758,
+   "elapsed_s": 177.67395520210266
+  },
+  {
+   "round": 3,
+   "data": 147799,
+   "fit_error": 0.0004788950318470597,
+   "passed": 11,
+   "of": 12,
+   "mean_return": 1699.5379241901128,
+   "median_hold_s": 7.92,
+   "max_cmd_a": 16.69067207675754,
+   "elapsed_s": 241.52197885513306
+  },
+  {
+   "round": 4,
+   "data": 187326,
+   "fit_error": 0.0004114131152164191,
+   "passed": 10,
+   "of": 12,
+   "mean_return": 1702.6696741176947,
+   "median_hold_s": 7.96,
+   "max_cmd_a": 17.57605941539365,
+   "elapsed_s": 295.9799656867981
+  }
+ ],
+ "evals": [
+  {
+   "steps": 187326,
+   "elapsed_s": 326.2769184112549,
+   "ep_return": 1744.1138685081646,
+   "upright_frac": 0.6268333333333334,
+   "best_hold_s": 7.522,
+   "ends": [
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "off-plan",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time"
+   ],
+   "max_cmd_a": 16.69067207675754,
+   "accel_ok": true,
+   "passed": false,
+   "best": true,
+   "max_slip_mm": 6.390361558567426,
+   "slip_ok": true
+  }
+ ],
+ "updated": 1796490311.7398334,
+ "pid": 14312,
+ "final": {
+  "episodes": 20,
+  "full_length": 19,
+  "passed": 19,
+  "passes_test": false
+ }
+}

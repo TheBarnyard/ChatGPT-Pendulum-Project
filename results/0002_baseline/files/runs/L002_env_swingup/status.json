@@ -1,0 +1,105 @@
+{
+ "task": "triple_swingup",
+ "algo": "sac",
+ "run": "L002_env_swingup",
+ "phase": "done",
+ "imitation": true,
+ "steps": 88803,
+ "total_steps": 88803,
+ "elapsed_s": 249.2506968975067,
+ "steps_per_s": 0.0,
+ "pass_streak": 0,
+ "patience": 1,
+ "best_eval_return": 1751.306084687993,
+ "rounds": [
+  {
+   "round": 0,
+   "data": 17095,
+   "fit_error": 0.000369990331819281,
+   "passed": 0,
+   "of": 12,
+   "mean_return": 374.12111863668093,
+   "median_hold_s": 0.0,
+   "max_cmd_a": 17.693483586724202,
+   "elapsed_s": 51.875712633132935
+  },
+  {
+   "round": 1,
+   "data": 39566,
+   "fit_error": 0.00016219010285567492,
+   "passed": 0,
+   "of": 12,
+   "mean_return": 360.34947356739167,
+   "median_hold_s": 0.0,
+   "max_cmd_a": 17.837189440993793,
+   "elapsed_s": 97.80618166923523
+  },
+  {
+   "round": 2,
+   "data": 61123,
+   "fit_error": 7.770557567710057e-05,
+   "passed": 10,
+   "of": 12,
+   "mean_return": 1580.3479680886012,
+   "median_hold_s": 7.95,
+   "max_cmd_a": 17.668189368770758,
+   "elapsed_s": 148.8098020553589
+  },
+  {
+   "round": 3,
+   "data": 88803,
+   "fit_error": 5.699776374967769e-05,
+   "passed": 12,
+   "of": 12,
+   "mean_return": 1823.9640215566371,
+   "median_hold_s": 7.97,
+   "max_cmd_a": 15.397494766514901,
+   "elapsed_s": 206.46683740615845
+  }
+ ],
+ "evals": [
+  {
+   "steps": 88803,
+   "elapsed_s": 249.25067973136902,
+   "ep_return": 1751.306084687993,
+   "upright_frac": 0.6312717889908257,
+   "best_hold_s": 7.5655,
+   "ends": [
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "off-plan",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time"
+   ],
+   "max_cmd_a": 17.47365148113052,
+   "accel_ok": true,
+   "passed": false,
+   "best": true,
+   "max_slip_mm": 8.800045959193037,
+   "slip_ok": true
+  }
+ ],
+ "updated": 1796490234.7136266,
+ "pid": 8212,
+ "final": {
+  "episodes": 20,
+  "full_length": 19,
+  "passed": 19,
+  "passes_test": false
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "prefix": "L002",
+ "layout": [
+  "cuda",
+  64,
+  8,
+  4096
+ ],
+ "created": "2026-12-05 11:56",
+ "imitate": true,
+ "lanes": {
+  "env": {
+   "phase": "done",
+   "balance": "L002_env_balance",
+   "swingup": "L002_env_swingup",
+   "seed": 1000,
+   "balance_result": "copied: 16/20 final check episodes pass",
+   "swingup_result": "copied: 19/20 final check episodes pass"
+  },
+  "accel": {
+   "phase": "done",
+   "balance": "L002_accel_balance",
+   "swingup": "L002_accel_swingup",
+   "seed": 2000,
+   "balance_result": "copied: 16/20 final check episodes pass",
+   "swingup_result": "copied: 19/20 final check episodes pass"
+  }
+ }
+}
