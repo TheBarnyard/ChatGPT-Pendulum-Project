@@ -1,6 +1,6 @@
 {
- "time": "2026-12-05 13:15:28",
- "utc": "2026-12-05T18:15:28Z",
+ "time": "2026-12-05 13:34:34",
+ "utc": "2026-12-05T18:34:34Z",
  "runner": "2026-12-05.3",
  "state": "running",
  "current_job": "0006_clamp_copy",
@@ -9,10 +9,11 @@
   "0002_baseline",
   "0003_teacher_search",
   "0004_diag_copy",
-  "0005_slip_aware"
+  "0005_slip_aware",
+  "0006_clamp_copy"
  ],
- "jobs_run": 5,
- "hours_run": 0.69,
+ "jobs_run": 6,
+ "hours_run": 1.0,
  "limits": {
   "max_job_hours": 24,
   "max_jobs": 60,
@@ -24,18 +25,16 @@
   "net_max_mb_per_day": 2000
  },
  "gpu": {
-  "temp_c": 41.0,
+  "temp_c": 42.0,
   "util_pct": 0.0,
-  "mem_mib": 1736.0
+  "mem_mib": 1733.0
  },
  "cpu_temp_c": null,
  "ram_pct": 32.0,
- "disk_free_gb": 327.7,
- "net_mb_today": 16.8,
+ "disk_free_gb": 327.6,
+ "net_mb_today": 25.0,
  "halt": null,
  "queue_commit": "98f70e1ac1c12358dc03fc1d75dd9cdd8e7707c0",
  "python": "3.14.3",
- "current_title": "Copy the 13 m/s^2-clamp teachers (L006) + search clamps 8-13 + test L006 on 192/128 new starts",
- "job_started": "2026-12-05 13:15:26",
- "job_deadline": "2026-12-05 14:45:26"
+ "last_job_result": "0006_clamp_copy"
 }
