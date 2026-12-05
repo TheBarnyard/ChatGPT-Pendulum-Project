@@ -1,0 +1,13 @@
+{
+ "title": "Videos of the best policies: L007 swing-up (env, accel) and balance, same MuJoCo model as the earlier clips",
+ "workspace": "triple_rig",
+ "cmd": ["python", "loop_round10.py"],
+ "time_cap_h": 0.5,
+ "grace_min": 1,
+ "post": [],
+ "collect": ["runs/loop_videos/*.mp4"],
+ "progress_collect": [],
+ "progress_min": 60,
+ "next_check_h": 0.2,
+ "notes": "Barney asked (2026-12-05 14:46 local) for a visual of the best swing-up and balance runs in the MuJoCo model. Renders L007_env_swingup (91.4 % on 128 new starts), L007b_accel_swingup (92.2 %) and L007_env_balance (86.5 % on 192), 3 passing episodes each, like record.py."
+}
