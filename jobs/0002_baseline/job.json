@@ -1,0 +1,14 @@
+{
+ "title": "Baseline inside the loop: rig18i copy lanes (env + accel) on the GPU",
+ "workspace": "triple_rig",
+ "cmd": ["python", "lanes4.py", "--imitate", "--prefix", "L002"],
+ "time_cap_h": 2.0,
+ "grace_min": 3,
+ "post": [["python", "report.py", "--prefix", "L002"]],
+ "post_cap_min": 20,
+ "collect": ["runs/L002_report_*.zip", "runs/L002_lanes.json", "runs/L002_*/status.json", "runs/L002_*/best.zip"],
+ "progress_collect": ["runs/L002_lanes.json", "runs/L002_*/status.json"],
+ "progress_min": 30,
+ "next_check_h": 1,
+ "notes": "Same as Barney's 2026-12-04 desktop rig18i run (balance 16/20, swing-up 19/20 final checks), rerun inside the loop so every later change is compared with a baseline made the same way. About 20-60 min."
+}
