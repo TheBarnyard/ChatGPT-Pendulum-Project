@@ -1,6 +1,6 @@
 {
- "time": "2026-12-05 14:49:00",
- "utc": "2026-12-05T19:49:00Z",
+ "time": "2026-12-05 14:50:20",
+ "utc": "2026-12-05T19:50:20Z",
  "runner": "2026-12-05.3",
  "state": "running",
  "current_job": "0010_videos",
@@ -13,10 +13,11 @@
   "0006_clamp_copy",
   "0007_envclamp_copy",
   "0008_diag12_hard",
-  "0009_sensor_hard"
+  "0009_sensor_hard",
+  "0010_videos"
  ],
- "jobs_run": 9,
- "hours_run": 1.69,
+ "jobs_run": 10,
+ "hours_run": 1.71,
  "limits": {
   "max_job_hours": 24,
   "max_jobs": 60,
@@ -28,18 +29,16 @@
   "net_max_mb_per_day": 2000
  },
  "gpu": {
-  "temp_c": 41.0,
+  "temp_c": 42.0,
   "util_pct": 0.0,
   "mem_mib": 1735.0
  },
  "cpu_temp_c": null,
  "ram_pct": 32.0,
  "disk_free_gb": 327.6,
- "net_mb_today": 41.8,
+ "net_mb_today": 53.5,
  "halt": null,
  "queue_commit": "9695f26a37f22546c7c4b9aef5e845c93538ea55",
  "python": "3.14.3",
- "current_title": "Videos of the best policies: L007 swing-up (env, accel) and balance, same MuJoCo model as the earlier clips",
- "job_started": "2026-12-05 14:49:00",
- "job_deadline": "2026-12-05 15:19:00"
+ "last_job_result": "0010_videos"
 }
