@@ -1,0 +1,37 @@
+{
+ "title": "Copy the 0003 winners (L004) + rig-part diagnosis of the teachers + 192/128-start test of L002 vs L004",
+ "workspace": "triple_rig",
+ "fresh": false,
+ "seed_runs": [],
+ "delete": [],
+ "time_cap_h": 1.5,
+ "grace_min": 3,
+ "post": [
+  [
+   "python",
+   "report.py",
+   "--prefix",
+   "L004"
+  ]
+ ],
+ "post_cap_min": 15,
+ "collect": [
+  "runs/loop_search/*_diag.json",
+  "runs/loop_search/eval_*.json",
+  "runs/L004_report_*.zip",
+  "runs/L004_lanes.json",
+  "runs/L004_*/status.json",
+  "runs/L004_*/best.zip"
+ ],
+ "progress_collect": [
+  "runs/L004_lanes.json",
+  "runs/loop_search/*.json"
+ ],
+ "progress_min": 30,
+ "next_check_h": 0.75,
+ "notes": "0003 (6 min): best balance teacher tau=3 s + command weight 1.5 m/s^2 passed 160/192 holdout starts vs 149/192 for the current one (+5.7 pts); swing-up plan_cart_m 0.07 96/128 vs 92/128 (noise level). 26 holdout balance starts fail in EVERY variant, so linear re-tuning is near its ceiling. This round: (1) copy lanes with the new teachers (L004), (2) switch rig parts off one at a time (sensor, slip, latency, spread, stall, timer) and try a 25 m/s^2 clamp, to see which part causes the remaining failures, (3) test the L002 and L004 copies on the same 192/128 new starts as the teachers.",
+ "cmd": [
+  "python",
+  "loop_round4.py"
+ ]
+}

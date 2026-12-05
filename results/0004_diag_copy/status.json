@@ -1,0 +1,121 @@
+{
+ "job": "0004_diag_copy",
+ "title": "Copy the 0003 winners (L004) + rig-part diagnosis of the teachers + 192/128-start test of L002 vs L004",
+ "started": "2026-12-05 12:22:00",
+ "time_cap_h": 1.5,
+ "stop_reason": "finished",
+ "exit_code": 0,
+ "post": [
+  {
+   "cmd": [
+    "python",
+    "report.py",
+    "--prefix",
+    "L004"
+   ],
+   "exit_code": 0,
+   "stop": "finished"
+  }
+ ],
+ "gpu": {
+  "ram_max": 44.0,
+  "temp_max_c": 42.0,
+  "temp_avg_c": 41.3,
+  "util_avg_pct": 0.4,
+  "mem_max_mib": 2024.0,
+  "samples": 18
+ },
+ "changed_files": [
+  "loop_eval_policy.py",
+  "loop_round4.py",
+  "loop_teacher_search.py"
+ ],
+ "error": null,
+ "next_check_h": 0.75,
+ "runner": "2026-12-05.3",
+ "ended": "2026-12-05 12:40:02",
+ "hours": 0.3,
+ "halt": null,
+ "files": [
+  {
+   "path": "runs/loop_search/balance_diag.json",
+   "bytes": 22426
+  },
+  {
+   "path": "runs/loop_search/swingup_diag.json",
+   "bytes": 20273
+  },
+  {
+   "path": "runs/loop_search/eval_L002_accel_balance.json",
+   "bytes": 561
+  },
+  {
+   "path": "runs/loop_search/eval_L002_accel_swingup.json",
+   "bytes": 561
+  },
+  {
+   "path": "runs/loop_search/eval_L002_env_balance.json",
+   "bytes": 580
+  },
+  {
+   "path": "runs/loop_search/eval_L002_env_swingup.json",
+   "bytes": 574
+  },
+  {
+   "path": "runs/loop_search/eval_L004_accel_balance.json",
+   "bytes": 605
+  },
+  {
+   "path": "runs/loop_search/eval_L004_accel_swingup.json",
+   "bytes": 534
+  },
+  {
+   "path": "runs/loop_search/eval_L004_env_balance.json",
+   "bytes": 579
+  },
+  {
+   "path": "runs/loop_search/eval_L004_env_swingup.json",
+   "bytes": 491
+  },
+  {
+   "path": "runs/L004_report_20261205-1239.zip",
+   "bytes": 10262
+  },
+  {
+   "path": "runs/L004_lanes.json",
+   "bytes": 661
+  },
+  {
+   "path": "runs/L004_accel_balance/status.json",
+   "bytes": 1850
+  },
+  {
+   "path": "runs/L004_accel_swingup/status.json",
+   "bytes": 2372
+  },
+  {
+   "path": "runs/L004_env_balance/status.json",
+   "bytes": 1863
+  },
+  {
+   "path": "runs/L004_env_swingup/status.json",
+   "bytes": 2128
+  },
+  {
+   "path": "runs/L004_accel_balance/best.zip",
+   "bytes": 1493152
+  },
+  {
+   "path": "runs/L004_accel_swingup/best.zip",
+   "bytes": 1493152
+  },
+  {
+   "path": "runs/L004_env_balance/best.zip",
+   "bytes": 1487999
+  },
+  {
+   "path": "runs/L004_env_swingup/best.zip",
+   "bytes": 1487999
+  }
+ ]
+}

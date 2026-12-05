@@ -1,0 +1,94 @@
+{
+ "task": "triple_balance",
+ "algo": "sac",
+ "run": "L004_accel_balance",
+ "phase": "done",
+ "imitation": true,
+ "steps": 97644,
+ "total_steps": 97644,
+ "elapsed_s": 199.07890343666077,
+ "steps_per_s": 0.0,
+ "pass_streak": 0,
+ "patience": 1,
+ "best_eval_return": 785.550036353425,
+ "rounds": [
+  {
+   "round": 0,
+   "data": 28700,
+   "fit_error": 0.0005619044532068074,
+   "passed": 11,
+   "of": 12,
+   "mean_return": 886.8451944439635,
+   "median_hold_s": 10.0,
+   "max_cmd_a": 17.560096752890754,
+   "elapsed_s": 61.980648040771484
+  },
+  {
+   "round": 1,
+   "data": 62509,
+   "fit_error": 5.896888978895731e-05,
+   "passed": 11,
+   "of": 12,
+   "mean_return": 886.665700331312,
+   "median_hold_s": 10.0,
+   "max_cmd_a": 17.560096752890754,
+   "elapsed_s": 120.56556558609009
+  },
+  {
+   "round": 2,
+   "data": 97644,
+   "fit_error": 3.260695666540414e-05,
+   "passed": 11,
+   "of": 12,
+   "mean_return": 886.865567655781,
+   "median_hold_s": 10.0,
+   "max_cmd_a": 17.681166230616796,
+   "elapsed_s": 179.05277228355408
+  }
+ ],
+ "evals": [
+  {
+   "steps": 97644,
+   "elapsed_s": 199.0788915157318,
+   "ep_return": 785.550036353425,
+   "upright_frac": 0.8931909937888198,
+   "best_hold_s": 8.082,
+   "ends": [
+    "fell",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "rail",
+    "time",
+    "time",
+    "fell",
+    "fell",
+    "time"
+   ],
+   "max_cmd_a": 17.681166230616796,
+   "accel_ok": true,
+   "passed": false,
+   "best": true,
+   "max_slip_mm": 123.83107567129836,
+   "slip_ok": false
+  }
+ ],
+ "updated": 1796491527.956644,
+ "pid": 19904,
+ "final": {
+  "episodes": 20,
+  "full_length": 16,
+  "passed": 16,
+  "passes_test": false
+ }
+}

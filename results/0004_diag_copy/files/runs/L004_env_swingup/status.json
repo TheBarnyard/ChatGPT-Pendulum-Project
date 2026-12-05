@@ -1,0 +1,105 @@
+{
+ "task": "triple_swingup",
+ "algo": "sac",
+ "run": "L004_env_swingup",
+ "phase": "done",
+ "imitation": true,
+ "steps": 84955,
+ "total_steps": 84955,
+ "elapsed_s": 267.80129408836365,
+ "steps_per_s": 0.0,
+ "pass_streak": 0,
+ "patience": 1,
+ "best_eval_return": 1617.1849192681732,
+ "rounds": [
+  {
+   "round": 0,
+   "data": 16673,
+   "fit_error": 0.0003914631379302591,
+   "passed": 0,
+   "of": 12,
+   "mean_return": 362.26809861904604,
+   "median_hold_s": 0.0,
+   "max_cmd_a": 17.768147496436203,
+   "elapsed_s": 52.74216556549072
+  },
+  {
+   "round": 1,
+   "data": 33366,
+   "fit_error": 0.00046164615196175873,
+   "passed": 2,
+   "of": 12,
+   "mean_return": 576.9063082340956,
+   "median_hold_s": 0.0,
+   "max_cmd_a": 17.67993683510638,
+   "elapsed_s": 96.71582317352295
+  },
+  {
+   "round": 2,
+   "data": 56818,
+   "fit_error": 0.00012973825505468994,
+   "passed": 11,
+   "of": 12,
+   "mean_return": 1700.5785609875304,
+   "median_hold_s": 7.945,
+   "max_cmd_a": 17.499339070000786,
+   "elapsed_s": 152.99919414520264
+  },
+  {
+   "round": 3,
+   "data": 84955,
+   "fit_error": 6.186041719047353e-05,
+   "passed": 11,
+   "of": 12,
+   "mean_return": 1702.600283775637,
+   "median_hold_s": 7.96,
+   "max_cmd_a": 17.79584551190997,
+   "elapsed_s": 224.82434725761414
+  }
+ ],
+ "evals": [
+  {
+   "steps": 84955,
+   "elapsed_s": 267.80127716064453,
+   "ep_return": 1617.1849192681732,
+   "upright_frac": 0.5811643228437001,
+   "best_hold_s": 6.852500000000001,
+   "ends": [
+    "time",
+    "time",
+    "off-plan",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "off-plan",
+    "time",
+    "time",
+    "time",
+    "time",
+    "rail",
+    "time",
+    "time"
+   ],
+   "max_cmd_a": 17.79584551190997,
+   "accel_ok": true,
+   "passed": false,
+   "best": true,
+   "max_slip_mm": 144.96292972983954,
+   "slip_ok": false
+  }
+ ],
+ "updated": 1796491806.7780151,
+ "pid": 23208,
+ "final": {
+  "episodes": 20,
+  "full_length": 17,
+  "passed": 17,
+  "passes_test": false
+ }
+}
