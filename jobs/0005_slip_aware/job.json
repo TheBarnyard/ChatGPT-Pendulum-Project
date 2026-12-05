@@ -1,0 +1,13 @@
+{
+ "title": "Slip-aware teachers: jerk limit, speed-dependent clamp, lower clamps; swing-up TV-LQR angle/rate weights",
+ "workspace": "triple_rig",
+ "cmd": ["python", "loop_teacher_search.py", "--task", "both", "--grid", "5", "--starts", "128", "--holdout", "256", "--top", "6", "--workers", "10"],
+ "time_cap_h": 1.0,
+ "grace_min": 2,
+ "post": [],
+ "collect": ["runs/loop_search/*_search5.json"],
+ "progress_collect": ["runs/loop_search/*_search5.json"],
+ "progress_min": 20,
+ "next_check_h": 0.33,
+ "notes": "0004 diagnosis (192/128 holdout starts): balance teacher 83 % -> 94 % with drive slip off, 87 % latency off, 90 % sensor off, 99 % all off; a 25 m/s^2 clamp is WORSE (82 %, more slip). Swing-up 75 % -> 95 % with model spread off, 93 % sensor off, 92 % slip off. Copies: balance L002/L004 both ~84 % (copies beat their teachers, maybe because the network smooths the command); swing-up L004 82 % / 80 % vs L002 75 % / 77 %. So this round tries teachers that do not ask the drive for what makes it slip: jerk-limited commands, a clamp that falls with cart speed like the drive force, lower flat clamps; and for the swing-up the TV-LQR angle/rate weights (model spread)."
+}
