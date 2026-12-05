@@ -1,9 +1,9 @@
 {
- "time": "2026-12-05 12:40:20",
- "utc": "2026-12-05T17:40:20Z",
+ "time": "2026-12-05 12:56:27",
+ "utc": "2026-12-05T17:56:27Z",
  "runner": "2026-12-05.3",
  "state": "running",
- "current_job": "0004_diag_copy",
+ "current_job": "0005_slip_aware",
  "done": [
   "0001_smoke",
   "0002_baseline",
@@ -23,16 +23,18 @@
   "net_max_mb_per_day": 2000
  },
  "gpu": {
-  "temp_c": 42.0,
-  "util_pct": 0.0,
-  "mem_mib": 1731.0
+  "temp_c": 41.0,
+  "util_pct": 4.0,
+  "mem_mib": 1735.0
  },
  "cpu_temp_c": null,
  "ram_pct": 32.0,
  "disk_free_gb": 327.7,
- "net_mb_today": 16.5,
+ "net_mb_today": 16.6,
  "halt": null,
- "queue_commit": "e880c94a06bc342b4dc08bbe22b96f349f427392",
+ "queue_commit": "82d6239d84a63db64ebcd277669526f87be55f37",
  "python": "3.14.3",
- "last_job_result": "0004_diag_copy"
+ "current_title": "Slip-aware teachers: jerk limit, speed-dependent clamp, lower clamps; swing-up TV-LQR angle/rate weights",
+ "job_started": "2026-12-05 12:56:27",
+ "job_deadline": "2026-12-05 13:56:27"
 }
