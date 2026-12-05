@@ -1,9 +1,9 @@
 {
- "time": "2026-12-05 12:05:58",
- "utc": "2026-12-05T17:05:58Z",
+ "time": "2026-12-05 12:12:05",
+ "utc": "2026-12-05T17:12:05Z",
  "runner": "2026-12-05.3",
  "state": "running",
- "current_job": "0002_baseline",
+ "current_job": "0003_teacher_search",
  "done": [
   "0001_smoke",
   "0002_baseline"
@@ -21,16 +21,18 @@
   "net_max_mb_per_day": 2000
  },
  "gpu": {
-  "temp_c": 37.0,
-  "util_pct": 0.0,
-  "mem_mib": 1758.0
+  "temp_c": 40.0,
+  "util_pct": 5.0,
+  "mem_mib": 1732.0
  },
  "cpu_temp_c": null,
- "ram_pct": 32.0,
+ "ram_pct": 31.0,
  "disk_free_gb": 327.6,
- "net_mb_today": 8.1,
+ "net_mb_today": 8.2,
  "halt": null,
- "queue_commit": "dc795fb124a3c3957b64d2f6de30d372da9b8c9b",
+ "queue_commit": "3d3126e6191838be34b050f5cca7f316d2c6bd2a",
  "python": "3.14.3",
- "last_job_result": "0002_baseline"
+ "current_title": "Teacher search: balance LQR and planned swing-up variants in the rig sim (search + holdout starts)",
+ "job_started": "2026-12-05 12:12:04",
+ "job_deadline": "2026-12-05 14:12:04"
 }
