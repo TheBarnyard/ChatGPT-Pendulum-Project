@@ -1,6 +1,6 @@
 {
- "time": "2026-12-05 14:20:45",
- "utc": "2026-12-05T19:20:45Z",
+ "time": "2026-12-05 14:26:56",
+ "utc": "2026-12-05T19:26:56Z",
  "runner": "2026-12-05.3",
  "state": "running",
  "current_job": "0008_diag12_hard",
@@ -11,10 +11,11 @@
   "0004_diag_copy",
   "0005_slip_aware",
   "0006_clamp_copy",
-  "0007_envclamp_copy"
+  "0007_envclamp_copy",
+  "0008_diag12_hard"
  ],
- "jobs_run": 7,
- "hours_run": 1.53,
+ "jobs_run": 8,
+ "hours_run": 1.63,
  "limits": {
   "max_job_hours": 24,
   "max_jobs": 60,
@@ -26,18 +27,16 @@
   "net_max_mb_per_day": 2000
  },
  "gpu": {
-  "temp_c": 41.0,
-  "util_pct": 0.0,
-  "mem_mib": 1733.0
+  "temp_c": 42.0,
+  "util_pct": 2.0,
+  "mem_mib": 1734.0
  },
  "cpu_temp_c": null,
  "ram_pct": 32.0,
  "disk_free_gb": 327.6,
- "net_mb_today": 41.4,
+ "net_mb_today": 41.5,
  "halt": null,
  "queue_commit": "1ff2fd0993d0095cd1d1ed396831e19d8614cfa7",
  "python": "3.14.3",
- "current_title": "What is left at the 12 m/s^2 clamp + L007 copies in hard rig worlds and with the weak (slipping) drive",
- "job_started": "2026-12-05 14:20:43",
- "job_deadline": "2026-12-05 15:20:43"
+ "last_job_result": "0008_diag12_hard"
 }
