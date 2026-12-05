@@ -1,6 +1,6 @@
 {
- "time": "2026-12-05 13:42:42",
- "utc": "2026-12-05T18:42:42Z",
+ "time": "2026-12-05 14:14:38",
+ "utc": "2026-12-05T19:14:38Z",
  "runner": "2026-12-05.3",
  "state": "running",
  "current_job": "0007_envclamp_copy",
@@ -10,10 +10,11 @@
   "0003_teacher_search",
   "0004_diag_copy",
   "0005_slip_aware",
-  "0006_clamp_copy"
+  "0006_clamp_copy",
+  "0007_envclamp_copy"
  ],
- "jobs_run": 6,
- "hours_run": 1.0,
+ "jobs_run": 7,
+ "hours_run": 1.53,
  "limits": {
   "max_job_hours": 24,
   "max_jobs": 60,
@@ -27,16 +28,14 @@
  "gpu": {
   "temp_c": 41.0,
   "util_pct": 0.0,
-  "mem_mib": 1735.0
+  "mem_mib": 1736.0
  },
  "cpu_temp_c": null,
  "ram_pct": 32.0,
  "disk_free_gb": 327.6,
- "net_mb_today": 25.1,
+ "net_mb_today": 41.3,
  "halt": null,
  "queue_commit": "cfc81edc804bde85719166c90ad8c3880b71e09f",
  "python": "3.14.3",
- "current_title": "Copy lanes with a 12 m/s^2 clamp in the environment (L007, L007b longer DAgger) + 192/128-start tests",
- "job_started": "2026-12-05 13:42:40",
- "job_deadline": "2026-12-05 15:12:40"
+ "last_job_result": "0007_envclamp_copy"
 }
