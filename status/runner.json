@@ -1,6 +1,6 @@
 {
- "time": "2026-12-05 15:39:00",
- "utc": "2026-12-05T20:39:00Z",
+ "time": "2026-12-05 16:19:13",
+ "utc": "2026-12-05T21:19:13Z",
  "runner": "2026-12-05.3",
  "state": "running",
  "current_job": "0012_ensemble",
@@ -15,10 +15,11 @@
   "0008_diag12_hard",
   "0009_sensor_hard",
   "0010_videos",
-  "0011_weakdrive"
+  "0011_weakdrive",
+  "0012_ensemble"
  ],
- "jobs_run": 11,
- "hours_run": 2.01,
+ "jobs_run": 12,
+ "hours_run": 2.67,
  "limits": {
   "max_job_hours": 24,
   "max_jobs": 60,
@@ -30,18 +31,16 @@
   "net_max_mb_per_day": 2000
  },
  "gpu": {
-  "temp_c": 41.0,
-  "util_pct": 1.0,
-  "mem_mib": 1764.0
+  "temp_c": 42.0,
+  "util_pct": 0.0,
+  "mem_mib": 1739.0
  },
  "cpu_temp_c": null,
  "ram_pct": 32.0,
  "disk_free_gb": 328.2,
- "net_mb_today": 61.9,
+ "net_mb_today": 78.1,
  "halt": null,
  "queue_commit": "f59559a48b3f6465acb0ad21c0f7241ef947f5cc",
  "python": "3.14.3",
- "current_title": "Ensembles of copy policies: 2 new L007-style copy lanes (L012, L013) + mean action of 2/4/5 copies",
- "job_started": "2026-12-05 15:38:58",
- "job_deadline": "2026-12-05 17:08:58"
+ "last_job_result": "0012_ensemble"
 }
