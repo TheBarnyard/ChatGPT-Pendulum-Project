@@ -1,0 +1,14 @@
+{
+ "title": "Copy lanes L014 with the new swing-up plan (0.20 m track, catch 0.30 m/s, TV-LQR cart 0.05 m) + videos",
+ "workspace": "triple_rig",
+ "cmd": ["python", "loop_round14.py"],
+ "time_cap_h": 1.5,
+ "grace_min": 3,
+ "post": [["python", "report.py", "--prefix", "L014"]],
+ "post_cap_min": 15,
+ "collect": ["runs/loop_search/eval_L014*.json", "runs/loop_search/eval_L007*_384.json", "runs/L014_report_*.zip", "runs/L014_lanes.json", "runs/L014_*/status.json", "runs/L014_*/config.json", "runs/L014_*/best.zip", "runs/loop_videos/L014_*.mp4"],
+ "progress_collect": ["runs/L014_lanes.json", "runs/loop_search/eval_L014*.json"],
+ "progress_min": 20,
+ "next_check_h": 0.6,
+ "notes": "0013 teacher, 384 new starts: plan t20_h_e30 + TV-LQR cart weight 0.05 m 95.1 %, t20_h 94.8 %, t26_h (same 0.26 m track, healthy-drive limits) 93.8 %, current plan 87.5 %; with cart weight 0.07 the new plans give 91.1 %. Balance cart weights: cart_m 0.15 88.7 % vs 87.5 % (noise)."
+}
