@@ -1,12 +1,14 @@
 {
- "time": "2026-12-05 11:54:56",
- "utc": "2026-12-05T16:54:56Z",
+ "time": "2026-12-05 11:56:01",
+ "utc": "2026-12-05T16:56:01Z",
  "runner": "2026-12-05.3",
  "state": "running",
  "current_job": "0001_smoke",
- "done": [],
- "jobs_run": 0,
- "hours_run": 0.0,
+ "done": [
+  "0001_smoke"
+ ],
+ "jobs_run": 1,
+ "hours_run": 0.02,
  "limits": {
   "max_job_hours": 24,
   "max_jobs": 60,
@@ -18,18 +20,16 @@
   "net_max_mb_per_day": 2000
  },
  "gpu": {
-  "temp_c": 40.0,
-  "util_pct": 6.0,
-  "mem_mib": 1812.0
+  "temp_c": 42.0,
+  "util_pct": 0.0,
+  "mem_mib": 1791.0
  },
  "cpu_temp_c": null,
  "ram_pct": 32.0,
  "disk_free_gb": 327.6,
- "net_mb_today": 0.0,
+ "net_mb_today": 0.1,
  "halt": null,
  "queue_commit": "dc795fb124a3c3957b64d2f6de30d372da9b8c9b",
  "python": "3.14.3",
- "current_title": "Smoke test: setup check + 30k-step rig balance on the GPU",
- "job_started": "2026-12-05 11:54:55",
- "job_deadline": "2026-12-05 12:09:55"
+ "last_job_result": "0001_smoke"
 }
