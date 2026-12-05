@@ -1,9 +1,9 @@
 {
- "time": "2026-12-05 17:20:15",
- "utc": "2026-12-05T22:20:15Z",
+ "time": "2026-12-05 17:32:21",
+ "utc": "2026-12-05T22:32:21Z",
  "runner": "2026-12-05.3",
- "state": "running",
- "current_job": "0014_plan_copy",
+ "state": "paused by Claude (control.json)",
+ "current_job": null,
  "done": [
   "0001_smoke",
   "0002_baseline",
@@ -33,16 +33,15 @@
   "net_max_mb_per_day": 2000
  },
  "gpu": {
-  "temp_c": 43.0,
-  "util_pct": 4.0,
-  "mem_mib": 1745.0
+  "temp_c": 42.0,
+  "util_pct": 12.0,
+  "mem_mib": 2204.0
  },
  "cpu_temp_c": null,
- "ram_pct": 32.0,
+ "ram_pct": 33.0,
  "disk_free_gb": 327.9,
- "net_mb_today": 95.6,
+ "net_mb_today": 95.7,
  "halt": null,
- "queue_commit": "dae2958a4ea6734dc1aa61b9ca7ce81a43831714",
- "python": "3.14.3",
- "last_job_result": "0014_plan_copy"
+ "queue_commit": "c501312f3fd9c024bc01009be2758e471c7020e7",
+ "python": "3.14.3"
 }
