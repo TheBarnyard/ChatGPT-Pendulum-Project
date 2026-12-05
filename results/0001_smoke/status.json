@@ -1,0 +1,40 @@
+{
+ "job": "0001_smoke",
+ "title": "Smoke test: setup check + 30k-step rig balance on the GPU",
+ "started": "2026-12-05 11:54:55",
+ "time_cap_h": 0.25,
+ "stop_reason": "finished",
+ "exit_code": 0,
+ "post": [],
+ "gpu": {
+  "ram_max": 33.0,
+  "temp_max_c": 40.0,
+  "temp_avg_c": 40.0,
+  "util_avg_pct": 0.0,
+  "mem_max_mib": 1855.0,
+  "samples": 1
+ },
+ "changed_files": [
+  "loop_smoke.py"
+ ],
+ "error": null,
+ "next_check_h": 1,
+ "runner": "2026-12-05.3",
+ "ended": "2026-12-05 11:55:55",
+ "hours": 0.017,
+ "halt": null,
+ "files": [
+  {
+   "path": "runs/loop_smoke/status.json",
+   "bytes": 7048
+  },
+  {
+   "path": "runs/loop_smoke/config.json",
+   "bytes": 1504
+  },
+  {
+   "path": "runs/loop_smoke/metrics.csv",
+   "bytes": 266
+  }
+ ]
+}

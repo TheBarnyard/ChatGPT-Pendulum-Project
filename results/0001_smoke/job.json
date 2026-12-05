@@ -1,0 +1,26 @@
+{
+ "title": "Smoke test: setup check + 30k-step rig balance on the GPU",
+ "workspace": "triple_rig",
+ "fresh": false,
+ "seed_runs": [],
+ "delete": [],
+ "time_cap_h": 0.25,
+ "grace_min": 2,
+ "post": [],
+ "post_cap_min": 20,
+ "collect": [
+  "runs/loop_smoke/status.json",
+  "runs/loop_smoke/config.json",
+  "runs/loop_smoke/metrics.csv",
+  "runs/loop_smoke/console.log"
+ ],
+ "progress_collect": [],
+ "progress_min": 60,
+ "next_check_h": 1,
+ "notes": "First job of the train loop: proves the PC can pull a job, run it in the work copy, and push results back. Not a real training.",
+ "cmd": [
+  "python",
+  "loop_smoke.py",
+  "30000"
+ ]
+}

@@ -1,0 +1,5 @@
+steps,elapsed_s,eval_return,eval_upright_frac,eval_best_hold_s,train_return,train_upright_frac,video
+64,0.6,35.34,0.5264,0.2,nan,nan,
+10048,11.2,39.42,0.5767,0.24,29.73,0.4213,
+20032,26.2,39.78,0.582,0.25,31.98,0.434,
+30016,41.3,42.41,0.6067,0.27,34.34,0.4472,

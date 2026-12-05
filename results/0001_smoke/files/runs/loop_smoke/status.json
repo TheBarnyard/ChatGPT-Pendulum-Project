@@ -1,0 +1,324 @@
+{
+ "task": "triple_balance",
+ "algo": "sac",
+ "run": "loop_smoke",
+ "phase": "done",
+ "steps": 30016,
+ "total_steps": 30000,
+ "elapsed_s": 41.38574552536011,
+ "steps_per_s": 726.2544939006265,
+ "eta_s": -0.022030844744334598,
+ "eta_likely_s": null,
+ "eta_likely_basis": "no earlier runs",
+ "pass_streak": 0,
+ "patience": 3,
+ "train_return": 34.34022248148709,
+ "train_upright_frac": 0.44723864231376786,
+ "episodes": 820,
+ "best_eval_return": 42.40914155069933,
+ "evals": [
+  {
+   "steps": 64,
+   "elapsed_s": 0.5803608894348145,
+   "ep_return": 35.3372855799102,
+   "upright_frac": 0.5264194742455612,
+   "best_hold_s": 0.20333333333333337,
+   "ep_steps": 38.0,
+   "ends": [
+    "fell",
+    "fell",
+    "fell"
+   ],
+   "max_arm_w": 5.824266657382157,
+   "max_cart_v": 0.08946735145357294,
+   "max_cart_a": 8.381769661655003,
+   "max_cmd_a": 10.752173160206848,
+   "n_over": 0,
+   "max_near_w": 4.543590135093579,
+   "max_loops": 0.13408228895289515,
+   "max_jolts": 0.0,
+   "max_slip_mm": 0.08037176911908361,
+   "slips": 0,
+   "capped_steps": 0,
+   "stalls": 0,
+   "diag": {
+    "seconds": 0.33,
+    "end": "fell",
+    "upright_frac": 0.485,
+    "t_first_upright": 0.0,
+    "score": 30.6,
+    "action_reversals_per_s": 0.0,
+    "action_rms_change": 0.001,
+    "action_saturated_frac": 0.0,
+    "action_dominant_hz": 3.0,
+    "cart_x_range": [
+     -0.013,
+     0.015
+    ],
+    "cart_abs_x_mean": 0.007,
+    "cart_v_max": 0.09,
+    "cart_a_max": 6.2,
+    "jolt_rate_max": 0,
+    "jolt_rate_mean": 0.0,
+    "turns_max": 0.13,
+    "arm_w_max": [
+     5.7,
+     4.5,
+     1.1
+    ],
+    "factor_mean": {
+     "up": 0.954,
+     "centered": 1.0,
+     "calm": 0.971
+    },
+    "factor_mean_while_up": {
+     "centered": 1.0,
+     "calm": 0.996
+    },
+    "upright_angle_rms_deg": [
+     4.44,
+     2.74,
+     1.35
+    ],
+    "flags": [
+     "fell over"
+    ]
+   },
+   "video": null,
+   "best": true,
+   "train_return": null,
+   "accel_ok": true,
+   "slip_ok": true,
+   "passed": false,
+   "streak": 0
+  },
+  {
+   "steps": 10048,
+   "elapsed_s": 11.186290740966797,
+   "ep_return": 39.416553776733736,
+   "upright_frac": 0.5767498456285641,
+   "best_hold_s": 0.24333333333333332,
+   "ep_steps": 42.0,
+   "ends": [
+    "fell",
+    "fell",
+    "fell"
+   ],
+   "max_arm_w": 5.734370388952246,
+   "max_cart_v": 0.08710324565623721,
+   "max_cart_a": 2.753600209675069,
+   "max_cmd_a": 3.5317888551449266,
+   "n_over": 0,
+   "max_near_w": 4.764430376014201,
+   "max_loops": 0.13257012513353536,
+   "max_jolts": 0.0,
+   "max_slip_mm": 0.153185372363114,
+   "slips": 0,
+   "capped_steps": 0,
+   "stalls": 0,
+   "diag": {
+    "seconds": 0.38,
+    "end": "fell",
+    "upright_frac": 0.526,
+    "t_first_upright": 0.0,
+    "score": 35.5,
+    "action_reversals_per_s": 0.0,
+    "action_rms_change": 0.003,
+    "action_saturated_frac": 0.0,
+    "action_dominant_hz": 2.6,
+    "cart_x_range": [
+     -0.013,
+     -0.01
+    ],
+    "cart_abs_x_mean": 0.011,
+    "cart_v_max": 0.05,
+    "cart_a_max": 0.5,
+    "jolt_rate_max": 0,
+    "jolt_rate_mean": 0.0,
+    "turns_max": 0.13,
+    "arm_w_max": [
+     4.3,
+     5.7,
+     1.6
+    ],
+    "factor_mean": {
+     "up": 0.959,
+     "centered": 0.999,
+     "calm": 0.975
+    },
+    "factor_mean_while_up": {
+     "centered": 0.999,
+     "calm": 0.998
+    },
+    "upright_angle_rms_deg": [
+     2.64,
+     3.03,
+     1.83
+    ],
+    "flags": [
+     "fell over"
+    ]
+   },
+   "video": null,
+   "best": true,
+   "train_return": 29.72845194939218,
+   "accel_ok": true,
+   "slip_ok": true,
+   "passed": false,
+   "streak": 0
+  },
+  {
+   "steps": 20032,
+   "elapsed_s": 26.181824684143066,
+   "ep_return": 39.776903837213716,
+   "upright_frac": 0.581973581973582,
+   "best_hold_s": 0.24666666666666667,
+   "ep_steps": 42.333333333333336,
+   "ends": [
+    "fell",
+    "fell",
+    "fell"
+   ],
+   "max_arm_w": 5.657903560376149,
+   "max_cart_v": 0.14710859844893118,
+   "max_cart_a": 2.409288519729425,
+   "max_cmd_a": 3.0900714739093162,
+   "n_over": 0,
+   "max_near_w": 4.658339224630124,
+   "max_loops": 0.13512990330354896,
+   "max_jolts": 0.0,
+   "max_slip_mm": 0.1958393374692799,
+   "slips": 0,
+   "capped_steps": 0,
+   "stalls": 0,
+   "diag": {
+    "seconds": 0.39,
+    "end": "fell",
+    "upright_frac": 0.564,
+    "t_first_upright": 0.0,
+    "score": 36.9,
+    "action_reversals_per_s": 0.0,
+    "action_rms_change": 0.003,
+    "action_saturated_frac": 0.0,
+    "action_dominant_hz": 2.6,
+    "cart_x_range": [
+     -0.02,
+     -0.013
+    ],
+    "cart_abs_x_mean": 0.015,
+    "cart_v_max": 0.04,
+    "cart_a_max": 1.2,
+    "jolt_rate_max": 0,
+    "jolt_rate_mean": 0.0,
+    "turns_max": 0.13,
+    "arm_w_max": [
+     3.9,
+     5.7,
+     1.9
+    ],
+    "factor_mean": {
+     "up": 0.966,
+     "centered": 0.999,
+     "calm": 0.978
+    },
+    "factor_mean_while_up": {
+     "centered": 0.999,
+     "calm": 0.998
+    },
+    "upright_angle_rms_deg": [
+     1.89,
+     3.25,
+     2.18
+    ],
+    "flags": [
+     "fell over"
+    ]
+   },
+   "video": null,
+   "best": true,
+   "train_return": 31.976914206031243,
+   "accel_ok": true,
+   "slip_ok": true,
+   "passed": false,
+   "streak": 0
+  },
+  {
+   "steps": 30016,
+   "elapsed_s": 41.31428813934326,
+   "ep_return": 42.40914155069933,
+   "upright_frac": 0.6067460317460318,
+   "best_hold_s": 0.2733333333333334,
+   "ep_steps": 45.0,
+   "ends": [
+    "fell",
+    "fell",
+    "fell"
+   ],
+   "max_arm_w": 5.719438835808075,
+   "max_cart_v": 0.23145984702464226,
+   "max_cart_a": 5.15687777755444,
+   "max_cmd_a": 5.79257415648103,
+   "n_over": 0,
+   "max_near_w": 4.694533276309171,
+   "max_loops": 0.1336943975242513,
+   "max_jolts": 0.0,
+   "max_slip_mm": 0.24553310387228494,
+   "slips": 0,
+   "capped_steps": 0,
+   "stalls": 0,
+   "diag": {
+    "seconds": 0.42,
+    "end": "fell",
+    "upright_frac": 0.595,
+    "t_first_upright": 0.0,
+    "score": 39.8,
+    "action_reversals_per_s": 0.0,
+    "action_rms_change": 0.012,
+    "action_saturated_frac": 0.0,
+    "action_dominant_hz": 2.4,
+    "cart_x_range": [
+     -0.025,
+     -0.013
+    ],
+    "cart_abs_x_mean": 0.02,
+    "cart_v_max": 0.18,
+    "cart_a_max": 4.9,
+    "jolt_rate_max": 0,
+    "jolt_rate_mean": 0.0,
+    "turns_max": 0.13,
+    "arm_w_max": [
+     4.1,
+     5.5,
+     2.4
+    ],
+    "factor_mean": {
+     "up": 0.968,
+     "centered": 0.998,
+     "calm": 0.979
+    },
+    "factor_mean_while_up": {
+     "centered": 0.998,
+     "calm": 0.998
+    },
+    "upright_angle_rms_deg": [
+     0.59,
+     3.62,
+     2.77
+    ],
+    "flags": [
+     "fell over"
+    ]
+   },
+   "video": null,
+   "best": true,
+   "train_return": 34.34022248148709,
+   "accel_ok": true,
+   "slip_ok": true,
+   "passed": false,
+   "streak": 0
+  }
+ ],
+ "updated": 1796489753.5704827,
+ "pid": 8212,
+ "solved_at": null
+}
