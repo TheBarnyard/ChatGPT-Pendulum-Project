@@ -1,0 +1,24 @@
+{
+ "title": "Split the sensor loss (calibration vs radio), estimator variants, and what breaks the hard rig worlds (12 m/s^2)",
+ "workspace": "triple_rig",
+ "fresh": false,
+ "seed_runs": [],
+ "delete": [],
+ "time_cap_h": 1.0,
+ "grace_min": 2,
+ "post": [],
+ "post_cap_min": 20,
+ "collect": [
+  "runs/loop_search/*_diag9.json"
+ ],
+ "progress_collect": [
+  "runs/loop_search/*_diag9.json"
+ ],
+ "progress_min": 15,
+ "next_check_h": 0.25,
+ "notes": "0008 at the 12 m/s^2 clamp (holdout): balance teacher 86.5 % -> 95.3 % sensor off, 93.8 % latency off, 89.1 % spread off, 97.9 % all off; swing-up 88.3 % -> 99.2 % sensor off, 95.3 % spread off. Harder rigs: 'hard' worlds collapse teacher AND copies (balance ~20 %, swing-up ~8 %); the weak 12-03 drive gives ~60-67 % (8-10 m/s^2 clamps do not help it). So the controller design, not the copying, limits robustness. This round finds which part of 'sensor' matters (calibration offset vs radio loss), tries the kf estimator and other observer levels, and switches parts off inside the hard worlds.",
+ "cmd": [
+  "python",
+  "loop_round9.py"
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "job": "0009_sensor_hard",
+ "title": "Split the sensor loss (calibration vs radio), estimator variants, and what breaks the hard rig worlds (12 m/s^2)",
+ "started": "2026-12-05 14:37:04",
+ "time_cap_h": 1.0,
+ "stop_reason": "finished",
+ "exit_code": 0,
+ "post": [],
+ "gpu": {
+  "ram_max": 43.0,
+  "temp_max_c": 41.0,
+  "temp_avg_c": 41.0,
+  "util_avg_pct": 1.0,
+  "mem_max_mib": 1799.0,
+  "samples": 4
+ },
+ "changed_files": [
+  "loop_round9.py",
+  "loop_teacher_search.py"
+ ],
+ "error": null,
+ "next_check_h": 0.25,
+ "runner": "2026-12-05.3",
+ "ended": "2026-12-05 14:40:48",
+ "hours": 0.062,
+ "halt": null,
+ "files": [
+  {
+   "path": "runs/loop_search/balance_diag9.json",
+   "bytes": 42240
+  },
+  {
+   "path": "runs/loop_search/swingup_diag9.json",
+   "bytes": 34654
+  }
+ ]
+}
