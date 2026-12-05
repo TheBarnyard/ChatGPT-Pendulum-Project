@@ -1,0 +1,13 @@
+{
+ "title": "What is left at the 12 m/s^2 clamp + L007 copies in hard rig worlds and with the weak (slipping) drive",
+ "workspace": "triple_rig",
+ "cmd": ["python", "loop_round8.py"],
+ "time_cap_h": 1.0,
+ "grace_min": 2,
+ "post": [],
+ "collect": ["runs/loop_search/*_diag12.json", "runs/loop_search/eval_L007*_hard.json", "runs/loop_search/eval_L007*_weak.json"],
+ "progress_collect": ["runs/loop_search/*_diag12.json", "runs/loop_search/eval_L007*_hard.json", "runs/loop_search/eval_L007*_weak.json"],
+ "progress_min": 15,
+ "next_check_h": 0.25,
+ "notes": "0007: with the 12 m/s^2 clamp in the environment the copies match their teachers: balance L007 env/accel 86.5/86.5 % (192 new starts; teacher 87.9 %), swing-up L007 env 91.4 %, L007b accel 92.2 % (128; teacher 90.0 %); final checks 18/20 balance, 20/20 swing-up (baseline rig18i 16/20, 19/20); cmd acc p95 12.1 m/s^2, no slip failures. Longer DAgger (L007b) did not help balance. This round measures what is still lost at 12 and how much margin the copies have on harder rigs (open question 32: the real cart may still slip)."
+}
