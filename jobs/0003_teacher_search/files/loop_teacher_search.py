@@ -1,0 +1,203 @@
+"""
+Train loop job 0003 (Claude, 2026-12-05): search the TEACHERS that the copy lanes copy, in the rig simulator.
+
+The copy lanes (lanes4.py --imitate) copy their teacher almost perfectly (baseline job 0002: balance 16/20 and swing-up
+19/20 final checks, failing on the same starts as the teacher), so a better copy needs a better teacher. This script
+runs each teacher variant on many seeded starts in rig mode (strict test: held, commanded accel <= 18 m/s^2, slip
+<= 10 mm), ranks them on a SEARCH set of starts, then re-tests the best few on a separate HOLDOUT set so the winner
+is not just lucky on the search starts.
+
+  python loop_teacher_search.py --task balance --starts 96 --holdout 192 --top 6
+  python loop_teacher_search.py --task swingup --starts 64 --holdout 128 --top 5
+
+Balance teacher = imitate_rig.py's LQR with the averaged cart position (env --x-lp-obs tau, --rig-obs-s s).
+Swing-up teacher = the 5.0 s plan + time-varying LQR (plan_cart_m, plan_accel_cost), then the balance LQR.
+Writes runs/loop_search/<task>_search.json and prints a ranking. Stops early (keeps what it has) near the
+runner's deadline (TRAINLOOP_DEADLINE).
+"""
+import argparse, itertools, json, math, os, sys, time
+from pathlib import Path
+for _v in ('OMP_NUM_THREADS', 'MKL_NUM_THREADS', 'OPENBLAS_NUM_THREADS'):
+    os.environ.setdefault(_v, '1')                      # one thread per worker process
+import numpy as np
+
+ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT))
+OUT = ROOT / 'runs' / 'loop_search'
+STOPF = os.environ.get('TRAINLOOP_STOPFILE')
+RIG = ['--rig', '--rig-drive', 'healthy', '--max-speed', '1.0', '--rail-limit', '0.36', '--upright-spread', '0.03',
+       '--rig-envelope']
+BASE = dict(tau=4.0, obs_s=5.0, accel_cost=2.0, lp_m=0.05, angle_deg=5.0, rate_deg_s=120.0, cart_m=0.25,
+            cart_speed=0.3, plan_cart_m=0.10, plan_accel_cost=None)
+
+
+def grid(task, size):
+    """Variants around the current teacher (BASE): one-at-a-time sweeps plus a few combinations."""
+    if task == 'balance':
+        sweeps = dict(accel_cost=[1.0, 1.5, 3.0, 4.0], lp_m=[0.02, 0.03, 0.08, 0.15], tau=[2.0, 3.0, 6.0, 8.0],
+                      obs_s=[2.0, 3.0, 8.0, 12.0], angle_deg=[2.5, 3.5, 7.0], rate_deg_s=[60.0, 90.0, 180.0],
+                      cart_m=[0.12, 0.18, 0.35], cart_speed=[0.15, 0.5])
+        combos = [dict(accel_cost=a, lp_m=l, tau=t) for a, l, t in itertools.product([1.5, 2.0, 3.0], [0.03, 0.05], [3.0, 6.0])]
+    else:
+        sweeps = dict(plan_cart_m=[0.05, 0.07, 0.14, 0.2], plan_accel_cost=[0.5, 0.7, 1.5, 2.0],
+                      obs_s=[3.0, 8.0], accel_cost=[1.5, 3.0], lp_m=[0.03, 0.08])
+        combos = [dict(plan_cart_m=c, plan_accel_cost=p) for c, p in itertools.product([0.07, 0.10, 0.14], [0.7, 1.5])]
+    out = [dict(BASE)]
+    for k, vals in sweeps.items():
+        for v in vals:
+            out.append(dict(BASE, **{k: v}))
+    for c in combos:
+        out.append(dict(BASE, **c))
+    seen, uniq = set(), []
+    for v in out:
+        key = json.dumps(v, sort_keys=True)
+        if key not in seen:
+            seen.add(key); uniq.append(v)
+    return uniq[:size] if size else uniq
+
+
+def label(v):
+    d = {k: x for k, x in v.items() if BASE.get(k) != x}
+    return 'BASE' if not d else ' '.join(f'{k}={x:g}' if isinstance(x, (int, float)) else f'{k}={x}' for k, x in d.items())
+
+
+_cache = {}
+
+
+def build(task, v):
+    key = (task, json.dumps(v, sort_keys=True))
+    if key in _cache:
+        return _cache[key]
+    from train import build_parser, env_cfg_from_args
+    from pendulum_env import CartPendulumEnv, TASKS
+    from plan_expert import PlanExpert
+    from imitate_rig import lqr_with_xlp
+    tname = 'triple_balance' if task == 'balance' else 'triple_swingup'
+    args = ['--task', tname] + RIG + ['--rig-obs-s', str(v['obs_s']), '--x-lp-obs', str(v['tau'])]
+    args += ['--plan-obs'] if task == 'balance' else ['--reward', 'track']
+    a = build_parser().parse_args(args)
+    cfg = env_cfg_from_args(a)
+    env = CartPendulumEnv(tname, **cfg)
+    if task == 'swingup':
+        ex = PlanExpert(env, cart_m=v['plan_cart_m'], accel_cost=v['plan_accel_cost'])
+    else:
+        ex = PlanExpert(env, accel_cost=v['accel_cost'])
+    K = lqr_with_xlp(ex, v['tau'], v['lp_m'], v['accel_cost'], angle_deg=v['angle_deg'], rate_deg_s=v['rate_deg_s'],
+                     cart_m=v['cart_m'], cart_speed=v['cart_speed'])
+    _cache.clear(); _cache[key] = (env, ex, K, TASKS[tname], cfg)
+    return _cache[key]
+
+
+def episode(job):
+    task, v, seed = job
+    from pendulum_env import wrap
+    from train import accel_ok, slip_ok
+    env, ex, K, T, cfg = build(task, v)
+    swing = task == 'swingup'
+    N = ex.N; amax = env.cfg['max_accel']; ms = env.cfg['max_speed']
+    clip_a = min(17.5, amax) if env.accel_mode else 17.5
+    env.reset(seed=seed, options=dict(start='hanging') if swing else None)
+    done = False
+    while not done:
+        z = ex.state(); k = ex.plan_index() if swing else N
+        if swing and k < N:
+            acc = float(np.clip(ex.a[k] - ex.K[k] @ (z - ex.Z[k]), -clip_a, clip_a))
+        else:
+            z[0:6:2] = wrap(z[0:6:2])
+            acc = float(np.clip(-K @ np.r_[z, env.x_lp if v['tau'] else 0.0], -clip_a, clip_a))
+        act = np.clip(acc / amax, -1, 1) if env.accel_mode else np.clip((z[7] + acc * env.cfg['ctrl_dt']) / ms, -1, 1)
+        _, _, term, trunc, info = env.step(np.array([float(act)])); done = term or trunc
+    ev = dict(max_cmd_a=info.get('max_cmd_a', 0.0))
+    if 'slip_mm' in info: ev['max_slip_mm'] = info['slip_mm']
+    if swing:
+        held = info['best_hold_s'] >= T['seconds'] - T.get('swing_s', 4.0) and info['upright_frac'] >= T.get('pass_up_frac', 0.55)
+    else:
+        held = info['upright_frac'] >= 0.95
+    a_ok = accel_ok(ev, 18.0); s_ok = slip_ok(ev, env.cfg.get('slip_pass_mm'))
+    ok = info['end'] == 'time' and held and a_ok and s_ok
+    why = 'pass' if ok else ('fell' if info['end'] != 'time' or not held else 'accel' if not a_ok else 'slip')
+    return dict(seed=seed, ok=bool(ok), why=why, hold=float(info['best_hold_s']), up=float(info['upright_frac']),
+                cmd_a=float(ev['max_cmd_a']), slip=float(ev.get('max_slip_mm', 0.0)), end=info['end'])
+
+
+def run_set(pool, task, variants, seeds, deadline, tag):
+    jobs = [(task, v, s) for v in variants for s in seeds]
+    res = {i: [] for i in range(len(variants))}
+    t0 = time.time(); n = 0
+    chunk = max(1, len(seeds) // 4)
+    it = pool.imap(episode, jobs, chunksize=chunk) if pool else map(episode, jobs)
+    for j, r in zip(jobs, it):
+        res[variants.index(j[1])].append(r); n += 1
+        if n % max(1, len(jobs) // 20) == 0:
+            print(f'  {tag}: {n}/{len(jobs)} episodes ({(time.time() - t0) / 60:.1f} min)', flush=True)
+        if time.time() > deadline or (STOPF and os.path.exists(STOPF)):
+            print(f'  {tag}: deadline near, stopping with {n}/{len(jobs)} episodes', flush=True)
+            if pool: pool.terminate()
+            break
+    rows = []
+    for i, v in enumerate(variants):
+        rr = res[i]
+        if not rr: continue
+        why = {w: sum(1 for r in rr if r['why'] == w) for w in ('fell', 'accel', 'slip')}
+        rows.append(dict(variant=v, label=label(v), passed=sum(r['ok'] for r in rr), of=len(rr),
+                         rate=sum(r['ok'] for r in rr) / len(rr), fails=why,
+                         hold_med=float(np.median([r['hold'] for r in rr])),
+                         cmd_a_p95=float(np.percentile([r['cmd_a'] for r in rr], 95)),
+                         slip_p95=float(np.percentile([r['slip'] for r in rr], 95)),
+                         failed_seeds=[r['seed'] for r in rr if not r['ok']]))
+    rows.sort(key=lambda r: (-r['rate'], -r['hold_med']))
+    return rows
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument('--task', choices=['balance', 'swingup', 'both'], default='balance')
+    ap.add_argument('--starts', type=int, default=96, help='search starts per variant (seeds 40000+)')
+    ap.add_argument('--holdout', type=int, default=192, help='holdout starts for the top variants (seeds 60000+)')
+    ap.add_argument('--top', type=int, default=6, help='variants re-tested on the holdout (BASE always included)')
+    ap.add_argument('--size', type=int, default=0, help='only the first N variants (tests)')
+    ap.add_argument('--workers', type=int, default=max(1, (os.cpu_count() or 2) - 2))
+    a = ap.parse_args()
+    if a.task == 'both':
+        for t, st, ho, top in (('balance', a.starts, a.holdout, a.top), ('swingup', a.starts * 2 // 3, a.holdout * 2 // 3, a.top - 1)):
+            a2 = argparse.Namespace(**{**vars(a), 'task': t, 'starts': st, 'holdout': ho, 'top': top})
+            search_one(a2)
+        return
+    search_one(a)
+
+
+def search_one(a):
+    deadline = float(os.environ.get('TRAINLOOP_DEADLINE', time.time() + 86400)) - 240
+    OUT.mkdir(parents=True, exist_ok=True)
+    variants = grid(a.task, a.size)
+    print(f'{a.task} teacher search: {len(variants)} variants x {a.starts} starts, then top {a.top} x {a.holdout} '
+          f'holdout starts, {a.workers} workers', flush=True)
+    import multiprocessing as mp
+    pool = mp.Pool(a.workers) if a.workers > 1 else None
+    t0 = time.time()
+    search = run_set(pool, a.task, variants, list(range(40000, 40000 + a.starts)), deadline, 'search')
+    result = dict(task=a.task, base=BASE, starts=a.starts, search=search, holdout=[], elapsed_min=None)
+    print(f'\nSEARCH ({a.starts} starts):', flush=True)
+    for r in search[:15]:
+        print(f"  {r['passed']:3d}/{r['of']:<3d} {100 * r['rate']:5.1f}%  hold med {r['hold_med']:4.1f}s  cmd acc p95 "
+              f"{r['cmd_a_p95']:4.1f}  slip p95 {r['slip_p95']:4.1f}mm  fails {r['fails']}  {r['label']}", flush=True)
+    json.dump(result, open(OUT / f'{a.task}_search.json', 'w'), indent=1)
+    if time.time() < deadline and a.holdout > 0:
+        top = [r['variant'] for r in search[:a.top]]
+        if BASE not in top: top.append(dict(BASE))
+        if pool is None or getattr(pool, '_state', 'RUN') != 'RUN':
+            pool = mp.Pool(a.workers) if a.workers > 1 else None
+        hold = run_set(pool, a.task, top, list(range(60000, 60000 + a.holdout)), deadline, 'holdout')
+        result['holdout'] = hold
+        print(f'\nHOLDOUT ({a.holdout} new starts):', flush=True)
+        for r in hold:
+            print(f"  {r['passed']:3d}/{r['of']:<3d} {100 * r['rate']:5.1f}%  hold med {r['hold_med']:4.1f}s  cmd acc p95 "
+                  f"{r['cmd_a_p95']:4.1f}  slip p95 {r['slip_p95']:4.1f}mm  fails {r['fails']}  {r['label']}", flush=True)
+    result['elapsed_min'] = round((time.time() - t0) / 60, 1)
+    json.dump(result, open(OUT / f'{a.task}_search.json', 'w'), indent=1)
+    if pool: pool.close()
+    print(f'\nwrote runs/loop_search/{a.task}_search.json ({result["elapsed_min"]} min)', flush=True)
+
+
+if __name__ == '__main__':
+    main()
