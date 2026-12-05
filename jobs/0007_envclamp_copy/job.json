@@ -1,0 +1,14 @@
+{
+ "title": "Copy lanes with a 12 m/s^2 clamp in the environment (L007, L007b longer DAgger) + 192/128-start tests",
+ "workspace": "triple_rig",
+ "cmd": ["python", "loop_round7.py"],
+ "time_cap_h": 1.5,
+ "grace_min": 3,
+ "post": [["python", "report.py", "--prefix", "L007"], ["python", "report.py", "--prefix", "L007b"]],
+ "post_cap_min": 15,
+ "collect": ["runs/loop_search/eval_L007*.json", "runs/L007*_report_*.zip", "runs/L007*_lanes.json", "runs/L007*_*/status.json", "runs/L007*_*/best.zip"],
+ "progress_collect": ["runs/L007*_lanes.json", "runs/loop_search/eval_L007*.json"],
+ "progress_min": 20,
+ "next_check_h": 0.6,
+ "notes": "0006: copies L006 (teacher clamp 13) on new starts: balance env/accel 85.4/84.9 % (L004 83.9/83.3), swing-up 82.8/85.9 % (L004 82.0/79.7). But the copies command up to 13.6-16.9 m/s^2 (p95), above their teacher's 13, and stay below the teacher (swing-up teacher 88-90 %). Grid 6: clamp 12 with --x-lp-obs 2 and command weight 1.5 is the best teacher in both tasks (balance 225/256 = 87.9 %, swing-up 153/170 = 90.0 %); lower than 12 gets worse (11: 81 %, 10: 76 %). This round puts the 12 m/s^2 clamp in the environment (--env-a 12), so the copy is held to it too and the Pi runner just uses envelope_clamp with A = 12."
+}
