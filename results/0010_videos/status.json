@@ -1,0 +1,41 @@
+{
+ "job": "0010_videos",
+ "title": "Videos of the best policies: L007 swing-up (env, accel) and balance, same MuJoCo model as the earlier clips",
+ "started": "2026-12-05 14:49:00",
+ "time_cap_h": 0.5,
+ "stop_reason": "finished",
+ "exit_code": 0,
+ "post": [],
+ "gpu": {
+  "ram_max": 41.0,
+  "temp_max_c": 43.0,
+  "temp_avg_c": 42.0,
+  "util_avg_pct": 3.5,
+  "mem_max_mib": 1952.0,
+  "samples": 2
+ },
+ "changed_files": [
+  "loop_render.py",
+  "loop_round10.py"
+ ],
+ "error": null,
+ "next_check_h": 0.2,
+ "runner": "2026-12-05.3",
+ "ended": "2026-12-05 14:50:12",
+ "hours": 0.02,
+ "halt": null,
+ "files": [
+  {
+   "path": "runs/loop_videos/L007_env_balance.mp4",
+   "bytes": 2244658
+  },
+  {
+   "path": "runs/loop_videos/L007_env_swingup.mp4",
+   "bytes": 3250803
+  },
+  {
+   "path": "runs/loop_videos/L007b_accel_swingup.mp4",
+   "bytes": 3217264
+  }
+ ]
+}
