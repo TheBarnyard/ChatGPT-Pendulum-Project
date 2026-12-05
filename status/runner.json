@@ -1,9 +1,9 @@
 {
- "time": "2026-12-05 13:03:19",
- "utc": "2026-12-05T18:03:19Z",
+ "time": "2026-12-05 13:15:28",
+ "utc": "2026-12-05T18:15:28Z",
  "runner": "2026-12-05.3",
  "state": "running",
- "current_job": "0005_slip_aware",
+ "current_job": "0006_clamp_copy",
  "done": [
   "0001_smoke",
   "0002_baseline",
@@ -26,14 +26,16 @@
  "gpu": {
   "temp_c": 41.0,
   "util_pct": 0.0,
-  "mem_mib": 1734.0
+  "mem_mib": 1736.0
  },
  "cpu_temp_c": null,
  "ram_pct": 32.0,
  "disk_free_gb": 327.7,
- "net_mb_today": 16.7,
+ "net_mb_today": 16.8,
  "halt": null,
- "queue_commit": "82d6239d84a63db64ebcd277669526f87be55f37",
+ "queue_commit": "98f70e1ac1c12358dc03fc1d75dd9cdd8e7707c0",
  "python": "3.14.3",
- "last_job_result": "0005_slip_aware"
+ "current_title": "Copy the 13 m/s^2-clamp teachers (L006) + search clamps 8-13 + test L006 on 192/128 new starts",
+ "job_started": "2026-12-05 13:15:26",
+ "job_deadline": "2026-12-05 14:45:26"
 }
