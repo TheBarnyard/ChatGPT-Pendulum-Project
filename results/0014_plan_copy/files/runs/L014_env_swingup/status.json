@@ -1,0 +1,105 @@
+{
+ "task": "triple_swingup",
+ "algo": "sac",
+ "run": "L014_env_swingup",
+ "phase": "solved",
+ "imitation": true,
+ "steps": 101270,
+ "total_steps": 101270,
+ "elapsed_s": 278.7481179237366,
+ "steps_per_s": 0.0,
+ "pass_streak": 1,
+ "patience": 1,
+ "best_eval_return": 1838.2596917855167,
+ "rounds": [
+  {
+   "round": 0,
+   "data": 21234,
+   "fit_error": 0.00035140610998496413,
+   "passed": 0,
+   "of": 12,
+   "mean_return": 384.9154658699924,
+   "median_hold_s": 0.0,
+   "max_cmd_a": 12.495594454887204,
+   "elapsed_s": 45.00376319885254
+  },
+  {
+   "round": 1,
+   "data": 42606,
+   "fit_error": 0.00014547316823154688,
+   "passed": 7,
+   "of": 12,
+   "mean_return": 1214.057494573472,
+   "median_hold_s": 7.965,
+   "max_cmd_a": 12.55755608028335,
+   "elapsed_s": 101.43757581710815
+  },
+  {
+   "round": 2,
+   "data": 72610,
+   "fit_error": 4.744375473819673e-05,
+   "passed": 12,
+   "of": 12,
+   "mean_return": 1837.8391897794165,
+   "median_hold_s": 8.09,
+   "max_cmd_a": 12.097066253232457,
+   "elapsed_s": 168.2506353855133
+  },
+  {
+   "round": 3,
+   "data": 101270,
+   "fit_error": 3.0000723199918866e-05,
+   "passed": 12,
+   "of": 12,
+   "mean_return": 1840.9312954559737,
+   "median_hold_s": 8.085,
+   "max_cmd_a": 12.187950170246198,
+   "elapsed_s": 234.31515645980835
+  }
+ ],
+ "evals": [
+  {
+   "steps": 101270,
+   "elapsed_s": 278.7480523586273,
+   "ep_return": 1838.2596917855167,
+   "upright_frac": 0.6742083333333333,
+   "best_hold_s": 8.090499999999999,
+   "ends": [
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time"
+   ],
+   "max_cmd_a": 12.187950170246198,
+   "accel_ok": true,
+   "passed": true,
+   "best": true,
+   "max_slip_mm": 1.2660623859324094,
+   "slip_ok": true
+  }
+ ],
+ "updated": 1796508770.3212988,
+ "pid": 4748,
+ "final": {
+  "episodes": 20,
+  "full_length": 20,
+  "passed": 20,
+  "passes_test": true
+ }
+}

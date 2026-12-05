@@ -1,0 +1,145 @@
+{
+ "job": "0014_plan_copy",
+ "title": "Copy lanes L014 with the new swing-up plan (0.20 m track, catch 0.30 m/s, TV-LQR cart 0.05 m) + videos",
+ "started": "2026-12-05 17:04:30",
+ "time_cap_h": 1.5,
+ "stop_reason": "finished",
+ "exit_code": 0,
+ "post": [
+  {
+   "cmd": [
+    "python",
+    "report.py",
+    "--prefix",
+    "L014"
+   ],
+   "exit_code": 0,
+   "stop": "finished"
+  }
+ ],
+ "gpu": {
+  "ram_max": 44.0,
+  "temp_max_c": 43.0,
+  "temp_avg_c": 42.0,
+  "util_avg_pct": 0.4,
+  "mem_max_mib": 2034.0,
+  "samples": 16
+ },
+ "changed_files": [
+  "imitate_rig_loop.py",
+  "loop_ensemble_eval.py",
+  "loop_eval_policy.py",
+  "loop_plan.py",
+  "loop_render.py",
+  "loop_round14.py",
+  "loop_teacher_search.py"
+ ],
+ "error": null,
+ "next_check_h": 0.6,
+ "runner": "2026-12-05.3",
+ "ended": "2026-12-05 17:19:54",
+ "hours": 0.256,
+ "halt": null,
+ "files": [
+  {
+   "path": "runs/loop_search/eval_L014_accel_balance.json",
+   "bytes": 544
+  },
+  {
+   "path": "runs/loop_search/eval_L014_accel_swingup.json",
+   "bytes": 564
+  },
+  {
+   "path": "runs/loop_search/eval_L014_accel_swingup_weak.json",
+   "bytes": 1431
+  },
+  {
+   "path": "runs/loop_search/eval_L014_env_balance.json",
+   "bytes": 556
+  },
+  {
+   "path": "runs/loop_search/eval_L014_env_swingup.json",
+   "bytes": 511
+  },
+  {
+   "path": "runs/loop_search/eval_L014_env_swingup_weak.json",
+   "bytes": 1427
+  },
+  {
+   "path": "runs/loop_search/eval_L007_accel_swingup_384.json",
+   "bytes": 755
+  },
+  {
+   "path": "runs/loop_search/eval_L007_env_swingup_384.json",
+   "bytes": 693
+  },
+  {
+   "path": "runs/loop_search/eval_L007b_accel_swingup_384.json",
+   "bytes": 800
+  },
+  {
+   "path": "runs/L014_report_20261205-1719.zip",
+   "bytes": 10515
+  },
+  {
+   "path": "runs/L014_lanes.json",
+   "bytes": 661
+  },
+  {
+   "path": "runs/L014_accel_balance/status.json",
+   "bytes": 1855
+  },
+  {
+   "path": "runs/L014_accel_swingup/status.json",
+   "bytes": 2119
+  },
+  {
+   "path": "runs/L014_env_balance/status.json",
+   "bytes": 1848
+  },
+  {
+   "path": "runs/L014_env_swingup/status.json",
+   "bytes": 2125
+  },
+  {
+   "path": "runs/L014_accel_balance/config.json",
+   "bytes": 2005
+  },
+  {
+   "path": "runs/L014_accel_swingup/config.json",
+   "bytes": 2114
+  },
+  {
+   "path": "runs/L014_env_balance/config.json",
+   "bytes": 1987
+  },
+  {
+   "path": "runs/L014_env_swingup/config.json",
+   "bytes": 2096
+  },
+  {
+   "path": "runs/L014_accel_balance/best.zip",
+   "bytes": 1493152
+  },
+  {
+   "path": "runs/L014_accel_swingup/best.zip",
+   "bytes": 1493152
+  },
+  {
+   "path": "runs/L014_env_balance/best.zip",
+   "bytes": 1487999
+  },
+  {
+   "path": "runs/L014_env_swingup/best.zip",
+   "bytes": 1487999
+  },
+  {
+   "path": "runs/loop_videos/L014_accel_swingup.mp4",
+   "bytes": 3186976
+  },
+  {
+   "path": "runs/loop_videos/L014_env_swingup.mp4",
+   "bytes": 3186793
+  }
+ ]
+}
