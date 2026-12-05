@@ -40,7 +40,7 @@ import argparse, base64, fnmatch, glob, gzip, hashlib, json, os, platform, re, s
 import urllib.error, urllib.request
 from pathlib import Path
 
-VERSION = '2026-12-05.2'
+VERSION = '2026-12-05.3'
 HERE = Path(__file__).resolve().parent
 CFG_FILE = HERE / 'trainloop.json'
 STATE_FILE = HERE / 'state.json'
@@ -135,7 +135,7 @@ class GitHub:
                     return None
                 msg = e.read().decode(errors='replace')[:300]
                 if e.code in (401, 403, 404, 422) and not (e.code == 403 and 'rate limit' in msg.lower()):
-                    raise RuntimeError(f'GitHub {method} {path}: HTTP {e.code} {msg}')
+                    raise RuntimeError(f'GitHub {method} {url}: HTTP {e.code} {msg}')
                 err = f'HTTP {e.code} {msg}'
             except Exception as e:                       # network trouble
                 err = repr(e)
@@ -746,7 +746,9 @@ def setup():
     if not CFG_FILE.exists():
         jsave(CFG_FILE, DEFAULT_CFG); print(f'wrote {CFG_FILE.name} (edit it to change limits or folders)')
     cfg = load_cfg(); ok = True
+    print(f'runner {VERSION}, python {platform.python_version()}')
     gh = GitHub(cfg)
+    print(f"token: {len(gh.token)} characters, starts {gh.token[:11]!r}" if gh.token else 'token: none')
     if not gh.token:
         print(f"!! no token: save it in {HERE / cfg['token_file']} (see the README)"); return
     for name, base in cfg['bases'].items():
