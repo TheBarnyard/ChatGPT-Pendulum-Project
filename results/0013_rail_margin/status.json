@@ -1,0 +1,41 @@
+{
+ "job": "0013_rail_margin",
+ "title": "Rail margin: swing-up plans with less track (0.16-0.26 m, healthy-drive limits) + cart weights, teacher only",
+ "started": "2026-12-05 16:41:21",
+ "time_cap_h": 1.0,
+ "stop_reason": "finished",
+ "exit_code": 0,
+ "post": [],
+ "gpu": {
+  "ram_max": 43.0,
+  "temp_max_c": 42.0,
+  "temp_avg_c": 41.6,
+  "util_avg_pct": 1.2,
+  "mem_max_mib": 1750.0,
+  "samples": 9
+ },
+ "changed_files": [
+  "loop_plans/t16_h.json",
+  "loop_plans/t20_h.json",
+  "loop_plans/t20_h_e30.json",
+  "loop_plans/t26_h.json",
+  "loop_round13.py",
+  "loop_teacher_search.py"
+ ],
+ "error": null,
+ "next_check_h": 0.4,
+ "runner": "2026-12-05.3",
+ "ended": "2026-12-05 16:50:18",
+ "hours": 0.149,
+ "halt": null,
+ "files": [
+  {
+   "path": "runs/loop_search/balance_search13.json",
+   "bytes": 16499
+  },
+  {
+   "path": "runs/loop_search/swingup_search13.json",
+   "bytes": 35093
+  }
+ ]
+}
