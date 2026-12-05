@@ -1,0 +1,50 @@
+{
+ "title": "Ensembles of copy policies: 2 new L007-style copy lanes (L012, L013) + mean action of 2/4/5 copies",
+ "workspace": "triple_rig",
+ "fresh": false,
+ "seed_runs": [],
+ "delete": [],
+ "time_cap_h": 1.5,
+ "grace_min": 3,
+ "post": [
+  [
+   "python",
+   "report.py",
+   "--prefix",
+   "L012"
+  ],
+  [
+   "python",
+   "report.py",
+   "--prefix",
+   "L013"
+  ]
+ ],
+ "post_cap_min": 15,
+ "collect": [
+  "runs/loop_search/ens_*.json",
+  "runs/loop_search/eval_L012*.json",
+  "runs/loop_search/eval_L013*.json",
+  "runs/L012_report_*.zip",
+  "runs/L013_report_*.zip",
+  "runs/L012_lanes.json",
+  "runs/L013_lanes.json",
+  "runs/L012_*/status.json",
+  "runs/L013_*/status.json",
+  "runs/L012_*/best.zip",
+  "runs/L013_*/best.zip"
+ ],
+ "progress_collect": [
+  "runs/loop_search/ens_*.json",
+  "runs/loop_search/eval_L012*.json",
+  "runs/L012_lanes.json",
+  "runs/L013_lanes.json"
+ ],
+ "progress_min": 20,
+ "next_check_h": 0.75,
+ "notes": "0011: weak-drive teachers top out at 64.5 % balance (accel_cost 1 or vfac 0.6) and 61.2 % swing-up (clamp 9 vs 49.4 % at 12): the weak drive cannot give the triple the authority it needs, a hardware fix. L011 (obs s 8) copies: balance 83.3/88.5 %, swing-up 91.4/87.5 % (env/accel) = within noise of L007. Copies fail on different starts (swing-up 26 any / 3 all of 6 copies; balance 36 any / 21 all), so this round tests ensembles.",
+ "cmd": [
+  "python",
+  "loop_round12.py"
+ ]
+}

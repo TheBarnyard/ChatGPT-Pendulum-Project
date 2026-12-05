@@ -1,0 +1,39 @@
+{
+ "name": "k4_env_swingup",
+ "members": [
+  "L007_env_swingup",
+  "L007b_env_swingup",
+  "L012_env_swingup",
+  "L013_env_swingup"
+ ],
+ "how": "mean",
+ "set": {},
+ "passed": 115,
+ "of": 128,
+ "rate": 0.8984375,
+ "fails": {
+  "fell": 13,
+  "accel": 0,
+  "slip": 0
+ },
+ "hold_med": 7.95,
+ "cmd_a_p95": 12.118649738047226,
+ "disagree_p95": 0.005544905364513387,
+ "start_dev_bins": [],
+ "failed_seeds": [
+  60003,
+  60007,
+  60032,
+  60035,
+  60050,
+  60060,
+  60093,
+  60096,
+  60115,
+  60117,
+  60118,
+  60124,
+  60125
+ ],
+ "minutes": 0.6
+}
