@@ -1,0 +1,35 @@
+{
+ "job": "0007_envclamp_copy",
+ "title": "Copy lanes with a 12 m/s^2 clamp in the environment (L007, L007b longer DAgger) + 192/128-start tests",
+ "started": "2026-12-05 13:42:40",
+ "time_cap_h": 1.5,
+ "stop_reason": null,
+ "exit_code": null,
+ "post": [],
+ "gpu": {
+  "ram_max": 39.0,
+  "temp_max_c": 42.0,
+  "temp_avg_c": 41.4,
+  "util_avg_pct": 0.5,
+  "mem_max_mib": 2028.0,
+  "samples": 20
+ },
+ "changed_files": [
+  "loop_round7.py"
+ ],
+ "error": null,
+ "next_check_h": 0.6,
+ "runner": "2026-12-05.3",
+ "progress_at": "2026-12-05 14:02:47",
+ "hours": 0.335,
+ "files": [
+  {
+   "path": "runs/L007_lanes.json",
+   "bytes": 661
+  },
+  {
+   "path": "runs/L007b_lanes.json",
+   "bytes": 542
+  }
+ ]
+}

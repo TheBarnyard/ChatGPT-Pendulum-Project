@@ -1,0 +1,27 @@
+{
+ "prefix": "L007b",
+ "layout": [
+  "cuda",
+  64,
+  8,
+  4096
+ ],
+ "created": "2026-12-05 13:56",
+ "imitate": true,
+ "lanes": {
+  "env": {
+   "phase": "swingup",
+   "balance": "L007b_env_balance",
+   "swingup": "L007b_env_swingup",
+   "seed": 1000,
+   "balance_result": "copied: 18/20 final check episodes pass"
+  },
+  "accel": {
+   "phase": "swingup",
+   "balance": "L007b_accel_balance",
+   "swingup": "L007b_accel_swingup",
+   "seed": 2000,
+   "balance_result": "copied: 18/20 final check episodes pass"
+  }
+ }
+}
