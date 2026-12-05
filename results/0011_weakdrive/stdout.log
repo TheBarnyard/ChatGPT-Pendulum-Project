@@ -1,0 +1,246 @@
+
+[2026-12-05 14:54:30] $ C:\Python314\python.exe -u ~\trainloop\work\triple_rig\loop_round11.py
+
+##### weak-drive teacher search: loop_teacher_search.py --task both --grid 11 --starts 128 --holdout 256 --top 5 --workers 10
+balance teacher search: 15 variants x 128 starts, then top 5 x 256 holdout starts, 10 workers
+  search: 96/1920 episodes (0.2 min)
+  search: 192/1920 episodes (0.2 min)
+  search: 288/1920 episodes (0.2 min)
+  search: 384/1920 episodes (0.3 min)
+  search: 480/1920 episodes (0.4 min)
+  search: 576/1920 episodes (0.4 min)
+  search: 672/1920 episodes (0.5 min)
+  search: 768/1920 episodes (0.5 min)
+  search: 864/1920 episodes (0.5 min)
+  search: 960/1920 episodes (0.6 min)
+  search: 1056/1920 episodes (0.7 min)
+  search: 1152/1920 episodes (0.7 min)
+  search: 1248/1920 episodes (0.8 min)
+  search: 1344/1920 episodes (0.8 min)
+  search: 1440/1920 episodes (0.9 min)
+  search: 1536/1920 episodes (0.9 min)
+  search: 1632/1920 episodes (1.0 min)
+  search: 1728/1920 episodes (1.1 min)
+  search: 1824/1920 episodes (1.1 min)
+  search: 1920/1920 episodes (1.1 min)
+
+SEARCH (128 starts):
+   78/128  60.9%  hold med 10.0s  cmd acc p95  9.3  slip p95 93.8mm  fails {'fell': 50, 'accel': 0, 'slip': 0}  tau=2 accel_cost=1.5 plan_cart_m=0.07 clip=9 env_a=9 drive=weak
+   76/128  59.4%  hold med 10.0s  cmd acc p95 12.3  slip p95 153.0mm  fails {'fell': 52, 'accel': 0, 'slip': 0}  tau=2 accel_cost=1 plan_cart_m=0.07 clip=12 env_a=12 drive=weak
+   76/128  59.4%  hold med 10.0s  cmd acc p95 10.5  slip p95 135.4mm  fails {'fell': 52, 'accel': 0, 'slip': 0}  tau=2 accel_cost=1.5 plan_cart_m=0.07 clip=12 vfac=0.6 env_a=12 drive=weak
+   73/128  57.0%  hold med 10.0s  cmd acc p95 12.3  slip p95 157.8mm  fails {'fell': 55, 'accel': 0, 'slip': 0}  accel_cost=1.5 plan_cart_m=0.07 clip=12 env_a=12 drive=weak
+   73/128  57.0%  hold med 10.0s  cmd acc p95 12.3  slip p95 160.8mm  fails {'fell': 55, 'accel': 0, 'slip': 0}  tau=2 accel_cost=1.5 cart_m=0.15 plan_cart_m=0.07 clip=12 env_a=12 drive=weak
+   73/128  57.0%  hold med  9.9s  cmd acc p95 12.3  slip p95 156.2mm  fails {'fell': 55, 'accel': 0, 'slip': 0}  tau=2 accel_cost=1.5 plan_cart_m=0.07 clip=12 env_a=12 drive=weak
+   73/128  57.0%  hold med  9.9s  cmd acc p95 12.3  slip p95 162.4mm  fails {'fell': 55, 'accel': 0, 'slip': 0}  tau=2 obs_s=8 accel_cost=1.5 plan_cart_m=0.07 clip=12 env_a=12 drive=weak
+   69/128  53.9%  hold med  9.9s  cmd acc p95 12.3  slip p95 156.0mm  fails {'fell': 59, 'accel': 0, 'slip': 0}  tau=2 accel_cost=1.5 plan_cart_m=0.07 clip=12 jerk=600 env_a=12 drive=weak
+   66/128  51.6%  hold med  9.9s  cmd acc p95  7.4  slip p95 41.9mm  fails {'fell': 62, 'accel': 0, 'slip': 0}  tau=2 accel_cost=1.5 plan_cart_m=0.07 clip=7 env_a=7 drive=weak
+   65/128  50.8%  hold med  9.9s  cmd acc p95 12.3  slip p95 155.1mm  fails {'fell': 63, 'accel': 0, 'slip': 0}  tau=2 accel_cost=1.5 lp_m=0.1 plan_cart_m=0.07 clip=12 env_a=12 drive=weak
+   65/128  50.8%  hold med  9.9s  cmd acc p95 12.3  slip p95 167.1mm  fails {'fell': 62, 'accel': 0, 'slip': 1}  tau=1 accel_cost=1.5 plan_cart_m=0.07 clip=12 env_a=12 drive=weak
+   62/128  48.4%  hold med  3.8s  cmd acc p95 12.3  slip p95 161.0mm  fails {'fell': 66, 'accel': 0, 'slip': 0}  tau=2 accel_cost=1.5 lp_m=0.02 plan_cart_m=0.07 clip=12 env_a=12 drive=weak
+   53/128  41.4%  hold med  0.3s  cmd acc p95  6.4  slip p95 29.4mm  fails {'fell': 75, 'accel': 0, 'slip': 0}  tau=2 accel_cost=1.5 plan_cart_m=0.07 clip=6 env_a=6 drive=weak
+   51/128  39.8%  hold med  0.3s  cmd acc p95 12.3  slip p95 162.1mm  fails {'fell': 77, 'accel': 0, 'slip': 0}  tau=2 accel_cost=2.5 plan_cart_m=0.07 clip=12 env_a=12 drive=weak
+   30/128  23.4%  hold med  0.2s  cmd acc p95 12.3  slip p95 174.9mm  fails {'fell': 97, 'accel': 0, 'slip': 1}  tau=2 accel_cost=4 plan_cart_m=0.07 clip=12 env_a=12 drive=weak
+  holdout: 76/1536 episodes (0.4 min)
+  holdout: 152/1536 episodes (0.4 min)
+  holdout: 228/1536 episodes (0.4 min)
+  holdout: 304/1536 episodes (0.4 min)
+  holdout: 380/1536 episodes (0.4 min)
+  holdout: 456/1536 episodes (0.4 min)
+  holdout: 532/1536 episodes (0.4 min)
+  holdout: 608/1536 episodes (0.4 min)
+  holdout: 684/1536 episodes (0.7 min)
+  holdout: 760/1536 episodes (0.8 min)
+  holdout: 836/1536 episodes (0.8 min)
+  holdout: 912/1536 episodes (0.8 min)
+  holdout: 988/1536 episodes (0.8 min)
+  holdout: 1064/1536 episodes (0.8 min)
+  holdout: 1140/1536 episodes (0.8 min)
+  holdout: 1216/1536 episodes (0.8 min)
+  holdout: 1292/1536 episodes (1.1 min)
+  holdout: 1368/1536 episodes (1.1 min)
+  holdout: 1444/1536 episodes (1.1 min)
+  holdout: 1520/1536 episodes (1.1 min)
+
+HOLDOUT (256 new starts):
+  165/256  64.5%  hold med 10.0s  cmd acc p95 12.3  slip p95 149.5mm  fails {'fell': 91, 'accel': 0, 'slip': 0}  tau=2 accel_cost=1 plan_cart_m=0.07 clip=12 env_a=12 drive=weak
+  165/256  64.5%  hold med 10.0s  cmd acc p95 10.5  slip p95 139.4mm  fails {'fell': 91, 'accel': 0, 'slip': 0}  tau=2 accel_cost=1.5 plan_cart_m=0.07 clip=12 vfac=0.6 env_a=12 drive=weak
+  161/256  62.9%  hold med 10.0s  cmd acc p95  9.3  slip p95 98.2mm  fails {'fell': 95, 'accel': 0, 'slip': 0}  tau=2 accel_cost=1.5 plan_cart_m=0.07 clip=9 env_a=9 drive=weak
+  158/256  61.7%  hold med 10.0s  cmd acc p95 12.3  slip p95 151.3mm  fails {'fell': 98, 'accel': 0, 'slip': 0}  accel_cost=1.5 plan_cart_m=0.07 clip=12 env_a=12 drive=weak
+  157/256  61.3%  hold med 10.0s  cmd acc p95 12.3  slip p95 161.0mm  fails {'fell': 99, 'accel': 0, 'slip': 0}  tau=2 accel_cost=1.5 plan_cart_m=0.07 clip=12 env_a=12 drive=weak
+  152/256  59.4%  hold med 10.0s  cmd acc p95 12.3  slip p95 163.9mm  fails {'fell': 104, 'accel': 0, 'slip': 0}  tau=2 accel_cost=1.5 cart_m=0.15 plan_cart_m=0.07 clip=12 env_a=12 drive=weak
+
+wrote runs/loop_search/balance_search11.json (2.3 min)
+swingup teacher search: 18 variants x 85 starts, then top 4 x 170 holdout starts, 10 workers
+  search: 76/1530 episodes (0.2 min)
+  search: 152/1530 episodes (0.3 min)
+  search: 228/1530 episodes (0.4 min)
+  search: 304/1530 episodes (0.4 min)
+  search: 380/1530 episodes (0.4 min)
+  search: 456/1530 episodes (0.5 min)
+  search: 532/1530 episodes (0.6 min)
+  search: 608/1530 episodes (0.6 min)
+  search: 684/1530 episodes (0.7 min)
+  search: 760/1530 episodes (0.7 min)
+  search: 836/1530 episodes (0.7 min)
+  search: 912/1530 episodes (0.9 min)
+  search: 988/1530 episodes (0.9 min)
+  search: 1064/1530 episodes (1.0 min)
+  search: 1140/1530 episodes (1.0 min)
+  search: 1216/1530 episodes (1.0 min)
+  search: 1292/1530 episodes (1.2 min)
+  search: 1368/1530 episodes (1.2 min)
+  search: 1444/1530 episodes (1.2 min)
+  search: 1520/1530 episodes (1.3 min)
+
+SEARCH (85 starts):
+   52/85   61.2%  hold med  7.9s  cmd acc p95  9.3  slip p95 124.9mm  fails {'fell': 32, 'accel': 0, 'slip': 1}  tau=2 accel_cost=1.5 plan_cart_m=0.07 clip=9 env_a=9 drive=weak
+   52/85   61.2%  hold med  7.9s  cmd acc p95  7.3  slip p95 82.9mm  fails {'fell': 33, 'accel': 0, 'slip': 0}  tau=2 accel_cost=1.5 plan_cart_m=0.07 clip=7 env_a=7 drive=weak
+   48/85   56.5%  hold med  7.9s  cmd acc p95  6.4  slip p95 47.4mm  fails {'fell': 37, 'accel': 0, 'slip': 0}  tau=2 accel_cost=1.5 plan_cart_m=0.07 clip=6 env_a=6 drive=weak
+   46/85   54.1%  hold med  7.9s  cmd acc p95 10.5  slip p95 177.1mm  fails {'fell': 38, 'accel': 0, 'slip': 1}  tau=2 accel_cost=1.5 plan_cart_m=0.07 clip=12 vfac=0.6 env_a=12 drive=weak
+   41/85   48.2%  hold med  7.9s  cmd acc p95 12.3  slip p95 252.7mm  fails {'fell': 40, 'accel': 0, 'slip': 4}  tau=2 accel_cost=1.5 plan_cart_m=0.15 clip=12 env_a=12 drive=weak
+   40/85   47.1%  hold med  1.4s  cmd acc p95 12.3  slip p95 196.1mm  fails {'fell': 44, 'accel': 0, 'slip': 1}  tau=2 accel_cost=1.5 plan_cart_m=0.07 clip=12 env_a=12 drive=weak
+   40/85   47.1%  hold med  1.4s  cmd acc p95 12.3  slip p95 196.1mm  fails {'fell': 44, 'accel': 0, 'slip': 1}  tau=1 accel_cost=1.5 plan_cart_m=0.07 clip=12 env_a=12 drive=weak
+   40/85   47.1%  hold med  1.4s  cmd acc p95 12.3  slip p95 196.1mm  fails {'fell': 44, 'accel': 0, 'slip': 1}  tau=2 accel_cost=1.5 cart_m=0.15 plan_cart_m=0.07 clip=12 env_a=12 drive=weak
+   39/85   45.9%  hold med  1.4s  cmd acc p95 12.3  slip p95 201.8mm  fails {'fell': 46, 'accel': 0, 'slip': 0}  tau=2 accel_cost=1.5 plan_cart_m=0.07 clip=12 jerk=600 env_a=12 drive=weak
+   38/85   44.7%  hold med  1.7s  cmd acc p95 12.3  slip p95 196.1mm  fails {'fell': 45, 'accel': 0, 'slip': 2}  accel_cost=1.5 plan_cart_m=0.07 clip=12 env_a=12 drive=weak
+   38/85   44.7%  hold med  1.6s  cmd acc p95 12.3  slip p95 196.1mm  fails {'fell': 45, 'accel': 0, 'slip': 2}  tau=2 accel_cost=1 plan_cart_m=0.07 clip=12 env_a=12 drive=weak
+   38/85   44.7%  hold med  1.4s  cmd acc p95 12.3  slip p95 196.1mm  fails {'fell': 46, 'accel': 0, 'slip': 1}  tau=2 accel_cost=2.5 plan_cart_m=0.07 clip=12 env_a=12 drive=weak
+   37/85   43.5%  hold med  0.0s  cmd acc p95 12.3  slip p95 210.3mm  fails {'fell': 45, 'accel': 0, 'slip': 3}  tau=2 accel_cost=1.5 plan_cart_m=0.05 clip=12 env_a=12 drive=weak
+   36/85   42.4%  hold med  1.7s  cmd acc p95 12.3  slip p95 196.1mm  fails {'fell': 47, 'accel': 0, 'slip': 2}  tau=2 accel_cost=1.5 lp_m=0.1 plan_cart_m=0.07 clip=12 env_a=12 drive=weak
+   36/85   42.4%  hold med  0.0s  cmd acc p95 12.3  slip p95 172.0mm  fails {'fell': 46, 'accel': 0, 'slip': 3}  tau=2 obs_s=8 accel_cost=1.5 plan_cart_m=0.07 clip=12 env_a=12 drive=weak
+  holdout: 42/850 episodes (0.3 min)
+  holdout: 84/850 episodes (0.4 min)
+  holdout: 126/850 episodes (0.4 min)
+  holdout: 168/850 episodes (0.4 min)
+  holdout: 210/850 episodes (0.4 min)
+  holdout: 252/850 episodes (0.4 min)
+  holdout: 294/850 episodes (0.4 min)
+  holdout: 336/850 episodes (0.4 min)
+  holdout: 378/850 episodes (0.4 min)
+  holdout: 420/850 episodes (0.4 min)
+  holdout: 462/850 episodes (0.6 min)
+  holdout: 504/850 episodes (0.7 min)
+  holdout: 546/850 episodes (0.7 min)
+  holdout: 588/850 episodes (0.7 min)
+  holdout: 630/850 episodes (0.7 min)
+  holdout: 672/850 episodes (0.7 min)
+  holdout: 714/850 episodes (0.7 min)
+  holdout: 756/850 episodes (0.7 min)
+  holdout: 798/850 episodes (0.7 min)
+  holdout: 840/850 episodes (0.7 min)
+
+HOLDOUT (170 new starts):
+  104/170  61.2%  hold med  7.9s  cmd acc p95  9.3  slip p95 158.2mm  fails {'fell': 65, 'accel': 0, 'slip': 1}  tau=2 accel_cost=1.5 plan_cart_m=0.07 clip=9 env_a=9 drive=weak
+  104/170  61.2%  hold med  7.9s  cmd acc p95  7.3  slip p95 95.5mm  fails {'fell': 65, 'accel': 0, 'slip': 1}  tau=2 accel_cost=1.5 plan_cart_m=0.07 clip=7 env_a=7 drive=weak
+   99/170  58.2%  hold med  7.9s  cmd acc p95  6.4  slip p95 91.7mm  fails {'fell': 69, 'accel': 0, 'slip': 2}  tau=2 accel_cost=1.5 plan_cart_m=0.07 clip=6 env_a=6 drive=weak
+   92/170  54.1%  hold med  7.9s  cmd acc p95 10.5  slip p95 181.2mm  fails {'fell': 76, 'accel': 0, 'slip': 2}  tau=2 accel_cost=1.5 plan_cart_m=0.07 clip=12 vfac=0.6 env_a=12 drive=weak
+   84/170  49.4%  hold med  7.9s  cmd acc p95 12.3  slip p95 226.2mm  fails {'fell': 83, 'accel': 0, 'slip': 3}  tau=2 accel_cost=1.5 plan_cart_m=0.07 clip=12 env_a=12 drive=weak
+
+wrote runs/loop_search/swingup_search11.json (2.0 min)
+##### weak-drive teacher search: exit 0, 4.3 min
+
+##### copy lanes L011 (obs s 8): lanes4_loop.py --imitate --prefix L011 --x-lp-obs 2 --lqr-accel-cost 1.5 --plan-cart-m 0.07 --teacher-clip 12 --env-a 12 --rig-obs-s 8
+Copy lanes env, accel  (imitate_rig.py on the CPU, 5 threads each)
+  env      started balance  L011_env_balance   (18 m/s^2 clamp (17.5))   log: runs/L011_env_balance/console.log
+  accel    started balance  L011_accel_balance   (policy sets accel, max 17.5)   log: runs/L011_accel_balance/console.log
+Dashboards (one window each):  python dashboard.py --port 8000 --lane env   python dashboard.py --port 8001 --lane accel
+[14:59:18  0.01 h  total 0 st/s]   cmd acc = peak commanded cart accel in the last eval (m/s^2, ! = over 18); slip = most cart travel lost to drive slip in an eval episode (! = over 10 mm)
+  env      balance  copying, round -: -/- test episodes pass, hold med  0.0s, cmd acc max  0.0  (0 min)
+  accel    balance  copying, round -: -/- test episodes pass, hold med  0.0s, cmd acc max  0.0  (0 min)
+[14:59:48  0.02 h  total 0 st/s]   cmd acc = peak commanded cart accel in the last eval (m/s^2, ! = over 18); slip = most cart travel lost to drive slip in an eval episode (! = over 10 mm)
+  env      balance  copying, round 0: 12/12 test episodes pass, hold med 10.0s, cmd acc max 12.0  (1 min)
+  accel    balance  copying, round -: -/- test episodes pass, hold med  0.0s, cmd acc max  0.0  (0 min)
+[15:00:18  0.03 h  total 0 st/s]   cmd acc = peak commanded cart accel in the last eval (m/s^2, ! = over 18); slip = most cart travel lost to drive slip in an eval episode (! = over 10 mm)
+  env      balance  copying, round 0: 12/12 test episodes pass, hold med 10.0s, cmd acc max 12.0  (1 min)
+  accel    balance  copying, round 0: 12/12 test episodes pass, hold med 10.0s, cmd acc max 12.0  (1 min)
+[15:00:48  0.03 h  total 0 st/s]   cmd acc = peak commanded cart accel in the last eval (m/s^2, ! = over 18); slip = most cart travel lost to drive slip in an eval episode (! = over 10 mm)
+  env      balance  copying, round 1: 12/12 test episodes pass, hold med 10.0s, cmd acc max 12.0  (2 min)
+  accel    balance  copying, round 0: 12/12 test episodes pass, hold med 10.0s, cmd acc max 12.0  (1 min)
+[15:01:18  0.04 h  total 0 st/s]   cmd acc = peak commanded cart accel in the last eval (m/s^2, ! = over 18); slip = most cart travel lost to drive slip in an eval episode (! = over 10 mm)
+  env      balance  copying, round 1: 12/12 test episodes pass, hold med 10.0s, cmd acc max 12.0  (2 min)
+  accel    balance  copying, round 1: 12/12 test episodes pass, hold med 10.0s, cmd acc max 12.0  (2 min)
+[15:01:48  0.05 h  total 0 st/s]   cmd acc = peak commanded cart accel in the last eval (m/s^2, ! = over 18); slip = most cart travel lost to drive slip in an eval episode (! = over 10 mm)
+  env      balance  copying, round 2: 12/12 test episodes pass, hold med 10.0s, cmd acc max 12.1  (3 min)
+  accel    balance  copying, round 1: 12/12 test episodes pass, hold med 10.0s, cmd acc max 12.0  (2 min)
+  env: balance copied: 18/20 final check episodes pass; starting its swing-up
+  env      started swingup  L011_env_swingup   (18 m/s^2 clamp (17.5))   log: runs/L011_env_swingup/console.log
+[15:02:18  0.06 h  total 0 st/s]   cmd acc = peak commanded cart accel in the last eval (m/s^2, ! = over 18); slip = most cart travel lost to drive slip in an eval episode (! = over 10 mm)
+  env      swingup            0 st     0 st/s  eval ret     nan  up   0%  hold  0.0s  cmd acc   -   slip   - mm  pass 0/-  best     nan  starting
+  accel    balance  copying, round 2: 12/12 test episodes pass, hold med 10.0s, cmd acc max 12.0  (3 min)
+  accel: balance copied: 18/20 final check episodes pass; starting its swing-up
+  accel    started swingup  L011_accel_swingup   (policy sets accel, max 17.5)   log: runs/L011_accel_swingup/console.log
+[15:02:48  0.07 h  total 0 st/s]   cmd acc = peak commanded cart accel in the last eval (m/s^2, ! = over 18); slip = most cart travel lost to drive slip in an eval episode (! = over 10 mm)
+  env      swingup  copying, round -: -/- test episodes pass, hold med  0.0s, cmd acc max  0.0  (0 min)
+  accel    swingup            0 st     0 st/s  eval ret     nan  up   0%  hold  0.0s  cmd acc   -   slip   - mm  pass 0/-  best     nan  starting
+[15:03:18  0.08 h  total 0 st/s]   cmd acc = peak commanded cart accel in the last eval (m/s^2, ! = over 18); slip = most cart travel lost to drive slip in an eval episode (! = over 10 mm)
+  env      swingup  copying, round 0: 0/12 test episodes pass, hold med  0.0s, cmd acc max 12.3  (1 min)
+  accel    swingup  copying, round -: -/- test episodes pass, hold med  0.0s, cmd acc max  0.0  (0 min)
+[15:03:48  0.08 h  total 0 st/s]   cmd acc = peak commanded cart accel in the last eval (m/s^2, ! = over 18); slip = most cart travel lost to drive slip in an eval episode (! = over 10 mm)
+  env      swingup  copying, round 0: 0/12 test episodes pass, hold med  0.0s, cmd acc max 12.3  (1 min)
+  accel    swingup  copying, round -: -/- test episodes pass, hold med  0.0s, cmd acc max  0.0  (0 min)
+[15:04:18  0.09 h  total 0 st/s]   cmd acc = peak commanded cart accel in the last eval (m/s^2, ! = over 18); slip = most cart travel lost to drive slip in an eval episode (! = over 10 mm)
+  env      swingup  copying, round 1: 0/12 test episodes pass, hold med  0.0s, cmd acc max 12.5  (2 min)
+  accel    swingup  copying, round 0: 0/12 test episodes pass, hold med  0.0s, cmd acc max 12.4  (1 min)
+[15:04:48  0.10 h  total 0 st/s]   cmd acc = peak commanded cart accel in the last eval (m/s^2, ! = over 18); slip = most cart travel lost to drive slip in an eval episode (! = over 10 mm)
+  env      swingup  copying, round 1: 0/12 test episodes pass, hold med  0.0s, cmd acc max 12.5  (2 min)
+  accel    swingup  copying, round 0: 0/12 test episodes pass, hold med  0.0s, cmd acc max 12.4  (1 min)
+[15:05:18  0.11 h  total 0 st/s]   cmd acc = peak commanded cart accel in the last eval (m/s^2, ! = over 18); slip = most cart travel lost to drive slip in an eval episode (! = over 10 mm)
+  env      swingup  copying, round 2: 9/12 test episodes pass, hold med  7.8s, cmd acc max 12.3  (3 min)
+  accel    swingup  copying, round 1: 3/12 test episodes pass, hold med  0.0s, cmd acc max 12.6  (2 min)
+[15:05:48  0.12 h  total 0 st/s]   cmd acc = peak commanded cart accel in the last eval (m/s^2, ! = over 18); slip = most cart travel lost to drive slip in an eval episode (! = over 10 mm)
+  env      swingup  copying, round 2: 9/12 test episodes pass, hold med  7.8s, cmd acc max 12.3  (3 min)
+  accel    swingup  copying, round 1: 3/12 test episodes pass, hold med  0.0s, cmd acc max 12.6  (2 min)
+[15:06:18  0.13 h  total 0 st/s]   cmd acc = peak commanded cart accel in the last eval (m/s^2, ! = over 18); slip = most cart travel lost to drive slip in an eval episode (! = over 10 mm)
+  env      swingup  copying, round 3: 10/12 test episodes pass, hold med  7.9s, cmd acc max 12.2  (4 min)
+  accel    swingup  copying, round 2: 10/12 test episodes pass, hold med  8.0s, cmd acc max 12.3  (3 min)
+[15:06:48  0.13 h  total 0 st/s]   cmd acc = peak commanded cart accel in the last eval (m/s^2, ! = over 18); slip = most cart travel lost to drive slip in an eval episode (! = over 10 mm)
+  env      swingup  copying, round 3: 10/12 test episodes pass, hold med  7.9s, cmd acc max 12.2  (4 min)
+  accel    swingup  copying, round 2: 10/12 test episodes pass, hold med  8.0s, cmd acc max 12.3  (3 min)
+[15:07:18  0.14 h  total 0 st/s]   cmd acc = peak commanded cart accel in the last eval (m/s^2, ! = over 18); slip = most cart travel lost to drive slip in an eval episode (! = over 10 mm)
+  env      swingup  copying, round 4: 12/12 test episodes pass, hold med  8.0s, cmd acc max 12.0  (5 min)
+  accel    swingup  copying, round 2: 10/12 test episodes pass, hold med  8.0s, cmd acc max 12.3  (3 min)
+[15:07:48  0.15 h  total 0 st/s]   cmd acc = peak commanded cart accel in the last eval (m/s^2, ! = over 18); slip = most cart travel lost to drive slip in an eval episode (! = over 10 mm)
+  env      swingup  copying, round 4: 12/12 test episodes pass, hold med  8.0s, cmd acc max 12.0  (5 min)
+  accel    swingup  copying, round 3: 11/12 test episodes pass, hold med  8.0s, cmd acc max 12.1  (5 min)
+[15:08:18  0.16 h  total 0 st/s]   cmd acc = peak commanded cart accel in the last eval (m/s^2, ! = over 18); slip = most cart travel lost to drive slip in an eval episode (! = over 10 mm)
+  env      swingup  copying, round 5: 12/12 test episodes pass, hold med  8.0s, cmd acc max 11.5  (6 min)
+  accel    swingup  copying, round 3: 11/12 test episodes pass, hold med  8.0s, cmd acc max 12.1  (5 min)
+  env: swing-up copied: 20/20 final check episodes pass
+[15:08:48  0.17 h  total 0 st/s]   cmd acc = peak commanded cart accel in the last eval (m/s^2, ! = over 18); slip = most cart travel lost to drive slip in an eval episode (! = over 10 mm)
+  env      swingup      156,178 st     0 st/s  eval ret  1823.1  up  66%  hold  8.0s  cmd acc 12.0  slip    1mm  pass 1/1  best  1823.1  DONE
+  accel    swingup  copying, round 4: 12/12 test episodes pass, hold med  7.9s, cmd acc max 12.0  (6 min)
+[15:09:18  0.18 h  total 0 st/s]   cmd acc = peak commanded cart accel in the last eval (m/s^2, ! = over 18); slip = most cart travel lost to drive slip in an eval episode (! = over 10 mm)
+  env      swingup      156,178 st     0 st/s  eval ret  1823.1  up  66%  hold  8.0s  cmd acc 12.0  slip    1mm  pass 1/1  best  1823.1  DONE
+  accel    swingup  copying, round 4: 12/12 test episodes pass, hold med  7.9s, cmd acc max 12.0  (6 min)
+[15:09:48  0.18 h  total 0 st/s]   cmd acc = peak commanded cart accel in the last eval (m/s^2, ! = over 18); slip = most cart travel lost to drive slip in an eval episode (! = over 10 mm)
+  env      swingup      156,178 st     0 st/s  eval ret  1823.1  up  66%  hold  8.0s  cmd acc 12.0  slip    1mm  pass 1/1  best  1823.1  DONE
+  accel    swingup  copying, round 5: 12/12 test episodes pass, hold med  8.0s, cmd acc max 12.0  (7 min)
+  accel: swing-up copied: 20/20 final check episodes pass
+[15:10:18  0.19 h  total 0 st/s]   cmd acc = peak commanded cart accel in the last eval (m/s^2, ! = over 18); slip = most cart travel lost to drive slip in an eval episode (! = over 10 mm)
+  env      swingup      156,178 st     0 st/s  eval ret  1823.1  up  66%  hold  8.0s  cmd acc 12.0  slip    1mm  pass 1/1  best  1823.1  DONE
+  accel    swingup      248,547 st     0 st/s  eval ret  1822.8  up  66%  hold  8.0s  cmd acc 12.0  slip    1mm  pass 1/1  best  1822.8  DONE
+
+Lanes:
+  env      balance: copied: 18/20 final check episodes pass   swing-up: copied: 20/20 final check episodes pass   -> runs/L011_env_swingup/best.zip
+  accel    balance: copied: 18/20 final check episodes pass   swing-up: copied: 20/20 final check episodes pass   -> runs/L011_accel_swingup/best.zip
+##### copy lanes L011 (obs s 8): exit 0, 11.5 min
+
+##### eval L011 balance: loop_eval_policy.py --runs L011_env_balance,L011_accel_balance --episodes 192 --workers 10
+  L011_env_balance               160/192  83.3%  fails {'fell': 32, 'accel': 0, 'slip': 0}  hold med 10.0s  cmd acc p95 12.2  (0.3 min)
+  L011_accel_balance             170/192  88.5%  fails {'fell': 22, 'accel': 0, 'slip': 0}  hold med 10.0s  cmd acc p95 12.3  (0.3 min)
+##### eval L011 balance: exit 0, 0.6 min
+
+##### eval L011 swing-up: loop_eval_policy.py --runs L011_env_swingup,L011_accel_swingup --episodes 128 --workers 10
+  L011_env_swingup               117/128  91.4%  fails {'fell': 11, 'accel': 0, 'slip': 0}  hold med  8.0s  cmd acc p95 12.1  (0.3 min)
+  L011_accel_swingup             112/128  87.5%  fails {'fell': 16, 'accel': 0, 'slip': 0}  hold med  8.0s  cmd acc p95 12.3  (0.2 min)
+##### eval L011 swing-up: exit 0, 0.6 min
+
+##### eval L011 balance weak: loop_eval_policy.py --runs L011_env_balance,L011_accel_balance --episodes 192 --set rig_drive=weak --tag _weak --workers 10
+  L011_env_balance_weak          120/192  62.5%  fails {'fell': 72, 'accel': 0, 'slip': 0}  hold med 10.0s  cmd acc p95 12.1  (0.3 min)
+  L011_accel_balance_weak        119/192  62.0%  fails {'fell': 73, 'accel': 0, 'slip': 0}  hold med 10.0s  cmd acc p95 12.3  (0.2 min)
+##### eval L011 balance weak: exit 0, 0.5 min
+
+##### eval L011 swing-up weak: loop_eval_policy.py --runs L011_env_swingup,L011_accel_swingup --episodes 128 --set rig_drive=weak --tag _weak --workers 10
+  L011_env_swingup_weak           77/128  60.2%  fails {'fell': 50, 'accel': 0, 'slip': 1}  hold med  7.9s  cmd acc p95 12.3  (0.3 min)
+  L011_accel_swingup_weak         58/128  45.3%  fails {'fell': 69, 'accel': 0, 'slip': 1}  hold med  0.0s  cmd acc p95 12.4  (0.2 min)
+##### eval L011 swing-up weak: exit 0, 0.4 min

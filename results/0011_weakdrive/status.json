@@ -1,0 +1,120 @@
+{
+ "job": "0011_weakdrive",
+ "title": "Weak-drive teacher search (fallback if the cart still slips) + L011 copies with a calmer observer",
+ "started": "2026-12-05 14:54:26",
+ "time_cap_h": 1.5,
+ "stop_reason": "finished",
+ "exit_code": 0,
+ "post": [
+  {
+   "cmd": [
+    "python",
+    "report.py",
+    "--prefix",
+    "L011"
+   ],
+   "exit_code": 0,
+   "stop": "finished"
+  }
+ ],
+ "gpu": {
+  "ram_max": 44.0,
+  "temp_max_c": 43.0,
+  "temp_avg_c": 41.8,
+  "util_avg_pct": 0.2,
+  "mem_max_mib": 2034.0,
+  "samples": 18
+ },
+ "changed_files": [
+  "loop_round11.py",
+  "loop_teacher_search.py"
+ ],
+ "error": null,
+ "next_check_h": 0.5,
+ "runner": "2026-12-05.3",
+ "ended": "2026-12-05 15:12:32",
+ "hours": 0.302,
+ "halt": null,
+ "files": [
+  {
+   "path": "runs/loop_search/balance_search11.json",
+   "bytes": 40873
+  },
+  {
+   "path": "runs/loop_search/swingup_search11.json",
+   "bytes": 38483
+  },
+  {
+   "path": "runs/loop_search/eval_L011_accel_balance.json",
+   "bytes": 505
+  },
+  {
+   "path": "runs/loop_search/eval_L011_accel_balance_weak.json",
+   "bytes": 1041
+  },
+  {
+   "path": "runs/loop_search/eval_L011_accel_swingup.json",
+   "bytes": 432
+  },
+  {
+   "path": "runs/loop_search/eval_L011_accel_swingup_weak.json",
+   "bytes": 999
+  },
+  {
+   "path": "runs/loop_search/eval_L011_env_balance.json",
+   "bytes": 603
+  },
+  {
+   "path": "runs/loop_search/eval_L011_env_balance_weak.json",
+   "bytes": 1016
+  },
+  {
+   "path": "runs/loop_search/eval_L011_env_swingup.json",
+   "bytes": 384
+  },
+  {
+   "path": "runs/loop_search/eval_L011_env_swingup_weak.json",
+   "bytes": 822
+  },
+  {
+   "path": "runs/L011_report_20261205-1512.zip",
+   "bytes": 10693
+  },
+  {
+   "path": "runs/L011_lanes.json",
+   "bytes": 661
+  },
+  {
+   "path": "runs/L011_accel_balance/status.json",
+   "bytes": 1858
+  },
+  {
+   "path": "runs/L011_accel_swingup/status.json",
+   "bytes": 2635
+  },
+  {
+   "path": "runs/L011_env_balance/status.json",
+   "bytes": 1851
+  },
+  {
+   "path": "runs/L011_env_swingup/status.json",
+   "bytes": 2639
+  },
+  {
+   "path": "runs/L011_accel_balance/best.zip",
+   "bytes": 1493152
+  },
+  {
+   "path": "runs/L011_accel_swingup/best.zip",
+   "bytes": 1493152
+  },
+  {
+   "path": "runs/L011_env_balance/best.zip",
+   "bytes": 1487999
+  },
+  {
+   "path": "runs/L011_env_swingup/best.zip",
+   "bytes": 1487999
+  }
+ ]
+}

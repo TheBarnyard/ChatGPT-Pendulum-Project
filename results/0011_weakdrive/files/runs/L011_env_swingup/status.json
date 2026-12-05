@@ -1,0 +1,127 @@
+{
+ "task": "triple_swingup",
+ "algo": "sac",
+ "run": "L011_env_swingup",
+ "phase": "solved",
+ "imitation": true,
+ "steps": 156178,
+ "total_steps": 156178,
+ "elapsed_s": 386.4248971939087,
+ "steps_per_s": 0.0,
+ "pass_streak": 1,
+ "patience": 1,
+ "best_eval_return": 1823.0991806902916,
+ "rounds": [
+  {
+   "round": 0,
+   "data": 18706,
+   "fit_error": 0.0008142890874296427,
+   "passed": 0,
+   "of": 12,
+   "mean_return": 354.63013575517743,
+   "median_hold_s": 0.0,
+   "max_cmd_a": 12.300120899915889,
+   "elapsed_s": 44.429378509521484
+  },
+  {
+   "round": 1,
+   "data": 41204,
+   "fit_error": 0.00021721774828620255,
+   "passed": 0,
+   "of": 12,
+   "mean_return": 384.566631365554,
+   "median_hold_s": 0.0,
+   "max_cmd_a": 12.487059212773232,
+   "elapsed_s": 96.02646517753601
+  },
+  {
+   "round": 2,
+   "data": 68902,
+   "fit_error": 7.99201734480448e-05,
+   "passed": 9,
+   "of": 12,
+   "mean_return": 1458.904579054578,
+   "median_hold_s": 7.815,
+   "max_cmd_a": 12.327384529532981,
+   "elapsed_s": 157.06460404396057
+  },
+  {
+   "round": 3,
+   "data": 98147,
+   "fit_error": 4.592746336129494e-05,
+   "passed": 10,
+   "of": 12,
+   "mean_return": 1588.3390764791468,
+   "median_hold_s": 7.94,
+   "max_cmd_a": 12.175194597069593,
+   "elapsed_s": 220.43342924118042
+  },
+  {
+   "round": 4,
+   "data": 127810,
+   "fit_error": 3.1340801797341555e-05,
+   "passed": 12,
+   "of": 12,
+   "mean_return": 1826.1141248079593,
+   "median_hold_s": 7.955,
+   "max_cmd_a": 11.999132450842456,
+   "elapsed_s": 282.41380977630615
+  },
+  {
+   "round": 5,
+   "data": 156178,
+   "fit_error": 2.8499211111920886e-05,
+   "passed": 12,
+   "of": 12,
+   "mean_return": 1824.9398647769874,
+   "median_hold_s": 7.95,
+   "max_cmd_a": 11.459918886233293,
+   "elapsed_s": 342.3216209411621
+  }
+ ],
+ "evals": [
+  {
+   "steps": 156178,
+   "elapsed_s": 386.42488384246826,
+   "ep_return": 1823.0991806902916,
+   "upright_frac": 0.6625833333333333,
+   "best_hold_s": 7.9510000000000005,
+   "ends": [
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time"
+   ],
+   "max_cmd_a": 12.011175208719852,
+   "accel_ok": true,
+   "passed": true,
+   "best": true,
+   "max_slip_mm": 1.2714360944806324,
+   "slip_ok": true
+  }
+ ],
+ "updated": 1796501326.976871,
+ "pid": 19328,
+ "final": {
+  "episodes": 20,
+  "full_length": 20,
+  "passed": 20,
+  "passes_test": true
+ }
+}
