@@ -1,0 +1,32 @@
+{
+ "time": "2026-12-05 11:54:50",
+ "utc": "2026-12-05T16:54:50Z",
+ "runner": "2026-12-05.3",
+ "state": "idle, waiting for a job",
+ "current_job": null,
+ "done": [],
+ "jobs_run": 0,
+ "hours_run": 0.0,
+ "limits": {
+  "max_job_hours": 24,
+  "max_jobs": 60,
+  "max_total_hours": 500,
+  "gpu_temp_max_c": 85,
+  "cpu_temp_max_c": 95,
+  "ram_max_pct": 95,
+  "disk_min_free_gb": 15,
+  "net_max_mb_per_day": 2000
+ },
+ "gpu": {
+  "temp_c": 40.0,
+  "util_pct": 3.0,
+  "mem_mib": 1802.0
+ },
+ "cpu_temp_c": null,
+ "ram_pct": 32.0,
+ "disk_free_gb": 327.6,
+ "net_mb_today": 0.0,
+ "halt": null,
+ "queue_commit": null,
+ "python": "3.14.3"
+}
