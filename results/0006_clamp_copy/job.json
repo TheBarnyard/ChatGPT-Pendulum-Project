@@ -1,0 +1,37 @@
+{
+ "title": "Copy the 13 m/s^2-clamp teachers (L006) + search clamps 8-13 + test L006 on 192/128 new starts",
+ "workspace": "triple_rig",
+ "fresh": false,
+ "seed_runs": [],
+ "delete": [],
+ "time_cap_h": 1.5,
+ "grace_min": 3,
+ "post": [
+  [
+   "python",
+   "report.py",
+   "--prefix",
+   "L006"
+  ]
+ ],
+ "post_cap_min": 15,
+ "collect": [
+  "runs/loop_search/*_search6.json",
+  "runs/loop_search/eval_L006_*.json",
+  "runs/L006_report_*.zip",
+  "runs/L006_lanes.json",
+  "runs/L006_*/status.json",
+  "runs/L006_*/best.zip"
+ ],
+ "progress_collect": [
+  "runs/L006_lanes.json",
+  "runs/loop_search/*_search6.json"
+ ],
+ "progress_min": 20,
+ "next_check_h": 0.5,
+ "notes": "0005: a LOWER teacher clamp wins clearly. Clamp 13 m/s^2: balance 224/256 (87.5 %) vs 213/256 (83.2 %) at 17.5, swing-up 150/170 (88.2 %) vs 125/170 (73.5 %), slip p95 1.4 mm vs 99 mm. Jerk limits and the speed-dependent clamp help less. 13 was the lowest tried, so this round copies clamp-13 teachers (L006, loop copies lanes4_loop.py + imitate_rig_loop.py with --teacher-clip; originals untouched) and searches 8-13 plus retuning at 12.",
+ "cmd": [
+  "python",
+  "loop_round6.py"
+ ]
+}

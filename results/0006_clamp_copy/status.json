@@ -1,0 +1,106 @@
+{
+ "job": "0006_clamp_copy",
+ "title": "Copy the 13 m/s^2-clamp teachers (L006) + search clamps 8-13 + test L006 on 192/128 new starts",
+ "started": "2026-12-05 13:15:26",
+ "time_cap_h": 1.5,
+ "stop_reason": "finished",
+ "exit_code": 0,
+ "post": [
+  {
+   "cmd": [
+    "python",
+    "report.py",
+    "--prefix",
+    "L006"
+   ],
+   "exit_code": 0,
+   "stop": "finished"
+  }
+ ],
+ "gpu": {
+  "ram_max": 44.0,
+  "temp_max_c": 42.0,
+  "temp_avg_c": 41.6,
+  "util_avg_pct": 0.0,
+  "mem_max_mib": 2025.0,
+  "samples": 19
+ },
+ "changed_files": [
+  "imitate_rig_loop.py",
+  "lanes4_loop.py",
+  "loop_round6.py",
+  "loop_teacher_search.py"
+ ],
+ "error": null,
+ "next_check_h": 0.5,
+ "runner": "2026-12-05.3",
+ "ended": "2026-12-05 13:34:19",
+ "hours": 0.315,
+ "halt": null,
+ "files": [
+  {
+   "path": "runs/loop_search/balance_search6.json",
+   "bytes": 29769
+  },
+  {
+   "path": "runs/loop_search/swingup_search6.json",
+   "bytes": 29215
+  },
+  {
+   "path": "runs/loop_search/eval_L006_accel_balance.json",
+   "bytes": 562
+  },
+  {
+   "path": "runs/loop_search/eval_L006_accel_swingup.json",
+   "bytes": 442
+  },
+  {
+   "path": "runs/loop_search/eval_L006_env_balance.json",
+   "bytes": 550
+  },
+  {
+   "path": "runs/loop_search/eval_L006_env_swingup.json",
+   "bytes": 479
+  },
+  {
+   "path": "runs/L006_report_20261205-1334.zip",
+   "bytes": 10733
+  },
+  {
+   "path": "runs/L006_lanes.json",
+   "bytes": 661
+  },
+  {
+   "path": "runs/L006_accel_balance/status.json",
+   "bytes": 1865
+  },
+  {
+   "path": "runs/L006_accel_swingup/status.json",
+   "bytes": 2638
+  },
+  {
+   "path": "runs/L006_env_balance/status.json",
+   "bytes": 1852
+  },
+  {
+   "path": "runs/L006_env_swingup/status.json",
+   "bytes": 2661
+  },
+  {
+   "path": "runs/L006_accel_balance/best.zip",
+   "bytes": 1493152
+  },
+  {
+   "path": "runs/L006_accel_swingup/best.zip",
+   "bytes": 1493152
+  },
+  {
+   "path": "runs/L006_env_balance/best.zip",
+   "bytes": 1487999
+  },
+  {
+   "path": "runs/L006_env_swingup/best.zip",
+   "bytes": 1487999
+  }
+ ]
+}
