@@ -10,18 +10,20 @@
  "imitate": true,
  "lanes": {
   "env": {
-   "phase": "swingup",
+   "phase": "done",
    "balance": "L007b_env_balance",
    "swingup": "L007b_env_swingup",
    "seed": 1000,
-   "balance_result": "copied: 18/20 final check episodes pass"
+   "balance_result": "copied: 18/20 final check episodes pass",
+   "swingup_result": "copied: 20/20 final check episodes pass"
   },
   "accel": {
-   "phase": "swingup",
+   "phase": "done",
    "balance": "L007b_accel_balance",
    "swingup": "L007b_accel_swingup",
    "seed": 2000,
-   "balance_result": "copied: 18/20 final check episodes pass"
+   "balance_result": "copied: 18/20 final check episodes pass",
+   "swingup_result": "copied: 20/20 final check episodes pass"
   }
  }
 }

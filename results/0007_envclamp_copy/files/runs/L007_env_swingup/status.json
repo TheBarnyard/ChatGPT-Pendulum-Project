@@ -1,0 +1,138 @@
+{
+ "task": "triple_swingup",
+ "algo": "sac",
+ "run": "L007_env_swingup",
+ "phase": "solved",
+ "imitation": true,
+ "steps": 188105,
+ "total_steps": 188105,
+ "elapsed_s": 471.5922658443451,
+ "steps_per_s": 0.0,
+ "pass_streak": 1,
+ "patience": 1,
+ "best_eval_return": 1819.7079070651332,
+ "rounds": [
+  {
+   "round": 0,
+   "data": 20088,
+   "fit_error": 0.0004426476371008903,
+   "passed": 0,
+   "of": 12,
+   "mean_return": 371.2540217676662,
+   "median_hold_s": 0.0,
+   "max_cmd_a": 12.3003507915296,
+   "elapsed_s": 45.79824185371399
+  },
+  {
+   "round": 1,
+   "data": 45042,
+   "fit_error": 0.0001340248272754252,
+   "passed": 0,
+   "of": 12,
+   "mean_return": 392.1291411767482,
+   "median_hold_s": 0.0,
+   "max_cmd_a": 12.112696537029777,
+   "elapsed_s": 100.61385130882263
+  },
+  {
+   "round": 2,
+   "data": 71468,
+   "fit_error": 0.00010483404184924439,
+   "passed": 9,
+   "of": 12,
+   "mean_return": 1444.5166707974902,
+   "median_hold_s": 7.970000000000001,
+   "max_cmd_a": 12.266508556547617,
+   "elapsed_s": 162.2111337184906
+  },
+  {
+   "round": 3,
+   "data": 98135,
+   "fit_error": 4.446031744009815e-05,
+   "passed": 11,
+   "of": 12,
+   "mean_return": 1705.9036377726,
+   "median_hold_s": 7.945,
+   "max_cmd_a": 12.144987284599429,
+   "elapsed_s": 226.65841794013977
+  },
+  {
+   "round": 4,
+   "data": 129274,
+   "fit_error": 4.167616134509444e-05,
+   "passed": 11,
+   "of": 12,
+   "mean_return": 1705.2384567921645,
+   "median_hold_s": 7.96,
+   "max_cmd_a": 12.112696537029777,
+   "elapsed_s": 292.10755038261414
+  },
+  {
+   "round": 5,
+   "data": 159907,
+   "fit_error": 3.286239370936528e-05,
+   "passed": 12,
+   "of": 12,
+   "mean_return": 1823.1856501052982,
+   "median_hold_s": 7.955,
+   "max_cmd_a": 11.108164623653233,
+   "elapsed_s": 360.46200346946716
+  },
+  {
+   "round": 6,
+   "data": 188105,
+   "fit_error": 5.419328954303637e-05,
+   "passed": 12,
+   "of": 12,
+   "mean_return": 1821.5249236628197,
+   "median_hold_s": 7.945,
+   "max_cmd_a": 12.019647793562804,
+   "elapsed_s": 426.50057458877563
+  }
+ ],
+ "evals": [
+  {
+   "steps": 188105,
+   "elapsed_s": 471.5922517776489,
+   "ep_return": 1819.7079070651332,
+   "upright_frac": 0.6625833333333333,
+   "best_hold_s": 7.950999999999999,
+   "ends": [
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time",
+    "time"
+   ],
+   "max_cmd_a": 12.028279540314202,
+   "accel_ok": true,
+   "passed": true,
+   "best": true,
+   "max_slip_mm": 1.253979769078012,
+   "slip_ok": true
+  }
+ ],
+ "updated": 1796496851.1008606,
+ "pid": 24444,
+ "final": {
+  "episodes": 20,
+  "full_length": 20,
+  "passed": 20,
+  "passes_test": true
+ }
+}

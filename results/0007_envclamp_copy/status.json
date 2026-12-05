@@ -1,0 +1,161 @@
+{
+ "job": "0007_envclamp_copy",
+ "title": "Copy lanes with a 12 m/s^2 clamp in the environment (L007, L007b longer DAgger) + 192/128-start tests",
+ "started": "2026-12-05 13:42:40",
+ "time_cap_h": 1.5,
+ "stop_reason": "finished",
+ "exit_code": 0,
+ "post": [
+  {
+   "cmd": [
+    "python",
+    "report.py",
+    "--prefix",
+    "L007"
+   ],
+   "exit_code": 0,
+   "stop": "finished"
+  },
+  {
+   "cmd": [
+    "python",
+    "report.py",
+    "--prefix",
+    "L007b"
+   ],
+   "exit_code": 0,
+   "stop": "finished"
+  }
+ ],
+ "gpu": {
+  "ram_max": 44.0,
+  "temp_max_c": 42.0,
+  "temp_avg_c": 41.2,
+  "util_avg_pct": 0.3,
+  "mem_max_mib": 2028.0,
+  "samples": 32
+ },
+ "changed_files": [
+  "loop_round7.py"
+ ],
+ "error": null,
+ "next_check_h": 0.6,
+ "runner": "2026-12-05.3",
+ "ended": "2026-12-05 14:14:12",
+ "hours": 0.526,
+ "halt": null,
+ "files": [
+  {
+   "path": "runs/loop_search/eval_L007_accel_balance.json",
+   "bytes": 531
+  },
+  {
+   "path": "runs/loop_search/eval_L007_accel_swingup.json",
+   "bytes": 413
+  },
+  {
+   "path": "runs/loop_search/eval_L007_env_balance.json",
+   "bytes": 543
+  },
+  {
+   "path": "runs/loop_search/eval_L007_env_swingup.json",
+   "bytes": 371
+  },
+  {
+   "path": "runs/loop_search/eval_L007b_accel_balance.json",
+   "bytes": 553
+  },
+  {
+   "path": "runs/loop_search/eval_L007b_accel_swingup.json",
+   "bytes": 376
+  },
+  {
+   "path": "runs/loop_search/eval_L007b_env_balance.json",
+   "bytes": 531
+  },
+  {
+   "path": "runs/loop_search/eval_L007b_env_swingup.json",
+   "bytes": 401
+  },
+  {
+   "path": "runs/L007_report_20261205-1414.zip",
+   "bytes": 20788
+  },
+  {
+   "path": "runs/L007b_report_20261205-1414.zip",
+   "bytes": 10674
+  },
+  {
+   "path": "runs/L007_lanes.json",
+   "bytes": 661
+  },
+  {
+   "path": "runs/L007b_lanes.json",
+   "bytes": 666
+  },
+  {
+   "path": "runs/L007_accel_balance/status.json",
+   "bytes": 1854
+  },
+  {
+   "path": "runs/L007_accel_swingup/status.json",
+   "bytes": 3150
+  },
+  {
+   "path": "runs/L007_env_balance/status.json",
+   "bytes": 1849
+  },
+  {
+   "path": "runs/L007_env_swingup/status.json",
+   "bytes": 2904
+  },
+  {
+   "path": "runs/L007b_accel_balance/status.json",
+   "bytes": 1853
+  },
+  {
+   "path": "runs/L007b_accel_swingup/status.json",
+   "bytes": 2139
+  },
+  {
+   "path": "runs/L007b_env_balance/status.json",
+   "bytes": 1853
+  },
+  {
+   "path": "runs/L007b_env_swingup/status.json",
+   "bytes": 2911
+  },
+  {
+   "path": "runs/L007_accel_balance/best.zip",
+   "bytes": 1493152
+  },
+  {
+   "path": "runs/L007_accel_swingup/best.zip",
+   "bytes": 1493152
+  },
+  {
+   "path": "runs/L007_env_balance/best.zip",
+   "bytes": 1487999
+  },
+  {
+   "path": "runs/L007_env_swingup/best.zip",
+   "bytes": 1487999
+  },
+  {
+   "path": "runs/L007b_accel_balance/best.zip",
+   "bytes": 1493152
+  },
+  {
+   "path": "runs/L007b_accel_swingup/best.zip",
+   "bytes": 1493152
+  },
+  {
+   "path": "runs/L007b_env_balance/best.zip",
+   "bytes": 1487999
+  },
+  {
+   "path": "runs/L007b_env_swingup/best.zip",
+   "bytes": 1487999
+  }
+ ]
+}
