@@ -8,3 +8,4 @@ run_csv_logger.py
 triple_swingup_A18_4.5s.json
 ArduinoSlave_Fine/ArduinoSlave_Fine.ino
 README.md
+push_logs.py

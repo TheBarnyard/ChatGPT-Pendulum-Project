@@ -25,3 +25,8 @@ Angle of each arm from vertical at release, others straight up:
 - arm 3 alone (bent at joint 3): 1 deg held; 1.25-1.75 deg 4 of 6.
 - all three in one straight line tilted: 4 deg held, 5 deg 1 of 3.
 So: keep arms 2 and 3 in line with arm 1 within ~1 deg; the whole straight stack may lean ~3-4 deg.
+
+## 2026-12-09 rig update
+- Rig swing-ups (4 runs, after Pi reboot + transmitter resets) follow the plan within 1-3 deg for 1.5 s and abort at 3.55-3.59 s: the cart sits at 0.831 m/s with accel 0 because the next coarse timer step (0.890 m/s) needs 5.9 m/s^2 in one 10 ms step but the push cap at that speed is 16 x (1 - v/MOTOR_TOP_SPEED 1.0) = 2.7 m/s^2.
+- Swing-up flags: `--top-speed` (default 1.0; 1.6 gives 7.7 m/s^2 at 0.83 m/s), `--speed-max` (default 1.0). `--fine-timing` (ArduinoSlave_Fine on the Mega) makes the step 0.7 m/s^2.
+- `push_logs.py`: pushes new run_logs/*.csv to rig-logs/triple_1209/ (token ~/.config/pendulum_push_token).

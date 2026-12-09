@@ -329,7 +329,7 @@ def run_swingup(dry=False):
     log("START", f"plan {PLAN_FILE.name}: {Nk * T:.2f} s, cart within +/-{pk['x'] * 1000:.0f} mm, up to {pk['v']:.2f} m/s "
                  f"and {pk['a']:.1f} m/s^2; {Nk} tracking gains; balance K = {np.round(bal_K, 2).tolist()}")
     log("START", f"limits: accel {CART_ACCEL_MAX_M_S2} (hard {CART_ACCEL_HARD_M_S2} after rounding) m/s^2, speed "
-                 f"{CART_SPEED_MAX_M_S} m/s, abort {ABORT_PLAN_DEG} deg / {ABORT_CART_M} m, lost {LOST_DEG} deg, "
+                 f"{CART_SPEED_MAX_M_S} m/s (pushes fade to {MOTOR_TOP_SPEED_M_S} m/s), abort {ABORT_PLAN_DEG} deg / {ABORT_CART_M} m, lost {LOST_DEG} deg, "
                  f"radio gap {MAX_CONSECUTIVE_UNUSABLE} frames (balance {MAX_CONSECUTIVE_UNUSABLE_BALANCE}); "
                  f"slots {pm3.RECEIVER_SLOTS} signs {pm3.ENCODER_SIGNS}; fine timing {'ON' if FINE_TIMING else 'OFF'}")
     if dry:
@@ -577,7 +577,7 @@ def run_swingup(dry=False):
 
 
 def main():
-    global FINE_TIMING, PLAN_FILE, MAX_CONSECUTIVE_UNUSABLE
+    global FINE_TIMING, PLAN_FILE, MAX_CONSECUTIVE_UNUSABLE, MOTOR_TOP_SPEED_M_S, CART_SPEED_MAX_M_S
     ap = argparse.ArgumentParser(description="Triple pendulum swing-up and balance (2026-12-02 three-arm model).")
     ap.add_argument("--fine-timing", action="store_true", help="Arduino /8 timer (8x finer speeds); needs ArduinoSlave_Fine.ino")
     ap.add_argument("--plan", help=f"plan + gains file (default {PLAN_FILE.name})")
@@ -587,8 +587,14 @@ def main():
     ap.add_argument("--joint3-sign", type=int, choices=(1, -1))
     ap.add_argument("--dry", action="store_true", help="load and print the plan and gains, open no ports")
     ap.add_argument("--max-gap", type=int, help=f"swing: frames in a row without a fresh angle before it stops (default {MAX_CONSECUTIVE_UNUSABLE})")
+    ap.add_argument("--top-speed", type=float, help=f"speed (m/s) where pushes fade to 5 %% (default {MOTOR_TOP_SPEED_M_S}); higher = more push when fast")
+    ap.add_argument("--speed-max", type=float, help=f"cart speed cap, m/s (default {CART_SPEED_MAX_M_S})")
     args = ap.parse_args()
     FINE_TIMING = args.fine_timing
+    if args.top_speed is not None:
+        MOTOR_TOP_SPEED_M_S = args.top_speed
+    if args.speed_max is not None:
+        CART_SPEED_MAX_M_S = args.speed_max
     if args.max_gap is not None:
         MAX_CONSECUTIVE_UNUSABLE = args.max_gap
     if args.plan:
