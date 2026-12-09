@@ -12,6 +12,7 @@ Then it prints ONE line every 0.5 s in the --check layout, plus per-arm health:
 
     python3 AngleDiag3.py            (slots from the last slot check, else 1,2,3)
     python3 AngleDiag3.py --find     (find the slots by nudging first)
+    python3 AngleDiag3.py --raw      (no calibration: raw value, status and radio age of every slot)
 """
 import argparse
 import json
@@ -25,10 +26,34 @@ JUMP_DEG = 20.0
 PRINT_S = 0.5
 
 
+def raw_status(esp32):
+    """No calibration: one line per 0.5 s with every slot's raw value, status and radio age."""
+    from angle_protocol import STATUS_NAMES
+    while True:
+        t_end = time.monotonic() + PRINT_S
+        ok, n, pkt = [0, 0, 0], 0, None
+        while time.monotonic() < t_end:
+            try:
+                pkt = pm3.angle_reader.read_latest(esp32)
+            except AngleProtocolError:
+                continue
+            n += 1
+            for i in range(3):
+                ok[i] += pkt.statuses[i] == VALID
+        if pkt is None:
+            pm3.log("RAW", "no receiver frames at all (receiver unplugged / wrong firmware?)")
+            continue
+        pm3.log("RAW", "  ".join(
+            f"slot{i + 1}: {'----' if pkt.angles[i] == 0xFFFF else pkt.angles[i]:>5} {STATUS_NAMES[pkt.statuses[i]]:<16} "
+            f"age {pkt.ages_ms[i] if pkt.ages_ms[i] != 0xFFFFFFFF else '-'} ms ok {100 * ok[i] / max(n, 1):3.0f}%"
+            for i in range(3)))
+
+
 def main():
     ap = argparse.ArgumentParser(description="Triple angle diagnostic (motor off)")
     ap.add_argument("--find", action="store_true", help="run the hand-nudge slot check first")
     ap.add_argument("--slots", help="force slots for arm1,joint2,joint3, e.g. 1,2,3")
+    ap.add_argument("--raw", action="store_true", help="no calibration: show every slot's raw value/status/age")
     args = ap.parse_args()
     source = "default"
     if args.slots:
@@ -41,6 +66,9 @@ def main():
     esp32, _ = pm3.open_ports(need_arduino=False)
     log = pm3.log
     try:
+        if args.raw:
+            raw_status(esp32)
+            return
         if args.find:
             pm3.find_slots(esp32)
             source = "slot check just now"
@@ -48,7 +76,12 @@ def main():
         log("DIAG", f"slots arm1/joint2/joint3 = {pm3.RECEIVER_SLOTS} ({source}). Motor not used.")
         input("Let all three arms hang still, press Enter: ")
         pm3.angle_reader.discard_pending(esp32)
-        refs = pm3.calibrate_hanging(esp32)
+        try:
+            refs = pm3.calibrate_hanging(esp32)
+        except RuntimeError as exc:
+            log("DIAG", f"calibration failed ({exc}). Showing RAW slot status instead (Ctrl+C ends):")
+            raw_status(esp32)
+            return
         log("DIAG", "Move the arms by hand. Bend ONLY arm 3: only joint3 should change. Ctrl+C ends.")
         idx = [s - 1 for s in pm3.RECEIVER_SLOTS]
         prev = [None] * 3
