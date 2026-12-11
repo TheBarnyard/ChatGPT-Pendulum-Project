@@ -6,6 +6,7 @@ angle_protocol.py
 angle_packet_fallback.py
 run_csv_logger.py
 triple_swingup_A18_4.5s.json
+triple_swingup_rigfit_5.0s_cm0.10.json
 ArduinoSlave_Fine/ArduinoSlave_Fine.ino
 README.md
 push_logs.py

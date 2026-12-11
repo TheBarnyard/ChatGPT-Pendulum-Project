@@ -42,7 +42,13 @@ TRUTH = {
  'oldarms12_newarm3': [(0.098136, 0.147803, 3.39766e-4, 0.2), (0.161803, 0.111518, 2.02321e-3, 0.25), (0.18265, 0.16595, 2.845e-3, 0.3)],
 }
 DAMP = [1.62994e-4, 1.23589e-4, 1.23589e-4]
+# 2026-12-11: 12-03 rig-fitted model as links (train-loop plans' model_arms) + its viscous joint damping
+TRUTH['fit'] = [(0.14461486115754285, 0.1347218910272547, 0.0007192115574670181, 0.2),
+                (0.16364102747270454, 0.12922016824488253, 0.0019063252707005518, 0.25),
+                (0.14822713158199655, 0.16343346352398874, 0.002477212036972098, 0.3)]
+DAMP_BY = {'fit': [0.0013167154505224923, 5.117793616316659e-05, 0.00028214491526653564]}
 ARM3 = {'full': (0.169850, 0.135413, 3.05751e-3), 'bare': (0.138350, 0.116183, 2.46953e-3)}
+RADIO_1209 = dict(lam=[2, 2, 2], dmin=4, dmean=6, qmax=8, retries=6, fail=20, a0=0.3, a1=1.8)  # 2026-12-11: matches 12-09 rig (3.8 % stale, age p50/p90/p99 2/7/16 ms)
 RIG_RADIO = dict(lam=[8, 3, 3], dmin=4, dmean=10, qmax=8, retries=6, fail=30, a0=0.3, a1=1.8)
 
 
@@ -59,7 +65,7 @@ def true_rig(arm3='full', scale=None):
         m *= s.get('m', 1.0)
         I *= s.get('I', 1.0)
         c += s.get('c', 0.0)
-        links.append(nl.Link(m, c, Lk, I, DAMP[i]))
+        links.append(nl.Link(m, c, Lk, I, DAMP_BY.get(arm3, DAMP)[i]))
     r = nl.Rig(links)
     H, p = r.h(), r.p()
     r.h = lambda: H        # freeze (speed)

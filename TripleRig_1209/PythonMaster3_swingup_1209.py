@@ -124,6 +124,9 @@ log = pm3.log
 
 
 # ------------------------------------------------------------------ plan, model, gains
+ANY_MODEL = False                 # --any-model: accept a plan made with another arm model (it is used for prediction too)
+
+
 def load_plan(path):
     d = json.load(open(path))
     m = d["meta"]["model"]
@@ -137,10 +140,10 @@ def load_plan(path):
         Ks=np.array(d["Ks"]), Ls=np.array(d["Ls"]), bal_K=np.array(d["bal_K"]), bal_L=np.array(d["bal_L"]),
         tau=float(d["meta"]["tau_s"]),
     )
-    # the plan's model must be the balance script's a18 arm values
+    # the plan's model must be the balance script's a18 arm values (unless --any-model: rig-fitted plans)
     for name, a, b in (("mass", m["mass"], pm3.A18_ARMS[0]), ("CoM", m["com"], pm3.A18_ARMS[1]),
                        ("inertia", m["inertia"], pm3.A18_ARMS[2])):
-        if max(abs(x - y) / abs(y) for x, y in zip(a, b)) > 1e-4:
+        if max(abs(x - y) / abs(y) for x, y in zip(a, b)) > 1e-4 and not ANY_MODEL:
             raise SystemExit(f"{path.name}: arm {name} {a} differs from PythonMaster3_triple_A18.py A18_ARMS {b}")
     return plan
 
@@ -577,7 +580,7 @@ def run_swingup(dry=False):
 
 
 def main():
-    global FINE_TIMING, PLAN_FILE, MAX_CONSECUTIVE_UNUSABLE, MOTOR_TOP_SPEED_M_S, CART_SPEED_MAX_M_S
+    global FINE_TIMING, PLAN_FILE, MAX_CONSECUTIVE_UNUSABLE, MOTOR_TOP_SPEED_M_S, CART_SPEED_MAX_M_S, ANY_MODEL, SWING_DISTURBANCE_RAD_S2
     ap = argparse.ArgumentParser(description="Triple pendulum swing-up and balance (2026-12-02 three-arm model).")
     ap.add_argument("--fine-timing", action="store_true", help="Arduino /8 timer (8x finer speeds); needs ArduinoSlave_Fine.ino")
     ap.add_argument("--plan", help=f"plan + gains file (default {PLAN_FILE.name})")
@@ -589,7 +592,12 @@ def main():
     ap.add_argument("--max-gap", type=int, help=f"swing: frames in a row without a fresh angle before it stops (default {MAX_CONSECUTIVE_UNUSABLE})")
     ap.add_argument("--top-speed", type=float, help=f"speed (m/s) where pushes fade to 5 %% (default {MOTOR_TOP_SPEED_M_S}); higher = more push when fast")
     ap.add_argument("--speed-max", type=float, help=f"cart speed cap, m/s (default {CART_SPEED_MAX_M_S})")
+    ap.add_argument("--any-model", action="store_true", help="accept a plan made with another arm model (e.g. the rig-fitted plans)")
+    ap.add_argument("--swing-disturbance", type=float, help="swing observer disturbance, rad/s^2 (plan default 3; lower = trust the model more, less radio noise)")
     args = ap.parse_args()
+    ANY_MODEL = args.any_model
+    if args.swing_disturbance is not None:
+        SWING_DISTURBANCE_RAD_S2 = args.swing_disturbance
     FINE_TIMING = args.fine_timing
     if args.top_speed is not None:
         MOTOR_TOP_SPEED_M_S = args.top_speed
