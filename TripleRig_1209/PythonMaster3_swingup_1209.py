@@ -41,6 +41,7 @@ CSV: run_logs/swingup_triple_*.csv (the "accel" column is the cart acceleration 
 """
 
 import argparse
+import atexit
 import json
 import math
 import struct
@@ -594,7 +595,10 @@ def main():
     ap.add_argument("--speed-max", type=float, help=f"cart speed cap, m/s (default {CART_SPEED_MAX_M_S})")
     ap.add_argument("--any-model", action="store_true", help="accept a plan made with another arm model (e.g. the rig-fitted plans)")
     ap.add_argument("--swing-disturbance", type=float, help="swing observer disturbance, rad/s^2 (plan default 3; lower = trust the model more, less radio noise)")
+    ap.add_argument("--no-push", action="store_true", help="do not push the new run log to GitHub when the script ends")
     args = ap.parse_args()
+    if not args.no_push and not args.dry:
+        atexit.register(pm3.auto_push_logs, RUN_LOG_DIRECTORY)
     ANY_MODEL = args.any_model
     if args.swing_disturbance is not None:
         SWING_DISTURBANCE_RAD_S2 = args.swing_disturbance

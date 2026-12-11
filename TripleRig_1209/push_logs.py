@@ -111,8 +111,28 @@ def _run_files(run_dir):
     out = {}
 
 
+def _lock(run_logs, wait_s=300):
+    """One push at a time (the scripts start one in the background at every run's end)."""
+    import fcntl
+    fh = open(run_logs / ".push_lock", "w")
+    t0 = time.time()
+    while True:
+        try:
+            fcntl.flock(fh, fcntl.LOCK_EX | fcntl.LOCK_NB)
+            return fh
+        except OSError:
+            if time.time() - t0 > wait_s:
+                raise PushError("another push is still running")
+            time.sleep(1.0)
+
+
 def main():
     run_logs = Path(__file__).resolve().parent / "run_logs"
+    if not run_logs.is_dir():
+        log("PUSH", "no run_logs folder yet")
+        return
+    lock = _lock(run_logs)   # noqa: F841  held until the script ends
+    log("PUSH", time.strftime("%Y-%m-%d %H:%M:%S"))
     marker = run_logs / ".pushed_logs"
     done = set(marker.read_text().split()) if marker.exists() else set()
     todo = [f for f in sorted(run_logs.glob("*.csv")) if f.name not in done]

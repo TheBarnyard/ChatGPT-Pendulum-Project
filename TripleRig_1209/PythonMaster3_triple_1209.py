@@ -69,6 +69,7 @@ The "force" columns hold the cart acceleration command in m/s^2.
 """
 
 import argparse
+import atexit
 import json
 import math
 import struct
@@ -216,6 +217,29 @@ DISTANCE_PER_6400_STEPS_M = 0.638175
 STATUS_INTERVAL_S = 0.5
 SAVE_RUN_CSV = True
 RUN_LOG_DIRECTORY = Path(__file__).resolve().parent / "run_logs"
+AUTO_PUSH = True             # 2026-12-11: when the script ends, push new run_logs/*.csv in the background (push_logs.py)
+
+
+def auto_push_logs(run_log_directory=None):
+    """Start push_logs.py in the background if run_logs has CSVs not pushed yet. Never raises.
+    Its output goes to run_logs/push_last.log; a failed push is retried at the next run's end."""
+    if not AUTO_PUSH:
+        return
+    try:
+        import subprocess
+        d = Path(run_log_directory or RUN_LOG_DIRECTORY)
+        marker = d / ".pushed_logs"
+        done = set(marker.read_text().split()) if marker.exists() else set()
+        new = [f for f in d.glob("*.csv") if f.name not in done]
+        script = Path(__file__).resolve().parent / "push_logs.py"
+        if not new or not script.exists():
+            return
+        out = open(d / "push_last.log", "a")
+        subprocess.Popen([sys.executable, str(script)], stdout=out, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL,
+                         cwd=str(script.parent), start_new_session=True)
+        print(f"[PUSH] pushing {len(new)} new log(s) to GitHub in the background (result: run_logs/push_last.log)", flush=True)
+    except Exception as exc:   # noqa: BLE001  a push problem must never break a run
+        print(f"[PUSH] auto-push not started: {exc}", flush=True)
 
 # -------------------------------------------------------------------------------------
 ENCODER_COUNTS = 16384
@@ -1190,6 +1214,7 @@ def main():
     ap.add_argument("--no-motor", action="store_true", help="with --log: do not use the Arduino (hold the cart by hand)")
     ap.add_argument("--slots", help="receiver slots for arm1,joint2,joint3 (default %s)" % ",".join(map(str, RECEIVER_SLOTS)))
     ap.add_argument("--no-slot-check", action="store_true", help="skip the slot-finding nudges (use --slots / default)")
+    ap.add_argument("--no-push", action="store_true", help="do not push the new run log to GitHub when the script ends")
     ap.add_argument("--joint3-sign", type=int, choices=(1, -1), help="flip joint 3's direction (-1)")
     ap.add_argument("--joint2-sign", type=int, choices=(1, -1), help="flip joint 2's direction (-1)")
     ap.add_argument("--arm3", choices=sorted(ARM3_PRESETS), default=ARM3_PRESET,
@@ -1207,6 +1232,8 @@ def main():
     ap.add_argument("--ramp", type=float, help=f"start ramp, s (default {START_RAMP_S})")
     ap.add_argument("--offsets", help="starting trims arm1,joint2,joint3 in degrees (printed at the end of a run)")
     args = ap.parse_args()
+    if not args.no_push and not args.design_only:
+        atexit.register(auto_push_logs)
     apply_arguments(args)
     log("START", f"PythonMaster3_triple_1209.py ({args.arms} arm values): slots arm1/joint2/joint3 = {RECEIVER_SLOTS}, signs {ENCODER_SIGNS}, "
                  f"arm 3 = {ARM3_PRESET}{' + overrides' if any(v is not None for v in (args.arm3_mass_g, args.arm3_com_mm, args.arm3_period_s, args.arm3_inertia)) else ''}")
