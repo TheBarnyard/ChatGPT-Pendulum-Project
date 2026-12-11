@@ -47,6 +47,13 @@ TRUTH['fit'] = [(0.14461486115754285, 0.1347218910272547, 0.0007192115574670181,
                 (0.16364102747270454, 0.12922016824488253, 0.0019063252707005518, 0.25),
                 (0.14822713158199655, 0.16343346352398874, 0.002477212036972098, 0.3)]
 DAMP_BY = {'fit': [0.0013167154505224923, 5.117793616316659e-05, 0.00028214491526653564]}
+# 2026-12-11: 'wt' = fit + 24.6 g at 0.297 m on arm 3; matches the fit of the 12-09 battery-weight runs (Pg3 1.876, H33 0.512)
+TRUTH['wt'] = TRUTH['fit'][:2] + [(0.17279098239509305, 0.18241197875472706, 0.0028527698424424025, 0.3)]
+DAMP_BY['wt'] = DAMP_BY['fit']
+# 2026-12-11: + arm-1 dry friction (12-03 fit 0.0024 N m; 12-09 refit ~0.0028)
+COULOMB_BY = {'fitc': [0.0024, 0, 0], 'fitc2': [0.0035, 0, 0], 'wtc': [0.0024, 0, 0]}
+TRUTH['fitc'] = TRUTH['fitc2'] = TRUTH['fit']; TRUTH['wtc'] = TRUTH['wt']
+DAMP_BY['fitc'] = DAMP_BY['fitc2'] = DAMP_BY['wtc'] = DAMP_BY['fit']
 ARM3 = {'full': (0.169850, 0.135413, 3.05751e-3), 'bare': (0.138350, 0.116183, 2.46953e-3)}
 RADIO_1209 = dict(lam=[2, 2, 2], dmin=4, dmean=6, qmax=8, retries=6, fail=20, a0=0.3, a1=1.8)  # 2026-12-11: matches 12-09 rig (3.8 % stale, age p50/p90/p99 2/7/16 ms)
 RIG_RADIO = dict(lam=[8, 3, 3], dmin=4, dmean=10, qmax=8, retries=6, fail=30, a0=0.3, a1=1.8)
@@ -70,7 +77,27 @@ def true_rig(arm3='full', scale=None):
     H, p = r.h(), r.p()
     r.h = lambda: H        # freeze (speed)
     r.p = lambda: p
+    r.coulomb = COULOMB_BY.get(arm3)
     return r
+
+
+def plant_accel(rig, z, a):
+    """nl.accel_dynamics + joint dry (Coulomb) friction rig.coulomb [N m per joint], smoothed over 0.02 rad/s."""
+    out = nl.accel_dynamics(rig, z, a)
+    c = getattr(rig, 'coulomb', None)
+    if c:
+        n = rig.n
+        th, w = z[0:2 * n:2], z[1:2 * n:2]
+        tau = np.zeros(n)
+        for i in range(n):
+            rel = w[i] - (w[i - 1] if i > 0 else 0.0)
+            f = c[i] * np.tanh(rel / 0.02)
+            tau[i] -= f
+            if i > 0:
+                tau[i - 1] += f
+        Mq = rig.h() * np.cos(th[:, None] - th[None, :])
+        out[1:2 * n:2] += np.linalg.solve(Mq, tau)
+    return out
 
 
 def radio_trace(rng, T_end, lam, dmin, dmean, qmax, retries, fail, a0, a1, period=0.005):
@@ -193,7 +220,7 @@ class Sim:
                 self.z[0:6:2], self.z[1:6:2] = th_h, w_h
                 self.z[6] += self.z[7] * dt
             elif dt > 0:
-                self.z = nl.rk4(lambda zz, aa: nl.accel_dynamics(self.rig, zz, aa), self.z, 0.0, dt)
+                self.z = nl.rk4(lambda zz, aa: plant_accel(self.rig, zz, aa), self.z, 0.0, dt)
             self.t = t_next
             for (tp, kick) in self.push:
                 if self.t - dt < tp <= self.t:
